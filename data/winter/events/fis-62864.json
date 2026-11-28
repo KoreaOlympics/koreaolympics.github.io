@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62864&seasoncode=2027",
   "raw": "4xBA"
  },
- "checked_at": "2026-11-28T19:27:06.183689+00:00",
+ "checked_at": "2026-11-28T19:38:39.812167+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-26T16:50:00Z",
@@ -1034,171 +1034,670 @@
   },
   "25533": {
    "title": "Men's Big Air",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "31",
-     "code": "9290402",
-     "name": "FRAMARIN Leo",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "26",
-     "code": "9120057",
-     "name": "LIU Haoyu",
-     "year": "2004",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "19",
-     "code": "9100693",
-     "name": "JOBIN Francis",
-     "year": "1998",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "45",
-     "code": "9200213",
-     "name": "SCHWEIZER Mika",
-     "year": "2007",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "3",
-     "code": "9301028",
-     "name": "MIYAMURA Yuto",
-     "year": "2005",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "20",
-     "code": "9040291",
-     "name": "GUSELI Valentino",
-     "year": "2005",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "44",
-     "code": "9200216",
-     "name": "MILLINGER Damian",
-     "year": "2008",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "10",
-     "code": "9531578",
-     "name": "DEPRIEST Brooklyn",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "8",
-     "code": "9420164",
-     "name": "KIRKHUS Oyvind",
-     "year": "2002",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "16",
-     "code": "9301161",
-     "name": "KITAYAMA Hakuto",
-     "year": "2010",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "2",
-     "code": "9300971",
-     "name": "OGIWARA Hiroto",
-     "year": "2005",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "13",
-     "code": "9301192",
-     "name": "WATANABE Hiromu",
-     "year": "2011",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "22",
-     "code": "9690182",
-     "name": "LUCHKIN Dmytro",
-     "year": "2009",
-     "noc": "UKR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
+     "rank": 1,
      "bib": "9",
      "code": "9101325",
      "name": "BOUCHARD Eli",
      "year": "2007",
      "noc": "CAN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "185.75",
+      "FIS Points": "1000.00"
+     },
      "status": ""
+    },
+    {
+     "rank": 2,
+     "bib": "44",
+     "code": "9200216",
+     "name": "MILLINGER Damian",
+     "year": "2008",
+     "noc": "GER",
+     "cells": {
+      "Result": "177.75",
+      "FIS Points": "828.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "2",
+     "code": "9300971",
+     "name": "OGIWARA Hiroto",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "172.75",
+      "FIS Points": "694.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "8",
+     "code": "9420164",
+     "name": "KIRKHUS Oyvind",
+     "year": "2002",
+     "noc": "NOR",
+     "cells": {
+      "Result": "169.50",
+      "FIS Points": "588.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "13",
+     "code": "9301192",
+     "name": "WATANABE Hiromu",
+     "year": "2011",
+     "noc": "JPN",
+     "cells": {
+      "Result": "163.25",
+      "FIS Points": "505.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "20",
+     "code": "9040291",
+     "name": "GUSELI Valentino",
+     "year": "2005",
+     "noc": "AUS",
+     "cells": {
+      "Result": "161.75",
+      "FIS Points": "438.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "31",
+     "code": "9290402",
+     "name": "FRAMARIN Leo",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "Result": "141.25",
+      "FIS Points": "386.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "3",
+     "code": "9301028",
+     "name": "MIYAMURA Yuto",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "89.00",
+      "FIS Points": "344.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "22",
+     "code": "9690182",
+     "name": "LUCHKIN Dmytro",
+     "year": "2009",
+     "noc": "UKR",
+     "cells": {
+      "Result": "88.75",
+      "FIS Points": "309.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "45",
+     "code": "9200213",
+     "name": "SCHWEIZER Mika",
+     "year": "2007",
+     "noc": "GER",
+     "cells": {
+      "Result": "79.25",
+      "FIS Points": "282.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "10",
+     "code": "9531578",
+     "name": "DEPRIEST Brooklyn",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "Result": "75.75",
+      "FIS Points": "259.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "16",
+     "code": "9301161",
+     "name": "KITAYAMA Hakuto",
+     "year": "2010",
+     "noc": "JPN",
+     "cells": {
+      "Result": "70.25",
+      "FIS Points": "240.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "19",
+     "code": "9100693",
+     "name": "JOBIN Francis",
+     "year": "1998",
+     "noc": "CAN",
+     "cells": {
+      "Result": "30.75",
+      "FIS Points": "224.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "26",
+     "code": "9120057",
+     "name": "LIU Haoyu",
+     "year": "2004",
+     "noc": "CHN",
+     "cells": {
+      "Result": "25.75",
+      "FIS Points": "211.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "29",
+     "code": "9200135",
+     "name": "VOCKENSPERGER Leon",
+     "year": "1999",
+     "noc": "GER",
+     "cells": {
+      "Result": "148.75",
+      "FIS Points": "199.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "37",
+     "code": "9180213",
+     "name": "POSIO Pyry",
+     "year": "2009",
+     "noc": "FIN",
+     "cells": {
+      "Result": "145.50",
+      "FIS Points": "189.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "12",
+     "code": "9180211",
+     "name": "JURMU Erik",
+     "year": "2007",
+     "noc": "FIN",
+     "cells": {
+      "Result": "143.00",
+      "FIS Points": "180.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "5",
+     "code": "9290403",
+     "name": "MATTEOLI Ian",
+     "year": "2005",
+     "noc": "ITA",
+     "cells": {
+      "Result": "142.00",
+      "FIS Points": "172.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "32",
+     "code": "9490277",
+     "name": "LOPEZ SOUSA Unai",
+     "year": "2008",
+     "noc": "ESP",
+     "cells": {
+      "Result": "141.25",
+      "FIS Points": "164.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "23",
+     "code": "9531517",
+     "name": "RICE Brian",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "127.00",
+      "FIS Points": "157.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "25",
+     "code": "9531486",
+     "name": "BULLOCK-WOMBLE Fynn",
+     "year": "2005",
+     "noc": "USA",
+     "cells": {
+      "Result": "123.75",
+      "FIS Points": "151.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "38",
+     "code": "9200129",
+     "name": "GUETL Leon",
+     "year": "2001",
+     "noc": "GER",
+     "cells": {
+      "Result": "121.00",
+      "FIS Points": "144.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "28",
+     "code": "9040292",
+     "name": "ROBERTSON-HAHN Joshua",
+     "year": "2005",
+     "noc": "AUS",
+     "cells": {
+      "Result": "120.00",
+      "FIS Points": "138.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "39",
+     "code": "9220081",
+     "name": "SMITH Ethan",
+     "year": "2003",
+     "noc": "GBR",
+     "cells": {
+      "Result": "118.00",
+      "FIS Points": "132.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "42",
+     "code": "9290438",
+     "name": "GRASSIS Marcello",
+     "year": "2006",
+     "noc": "ITA",
+     "cells": {
+      "Result": "114.00",
+      "FIS Points": "127.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "21",
+     "code": "9531681",
+     "name": "DHAWORNVEJ Caleb",
+     "year": "2007",
+     "noc": "USA",
+     "cells": {
+      "Result": "112.75",
+      "FIS Points": "121.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "30",
+     "code": "9110019",
+     "name": "YANEZ Alvaro",
+     "year": "2002",
+     "noc": "CHI",
+     "cells": {
+      "Result": "110.50",
+      "FIS Points": "115.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "6",
+     "code": "9120153",
+     "name": "GE Chunyu",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "96.75",
+      "FIS Points": "110.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "15",
+     "code": "9532072",
+     "name": "KOMIYAMA Tora",
+     "year": "2011",
+     "noc": "USA",
+     "cells": {
+      "Result": "91.00",
+      "FIS Points": "105.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "7",
+     "code": "9531213",
+     "name": "FARRELL Lyon",
+     "year": "1998",
+     "noc": "NZL",
+     "cells": {
+      "Result": "88.00",
+      "FIS Points": "99.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "43",
+     "code": "9110035",
+     "name": "PIZARRO Pedro",
+     "year": "2004",
+     "noc": "CHI",
+     "cells": {
+      "Result": "87.25",
+      "FIS Points": "94.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "1",
+     "code": "9301018",
+     "name": "KIMURA Kira",
+     "year": "2004",
+     "noc": "JPN",
+     "cells": {
+      "Result": "87.25",
+      "FIS Points": "94.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "48",
+     "code": "9200217",
+     "name": "KAMISSEK Luka",
+     "year": "2008",
+     "noc": "GER",
+     "cells": {
+      "Result": "86.00",
+      "FIS Points": "83.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "14",
+     "code": "9410076",
+     "name": "MAZET BROWN Txema",
+     "year": "2006",
+     "noc": "GBR",
+     "cells": {
+      "Result": "82.25",
+      "FIS Points": "78.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "4",
+     "code": "9300953",
+     "name": "HASEGAWA Taiga",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "82.25",
+      "FIS Points": "78.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "17",
+     "code": "9180205",
+     "name": "JUKOLA Ville",
+     "year": "2007",
+     "noc": "FIN",
+     "cells": {
+      "Result": "79.75",
+      "FIS Points": "68.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "18",
+     "code": "9200131",
+     "name": "VICKTOR Noah",
+     "year": "2001",
+     "noc": "GER",
+     "cells": {
+      "Result": "78.75",
+      "FIS Points": "62.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "24",
+     "code": "9200181",
+     "name": "HUBER Niklas",
+     "year": "2004",
+     "noc": "GER",
+     "cells": {
+      "Result": "77.25",
+      "FIS Points": "57.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "46",
+     "code": "9531704",
+     "name": "SCHWAB Alex",
+     "year": "2005",
+     "noc": "GRE",
+     "cells": {
+      "Result": "75.50",
+      "FIS Points": "52.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "27",
+     "code": "9510474",
+     "name": "LOTORTO Alex",
+     "year": "2004",
+     "noc": "SUI",
+     "cells": {
+      "Result": "74.50",
+      "FIS Points": "47.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "41",
+     "code": "9200236",
+     "name": "EICHHORN Leo",
+     "year": "2009",
+     "noc": "GER",
+     "cells": {
+      "Result": "72.25",
+      "FIS Points": "41.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 42,
+     "bib": "36",
+     "code": "9531605",
+     "name": "FEDOROWYCZ Lys",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "Result": "67.00",
+      "FIS Points": "36.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 43,
+     "bib": "40",
+     "code": "9380038",
+     "name": "BRCIC Dante",
+     "year": "2004",
+     "noc": "CRO",
+     "cells": {
+      "Result": "66.50",
+      "FIS Points": "31.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 44,
+     "bib": "50",
+     "code": "9220159",
+     "name": "LANE Charlie",
+     "year": "2007",
+     "noc": "GBR",
+     "cells": {
+      "Result": "60.25",
+      "FIS Points": "26.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 45,
+     "bib": "49",
+     "code": "9380046",
+     "name": "UGRINA Luka",
+     "year": "2009",
+     "noc": "CRO",
+     "cells": {
+      "Result": "58.50",
+      "FIS Points": "21.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 46,
+     "bib": "33",
+     "code": "9050312",
+     "name": "DOVJAK Eric",
+     "year": "2004",
+     "noc": "AUT",
+     "cells": {
+      "Result": "51.75",
+      "FIS Points": "15.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 47,
+     "bib": "35",
+     "code": "9150266",
+     "name": "HRONES Jakub",
+     "year": "2004",
+     "noc": "CZE",
+     "cells": {
+      "Result": "10.50",
+      "FIS Points": "10.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 48,
+     "bib": "11",
+     "code": "9120156",
+     "name": "ZHAO Yingxu",
+     "year": "2009",
+     "noc": "CHN",
+     "cells": {
+      "Result": "8.00",
+      "FIS Points": "5.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 49,
+     "bib": "34",
+     "code": "9060027",
+     "name": "VAN TITTELBOOM Ward",
+     "year": "2007",
+     "noc": "BEL",
+     "cells": {
+      "Result": "2.50",
+      "FIS Points": "0.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
+     "bib": "47",
+     "code": "9050291",
+     "name": "NUNEZ Jascha",
+     "year": "2004",
+     "noc": "AUT",
+     "cells": {
+      "Result": "",
+      "FIS Points": ""
+     },
+     "status": "Did not start"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-11-28T18:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "25532": {
    "title": "Women's Big Air",
