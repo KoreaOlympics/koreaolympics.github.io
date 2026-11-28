@@ -619,7 +619,7 @@
    "end": "2026-11-29",
    "city": "Tokyo",
    "country": "JPN",
-   "state": "In Progress",
+   "state": "Finished",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-gp-nhk-trophy-2026/",
    "podiums": [
     {
@@ -693,7 +693,26 @@
     },
     {
      "title": "Men",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Ilia MALININ",
+       "noc": "USA",
+       "time": "305.31"
+      },
+      {
+       "rank": 2,
+       "name": "Kevin AYMOZ",
+       "noc": "FRA",
+       "time": "270.49"
+      },
+      {
+       "rank": 3,
+       "name": "Lukas BRITSCHGI",
+       "noc": "SUI",
+       "time": "266.02"
+      }
+     ]
     }
    ]
   },
@@ -779,18 +798,18 @@
    13
   ],
   [
-   "FRA",
-   4,
-   2,
-   0,
-   6
-  ],
-  [
    "USA",
-   3,
+   4,
    3,
    7,
-   13
+   14
+  ],
+  [
+   "FRA",
+   4,
+   3,
+   0,
+   7
   ],
   [
    "GER",
@@ -870,6 +889,13 @@
    2
   ],
   [
+   "SUI",
+   0,
+   0,
+   2,
+   2
+  ],
+  [
    "ARM",
    0,
    0,
@@ -885,13 +911,6 @@
   ],
   [
    "ISR",
-   0,
-   0,
-   1,
-   1
-  ],
-  [
-   "SUI",
    0,
    0,
    1,
@@ -1045,6 +1064,13 @@
   ],
   "Men": [
    {
+    "name": "Ilia MALININ",
+    "noc": "USA",
+    "points": 305.31,
+    "event": "ISU Figure Skating Grand Prix NHK Trophy 2026",
+    "event_id": "isu-15989"
+   },
+   {
     "name": "Kao MIURA",
     "noc": "JPN",
     "points": 293.25,
@@ -1106,13 +1132,6 @@
     "points": 266.02,
     "event": "ISU Figure Skating Grand Prix NHK Trophy 2026",
     "event_id": "isu-15989"
-   },
-   {
-    "name": "Mikhail SHAIDOROV",
-    "noc": "KAZ",
-    "points": 263.49,
-    "event": "ISU Figure Skating Grand Prix Cup of China 2026",
-    "event_id": "isu-16013"
    }
   ],
   "Pairs": [

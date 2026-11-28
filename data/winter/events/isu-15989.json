@@ -14,11 +14,11 @@
   "tz": "Asia/Tokyo",
   "city": "Tokyo",
   "country": "JPN",
-  "state": "In Progress",
+  "state": "Finished",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-gp-nhk-trophy-2026/"
  },
- "checked_at": "2026-11-28T12:23:36.052691+00:00",
+ "checked_at": "2026-11-28T12:34:46.229606+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T03:42:00.000Z",
@@ -856,6 +856,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Ilia MALININ",
+     "noc": "USA",
+     "points": "305.31",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "114.81",
+       "tes": "68.40",
+       "pcs": "46.41",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "190.50",
+       "tes": "103.69",
+       "pcs": "86.81",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Kevin AYMOZ",
      "noc": "FRA",
      "points": "270.49",
@@ -871,16 +896,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "176.34",
        "tes": "85.39",
        "pcs": "90.95",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Lukas BRITSCHGI",
      "noc": "SUI",
      "points": "266.02",
@@ -896,16 +921,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 4,
        "total": "175.21",
        "tes": "90.06",
        "pcs": "85.15",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Daniel GRASSL",
      "noc": "ITA",
      "points": "262.86",
@@ -921,16 +946,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 5,
        "total": "171.20",
        "tes": "89.99",
        "pcs": "81.21",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Rio NAKATA",
      "noc": "JPN",
      "points": "258.05",
@@ -946,16 +971,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 3,
        "total": "175.43",
        "tes": "94.20",
        "pcs": "81.23",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Petr GUMENNIK",
      "noc": "AIN2",
      "points": "253.11",
@@ -971,16 +996,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 6,
+       "rank": 7,
        "total": "162.51",
        "tes": "87.58",
        "pcs": "74.93",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Vladislav DIKIDZHI",
      "noc": "AIN2",
      "points": "250.22",
@@ -996,16 +1021,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 5,
+       "rank": 6,
        "total": "164.76",
        "tes": "88.87",
        "pcs": "75.89",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Shun SATO",
      "noc": "JPN",
      "points": "248.51",
@@ -1021,16 +1046,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 8,
+       "rank": 9,
        "total": "151.73",
        "tes": "74.41",
        "pcs": "79.32",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Jason BROWN",
      "noc": "USA",
      "points": "244.80",
@@ -1046,16 +1071,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 7,
+       "rank": 8,
        "total": "158.91",
        "tes": "70.57",
        "pcs": "88.34",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Vladimir SAMOILOV",
      "noc": "POL",
      "points": "232.33",
@@ -1071,16 +1096,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 9,
+       "rank": 10,
        "total": "145.61",
        "tes": "70.92",
        "pcs": "74.69",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Francois PITOT",
      "noc": "FRA",
      "points": "222.72",
@@ -1096,16 +1121,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 10,
+       "rank": 11,
        "total": "144.66",
        "tes": "73.36",
        "pcs": "72.30",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Nozomu YOSHIOKA",
      "noc": "JPN",
      "points": "221.19",
@@ -1121,36 +1146,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 11,
+       "rank": 12,
        "total": "141.79",
        "tes": "74.62",
        "pcs": "67.17",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Ilia MALININ",
-     "noc": "USA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "114.81",
-       "tes": "68.40",
-       "pcs": "46.41",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
