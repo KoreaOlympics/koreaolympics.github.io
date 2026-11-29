@@ -15,10 +15,10 @@
   "city": "Shanghai",
   "country": "CHN",
   "state": "Live",
-  "live": "Women 1500 m",
+  "live": "Men 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T04:20:56.967399+00:00",
+ "checked_at": "2026-11-29T04:32:26.643364+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -11434,7 +11434,7 @@
      ],
      "projection": {
       "next": "Rep. Semifinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -11529,10 +11529,145 @@
     {
      "id": 23624,
      "name": "Rep. Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-11-29T04:24:00.000Z",
+     "status": "Live",
+     "start_utc": "2026-11-29T04:25:16.000Z",
      "rule": "The first placed skater from each race qualify for Quarterfinals.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Niels KINGMA",
+         "noc": "NED",
+         "time": "1:26.820",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 99,
+         "lane": 5,
+         "slug": "niels-kingma"
+        },
+        {
+         "rank": 2,
+         "name": "Bohao ZHANG",
+         "noc": "CHN",
+         "time": "1:26.832",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 42,
+         "lane": 3,
+         "slug": "bohao-zhang"
+        },
+        {
+         "rank": 3,
+         "name": "Peter JASZAPATI",
+         "noc": "HUN",
+         "time": "1:27.080",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 81,
+         "lane": 2,
+         "slug": "peter-jaszapati"
+        },
+        {
+         "rank": 4,
+         "name": "Daniil NIKOLAEV",
+         "noc": "AIN2",
+         "time": "1:44.075",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 126,
+         "lane": 1,
+         "slug": "daniil-nikolaev"
+        },
+        {
+         "rank": 5,
+         "name": "Luca SPECHENHAUSER",
+         "noc": "ITA",
+         "time": "1:45.809",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 24,
+         "lane": 4,
+         "slug": "luca-spechenhauser"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Live",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Teun BOER",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 46,
+         "lane": 5,
+         "slug": "teun-boer"
+        },
+        {
+         "rank": null,
+         "name": "Lorenzo PREVITALI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 48,
+         "lane": 4,
+         "slug": "lorenzo-previtali"
+        },
+        {
+         "rank": null,
+         "name": "Jeongmin LEE",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 32,
+         "lane": 2,
+         "slug": "jeongmin-lee"
+        },
+        {
+         "rank": null,
+         "name": "Bogdan VEKHOV",
+         "noc": "KAZ",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 94,
+         "lane": 1,
+         "slug": "bogdan-vekhov"
+        },
+        {
+         "rank": null,
+         "name": "Yanghun Ben JUNG",
+         "noc": "GER",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 78,
+         "lane": 3,
+         "slug": "yanghun-ben-jung"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23625,
@@ -15946,7 +16081,7 @@
     {
      "id": 23647,
      "name": "Rep. Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-11-29T03:59:28.000Z",
      "rule": "The first, second and third placed skaters from each race and up to a maximum of one fastest fourth place skater qualify for Rep. Semifinals.",
      "heats": [
@@ -16087,7 +16222,7 @@
          "name": "Thanutchaya CHATTHAISONG",
          "noc": "THA",
          "time": "2:37.406",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 102,
@@ -16304,15 +16439,15 @@
       },
       {
        "name": "Heat 5",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Diede VAN OORSCHOT",
          "noc": "NED",
-         "time": "",
-         "qual": "",
+         "time": "2:35.186",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 36,
@@ -16320,10 +16455,46 @@
          "slug": "diede-van-oorschot"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Aurelie LEVEQUE",
+         "noc": "FRA",
+         "time": "2:35.382",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 31,
+         "lane": 4,
+         "slug": "aurelie-leveque"
+        },
+        {
+         "rank": 3,
+         "name": "Katarina BURIC",
+         "noc": "CRO",
+         "time": "2:35.480",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 96,
+         "lane": 3,
+         "slug": "katarina-buric"
+        },
+        {
+         "rank": 4,
+         "name": "Mariia METELKINA",
+         "noc": "AIN2",
+         "time": "2:35.867",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 93,
+         "lane": 2,
+         "slug": "mariia-metelkina"
+        },
+        {
+         "rank": 5,
          "name": "Bibi ARTS",
          "noc": "NED",
-         "time": "",
+         "time": "2:37.324",
          "qual": "",
          "status": "",
          "record": "",
@@ -16332,56 +16503,163 @@
          "slug": "bibi-arts"
         },
         {
-         "rank": null,
-         "name": "Aurelie LEVEQUE",
-         "noc": "FRA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 31,
-         "lane": 4,
-         "slug": "aurelie-leveque"
-        },
-        {
-         "rank": null,
-         "name": "Katarina BURIC",
-         "noc": "CRO",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 96,
-         "lane": 3,
-         "slug": "katarina-buric"
-        },
-        {
-         "rank": null,
+         "rank": 6,
          "name": "Pauliina KLEVSTUEN",
          "noc": "NOR",
-         "time": "",
+         "time": "2:38.514",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 89,
          "lane": 6,
          "slug": "pauliina-klevstuen"
-        },
-        {
-         "rank": null,
-         "name": "Mariia METELKINA",
-         "noc": "AIN2",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 93,
-         "lane": 2,
-         "slug": "mariia-metelkina"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Diede VAN OORSCHOT",
+        "noc": "NED",
+        "rank": 1,
+        "time": "2:35.186",
+        "qual": "Q"
+       },
+       {
+        "name": "Claudia GAGNON",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "2:36.589",
+        "qual": "Q"
+       },
+       {
+        "name": "Nikola MAZUR",
+        "noc": "POL",
+        "rank": 1,
+        "time": "2:37.090",
+        "qual": "Q"
+       },
+       {
+        "name": "Maja Dora SOMODI",
+        "noc": "HUN",
+        "rank": 1,
+        "time": "2:40.256",
+        "qual": "Q"
+       },
+       {
+        "name": "Jiayan NAN",
+        "noc": "CHN",
+        "rank": 1,
+        "time": "2:44.751",
+        "qual": "Q"
+       },
+       {
+        "name": "Aurelie LEVEQUE",
+        "noc": "FRA",
+        "rank": 2,
+        "time": "2:35.382",
+        "qual": "Q"
+       },
+       {
+        "name": "Diana Laura VEGI",
+        "noc": "HUN",
+        "rank": 2,
+        "time": "2:37.173",
+        "qual": "Q"
+       },
+       {
+        "name": "Alina AZHGALIYEVA",
+        "noc": "KAZ",
+        "rank": 2,
+        "time": "2:37.244",
+        "qual": "Q"
+       },
+       {
+        "name": "Michalina WAWER",
+        "noc": "POL",
+        "rank": 2,
+        "time": "2:40.407",
+        "qual": "Q"
+       },
+       {
+        "name": "Gabriela TOPOLSKA",
+        "noc": "POL",
+        "rank": 2,
+        "time": "2:44.849",
+        "qual": "Q"
+       },
+       {
+        "name": "Katarina BURIC",
+        "noc": "CRO",
+        "rank": 3,
+        "time": "2:35.480",
+        "qual": "Q"
+       },
+       {
+        "name": "Alena KRYLOVA",
+        "noc": "AIN2",
+        "rank": 3,
+        "time": "2:37.305",
+        "qual": "Q"
+       },
+       {
+        "name": "Katia FILIPPI",
+        "noc": "ITA",
+        "rank": 3,
+        "time": "2:37.682",
+        "qual": "Q"
+       },
+       {
+        "name": "Sarasa KINAMI",
+        "noc": "JPN",
+        "rank": 3,
+        "time": "2:40.817",
+        "qual": "Q"
+       },
+       {
+        "name": "Cloe OLLIVIER",
+        "noc": "FRA",
+        "rank": 3,
+        "time": "2:44.949",
+        "qual": "Q"
+       },
+       {
+        "name": "Mariia METELKINA",
+        "noc": "AIN2",
+        "rank": 4,
+        "time": "2:35.867",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Diede VAN OORSCHOT (NED)",
+        "Aurelie LEVEQUE (FRA)",
+        "Diana Laura VEGI (HUN)",
+        "Alena KRYLOVA (AIN2)",
+        "Katia FILIPPI (ITA)"
+       ],
+       [
+        "Claudia GAGNON (CAN)",
+        "Jiayan NAN (CHN)",
+        "Alina AZHGALIYEVA (KAZ)",
+        "Katarina BURIC (CRO)",
+        "Sarasa KINAMI (JPN)"
+       ],
+       [
+        "Nikola MAZUR (POL)",
+        "Maja Dora SOMODI (HUN)",
+        "Michalina WAWER (POL)",
+        "Gabriela TOPOLSKA (POL)",
+        "Cloe OLLIVIER (FRA)",
+        "Mariia METELKINA (AIN2)"
+       ]
+      ]
+     }
     },
     {
      "id": 23648,
@@ -18706,6 +18984,25 @@
    "record": "",
    "bib": 32,
    "lane": 1,
+   "slug": "jeongmin-lee"
+  },
+  {
+   "event_id": "isu-16265",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #4",
+   "distance": "Men 1000 m",
+   "round": "Rep. Semifinals",
+   "heat": "Heat 2",
+   "start_utc": "2026-11-29T04:25:16.000Z",
+   "rank": null,
+   "name": "Jeongmin LEE",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 32,
+   "lane": 2,
    "slug": "jeongmin-lee"
   },
   {
