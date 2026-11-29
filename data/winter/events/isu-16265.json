@@ -18,7 +18,7 @@
   "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T08:03:34.099632+00:00",
+ "checked_at": "2026-11-29T08:14:48.376941+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -12880,7 +12880,7 @@
      ],
      "projection": {
       "next": "Final",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -12933,10 +12933,145 @@
     {
      "id": 23724,
      "name": "Final",
-     "status": "Scheduled",
-     "start_utc": "2026-11-29T08:04:00.000Z",
+     "status": "Finished",
+     "start_utc": "2026-11-29T08:03:43.000Z",
      "rule": "",
-     "heats": []
+     "heats": [
+      {
+       "name": "Final",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Jens VAN 'T WOUT",
+         "noc": "NED",
+         "time": "1:24.974",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 7,
+         "lane": 2,
+         "slug": "jens-van-t-wout"
+        },
+        {
+         "rank": 2,
+         "name": "William DANDJINOU",
+         "noc": "CAN",
+         "time": "1:25.087",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 3,
+         "slug": "william-dandjinou"
+        },
+        {
+         "rank": 3,
+         "name": "Thomas NADALINI",
+         "noc": "ITA",
+         "time": "1:25.112",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 6,
+         "lane": 1,
+         "slug": "thomas-nadalini"
+        },
+        {
+         "rank": 4,
+         "name": "Michal NIEWINSKI",
+         "noc": "POL",
+         "time": "1:25.312",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 33,
+         "lane": 5,
+         "slug": "michal-niewinski"
+        },
+        {
+         "rank": 5,
+         "name": "Kay HUISMAN",
+         "noc": "NED",
+         "time": "1:25.798",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 41,
+         "lane": 4,
+         "slug": "kay-huisman"
+        }
+       ]
+      },
+      {
+       "name": "Final B",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Long SUN",
+         "noc": "CHN",
+         "time": "1:35.082",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 4,
+         "lane": 5,
+         "slug": "long-sun"
+        },
+        {
+         "rank": 2,
+         "name": "Seochan BAE",
+         "noc": "KOR",
+         "time": "1:35.095",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 96,
+         "lane": 2,
+         "slug": "seochan-bae"
+        },
+        {
+         "rank": 3,
+         "name": "Vladimir BALBEKOV",
+         "noc": "AIN2",
+         "time": "1:35.295",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 122,
+         "lane": 3,
+         "slug": "vladimir-balbekov"
+        },
+        {
+         "rank": 4,
+         "name": "Felix PIGEON",
+         "noc": "POL",
+         "time": "1:35.468",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 23,
+         "lane": 4,
+         "slug": "felix-pigeon"
+        },
+        {
+         "rank": 5,
+         "name": "Teun BOER",
+         "noc": "NED",
+         "time": "1:37.762",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 46,
+         "lane": 1,
+         "slug": "teun-boer"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -20726,6 +20861,25 @@
    "record": "",
    "bib": 96,
    "lane": 3,
+   "slug": "seochan-bae"
+  },
+  {
+   "event_id": "isu-16265",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #4",
+   "distance": "Men 1000 m",
+   "round": "Final",
+   "heat": "Final B",
+   "start_utc": "2026-11-29T08:03:43.000Z",
+   "rank": 2,
+   "name": "Seochan BAE",
+   "noc": "KOR",
+   "time": "1:35.095",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 96,
+   "lane": 2,
    "slug": "seochan-bae"
   },
   {
