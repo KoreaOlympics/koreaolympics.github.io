@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Shanghai",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "Men 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T07:29:56.941672+00:00",
+ "checked_at": "2026-11-29T07:41:10.705723+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -381,7 +381,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-11-29T07:13:00.000Z",
+   "start_utc": "2026-11-29T07:11:00.000Z",
    "title": "Women 500 m",
    "round": "Semifinals",
    "event_result_id": 16431,
@@ -399,9 +399,9 @@
   {
    "start_utc": "2026-11-29T07:45:00.000Z",
    "title": "Women 500 m",
-   "round": "Finals",
+   "round": "Final",
    "event_result_id": 16431,
-   "round_id": null,
+   "round_id": 23723,
    "type": "Singles"
   },
   {
@@ -12509,7 +12509,7 @@
      ],
      "projection": {
       "next": "Semifinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -12604,10 +12604,145 @@
     {
      "id": 23626,
      "name": "Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-11-29T07:36:00.000Z",
+     "status": "Live",
+     "start_utc": "2026-11-29T07:36:10.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of one fastest third place skater qualify for Final, the third and fourth placed skaters from each race and up to a maximum of next two fastest fifth place skaters qualify for Final B.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Jens VAN 'T WOUT",
+         "noc": "NED",
+         "time": "1:25.654",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 7,
+         "lane": 1,
+         "slug": "jens-van-t-wout"
+        },
+        {
+         "rank": 2,
+         "name": "William DANDJINOU",
+         "noc": "CAN",
+         "time": "1:25.720",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 2,
+         "slug": "william-dandjinou"
+        },
+        {
+         "rank": 3,
+         "name": "Michal NIEWINSKI",
+         "noc": "POL",
+         "time": "1:25.834",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 33,
+         "lane": 4,
+         "slug": "michal-niewinski"
+        },
+        {
+         "rank": 4,
+         "name": "Seochan BAE",
+         "noc": "KOR",
+         "time": "1:26.267",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": 96,
+         "lane": 3,
+         "slug": "seochan-bae"
+        },
+        {
+         "rank": 5,
+         "name": "Felix PIGEON",
+         "noc": "POL",
+         "time": "1:26.529",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": 23,
+         "lane": 5,
+         "slug": "felix-pigeon"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Live",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Thomas NADALINI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 6,
+         "lane": 1,
+         "slug": "thomas-nadalini"
+        },
+        {
+         "rank": null,
+         "name": "Teun BOER",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 46,
+         "lane": 2,
+         "slug": "teun-boer"
+        },
+        {
+         "rank": null,
+         "name": "Vladimir BALBEKOV",
+         "noc": "AIN2",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 122,
+         "lane": 3,
+         "slug": "vladimir-balbekov"
+        },
+        {
+         "rank": null,
+         "name": "Kay HUISMAN",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 41,
+         "lane": 4,
+         "slug": "kay-huisman"
+        },
+        {
+         "rank": null,
+         "name": "Long SUN",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 4,
+         "lane": 5,
+         "slug": "long-sun"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23627,
@@ -20367,6 +20502,25 @@
    "record": "",
    "bib": 96,
    "lane": 2,
+   "slug": "seochan-bae"
+  },
+  {
+   "event_id": "isu-16265",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #4",
+   "distance": "Men 1000 m",
+   "round": "Semifinals",
+   "heat": "Heat 1",
+   "start_utc": "2026-11-29T07:36:10.000Z",
+   "rank": 4,
+   "name": "Seochan BAE",
+   "noc": "KOR",
+   "time": "1:26.267",
+   "qual": "QB",
+   "status": "",
+   "record": "",
+   "bib": 96,
+   "lane": 3,
    "slug": "seochan-bae"
   },
   {
