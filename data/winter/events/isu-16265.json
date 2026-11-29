@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Shanghai",
   "country": "CHN",
-  "state": "Live",
-  "live": "Women 500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T07:52:22.669874+00:00",
+ "checked_at": "2026-11-29T08:03:34.099632+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -397,7 +397,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-11-29T07:45:00.000Z",
+   "start_utc": "2026-11-29T07:46:00.000Z",
    "title": "Women 500 m",
    "round": "Final",
    "event_result_id": 16431,
@@ -407,9 +407,9 @@
   {
    "start_utc": "2026-11-29T08:04:00.000Z",
    "title": "Men 1000 m",
-   "round": "Finals",
+   "round": "Final",
    "event_result_id": 16430,
-   "round_id": null,
+   "round_id": 23724,
    "type": "Singles"
   },
   {
@@ -3208,20 +3208,20 @@
     {
      "id": 23723,
      "name": "Final",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-11-29T07:46:14.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Xandra VELZEBOER",
          "noc": "NED",
-         "time": "",
+         "time": "42.446",
          "qual": "",
          "status": "",
          "record": "",
@@ -3230,10 +3230,10 @@
          "slug": "xandra-velzeboer"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Courtney SARAULT",
          "noc": "CAN",
-         "time": "",
+         "time": "42.467",
          "qual": "",
          "status": "",
          "record": "",
@@ -3242,10 +3242,10 @@
          "slug": "courtney-sarault"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Minjeong CHOI",
          "noc": "KOR",
-         "time": "",
+         "time": "42.584",
          "qual": "",
          "status": "",
          "record": "",
@@ -3254,28 +3254,28 @@
          "slug": "minjeong-choi"
         },
         {
-         "rank": null,
-         "name": "Danae BLAIS",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 25,
-         "lane": 4,
-         "slug": "danae-blais"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Jiarui SONG",
          "noc": "CHN",
-         "time": "",
+         "time": "42.656",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 54,
          "lane": 5,
          "slug": "jiarui-song"
+        },
+        {
+         "rank": 5,
+         "name": "Danae BLAIS",
+         "noc": "CAN",
+         "time": "1:05.459",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 25,
+         "lane": 4,
+         "slug": "danae-blais"
         }
        ]
       },
@@ -20033,10 +20033,10 @@
    "round": "Final",
    "heat": "Final",
    "start_utc": "2026-11-29T07:46:14.000Z",
-   "rank": null,
+   "rank": 3,
    "name": "Minjeong CHOI",
    "noc": "KOR",
-   "time": "",
+   "time": "42.584",
    "qual": "",
    "status": "",
    "record": "",
