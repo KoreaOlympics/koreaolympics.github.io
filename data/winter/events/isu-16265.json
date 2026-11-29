@@ -18,7 +18,7 @@
   "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T06:42:51.605796+00:00",
+ "checked_at": "2026-11-29T06:54:11.054782+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -2477,7 +2477,7 @@
      ],
      "projection": {
       "next": "Quarterfinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -2656,10 +2656,360 @@
     {
      "id": 23633,
      "name": "Quarterfinals",
-     "status": "Scheduled",
-     "start_utc": "2026-11-29T06:43:00.000Z",
+     "status": "Finished",
+     "start_utc": "2026-11-29T06:43:11.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of two fastest third place skaters qualify for Semifinals.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Xandra VELZEBOER",
+         "noc": "NED",
+         "time": "42.117",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 3,
+         "lane": 1,
+         "slug": "xandra-velzeboer"
+        },
+        {
+         "rank": 2,
+         "name": "Jiarui SONG",
+         "noc": "CHN",
+         "time": "43.119",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 54,
+         "lane": 2,
+         "slug": "jiarui-song"
+        },
+        {
+         "rank": 3,
+         "name": "Berenice COMBY",
+         "noc": "FRA",
+         "time": "43.345",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 58,
+         "lane": 3,
+         "slug": "berenice-comby"
+        },
+        {
+         "rank": 4,
+         "name": "Kornelia WOZNIAK",
+         "noc": "POL",
+         "time": "43.450",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 84,
+         "lane": 4,
+         "slug": "kornelia-wozniak"
+        },
+        {
+         "rank": 5,
+         "name": "Li GONG",
+         "noc": "CHN",
+         "time": "43.620",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 19,
+         "lane": 5,
+         "slug": "li-gong"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Courtney SARAULT",
+         "noc": "CAN",
+         "time": "42.276",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 1,
+         "slug": "courtney-sarault"
+        },
+        {
+         "rank": 2,
+         "name": "Nikola MAZUR",
+         "noc": "POL",
+         "time": "42.927",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 34,
+         "lane": 3,
+         "slug": "nikola-mazur"
+        },
+        {
+         "rank": 3,
+         "name": "Polina OMELCHUK",
+         "noc": "KAZ",
+         "time": "43.899",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 74,
+         "lane": 4,
+         "slug": "polina-omelchuk"
+        },
+        {
+         "rank": 4,
+         "name": "Alena KRYLOVA",
+         "noc": "AIN2",
+         "time": "1:18.253",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 92,
+         "lane": 5,
+         "slug": "alena-krylova"
+        },
+        {
+         "rank": 5,
+         "name": "Victoria JEAN-BAPTISTE",
+         "noc": "CAN",
+         "time": "1:27.801",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 53,
+         "lane": 2,
+         "slug": "victoria-jean-baptiste"
+        }
+       ]
+      },
+      {
+       "name": "Heat 3",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Danae BLAIS",
+         "noc": "CAN",
+         "time": "42.725",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 25,
+         "lane": 1,
+         "slug": "danae-blais"
+        },
+        {
+         "rank": 2,
+         "name": "Xinran WANG",
+         "noc": "CHN",
+         "time": "42.798",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 28,
+         "lane": 2,
+         "slug": "xinran-wang"
+        },
+        {
+         "rank": 3,
+         "name": "Elena SEREGINA",
+         "noc": "AIN2",
+         "time": "43.381",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 94,
+         "lane": 5,
+         "slug": "elena-seregina-1"
+        },
+        {
+         "rank": 4,
+         "name": "Ji Hyun CHOI",
+         "noc": "KOR",
+         "time": "44.303",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 76,
+         "lane": 3,
+         "slug": "ji-hyun-choi"
+        },
+        {
+         "rank": 5,
+         "name": "Tineke DEN DULK",
+         "noc": "BEL",
+         "time": "54.685",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 44,
+         "lane": 4,
+         "slug": "tineke-den-dulk-1"
+        }
+       ]
+      },
+      {
+       "name": "Heat 4",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Minjeong CHOI",
+         "noc": "KOR",
+         "time": "43.127",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 4,
+         "lane": 1,
+         "slug": "minjeong-choi"
+        },
+        {
+         "rank": 2,
+         "name": "Florence BRUNELLE",
+         "noc": "CAN",
+         "time": "43.181",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 10,
+         "lane": 2,
+         "slug": "florence-brunelle"
+        },
+        {
+         "rank": 3,
+         "name": "Jianing ZHANG",
+         "noc": "CHN",
+         "time": "43.268",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 55,
+         "lane": 3,
+         "slug": "jianing-zhang"
+        },
+        {
+         "rank": 4,
+         "name": "Gabriela TOPOLSKA",
+         "noc": "POL",
+         "time": "43.405",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 13,
+         "lane": 4,
+         "slug": "gabriela-topolska"
+        }
+       ]
+      }
+     ],
+     "projection": {
+      "next": "Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Xandra VELZEBOER",
+        "noc": "NED",
+        "rank": 1,
+        "time": "42.117",
+        "qual": "Q"
+       },
+       {
+        "name": "Courtney SARAULT",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "42.276",
+        "qual": "Q"
+       },
+       {
+        "name": "Danae BLAIS",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "42.725",
+        "qual": "Q"
+       },
+       {
+        "name": "Minjeong CHOI",
+        "noc": "KOR",
+        "rank": 1,
+        "time": "43.127",
+        "qual": "Q"
+       },
+       {
+        "name": "Xinran WANG",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "42.798",
+        "qual": "Q"
+       },
+       {
+        "name": "Nikola MAZUR",
+        "noc": "POL",
+        "rank": 2,
+        "time": "42.927",
+        "qual": "Q"
+       },
+       {
+        "name": "Jiarui SONG",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "43.119",
+        "qual": "Q"
+       },
+       {
+        "name": "Florence BRUNELLE",
+        "noc": "CAN",
+        "rank": 2,
+        "time": "43.181",
+        "qual": "Q"
+       },
+       {
+        "name": "Jianing ZHANG",
+        "noc": "CHN",
+        "rank": 3,
+        "time": "43.268",
+        "qual": "q"
+       },
+       {
+        "name": "Berenice COMBY",
+        "noc": "FRA",
+        "rank": 3,
+        "time": "43.345",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Xandra VELZEBOER (NED)",
+        "Minjeong CHOI (KOR)",
+        "Xinran WANG (CHN)",
+        "Florence BRUNELLE (CAN)",
+        "Jianing ZHANG (CHN)"
+       ],
+       [
+        "Courtney SARAULT (CAN)",
+        "Danae BLAIS (CAN)",
+        "Nikola MAZUR (POL)",
+        "Jiarui SONG (CHN)",
+        "Berenice COMBY (FRA)"
+       ]
+      ]
+     }
     },
     {
      "id": 23634,
@@ -18736,6 +19086,44 @@
    "bib": 79,
    "lane": 2,
    "slug": "sukhee-shim"
+  },
+  {
+   "event_id": "isu-16265",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #4",
+   "distance": "Women 500 m",
+   "round": "Quarterfinals",
+   "heat": "Heat 3",
+   "start_utc": "2026-11-29T06:43:11.000Z",
+   "rank": 4,
+   "name": "Ji Hyun CHOI",
+   "noc": "KOR",
+   "time": "44.303",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 76,
+   "lane": 3,
+   "slug": "ji-hyun-choi"
+  },
+  {
+   "event_id": "isu-16265",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #4",
+   "distance": "Women 500 m",
+   "round": "Quarterfinals",
+   "heat": "Heat 4",
+   "start_utc": "2026-11-29T06:43:11.000Z",
+   "rank": 1,
+   "name": "Minjeong CHOI",
+   "noc": "KOR",
+   "time": "43.127",
+   "qual": "Q",
+   "status": "",
+   "record": "",
+   "bib": 4,
+   "lane": 1,
+   "slug": "minjeong-choi"
   },
   {
    "event_id": "isu-16265",
