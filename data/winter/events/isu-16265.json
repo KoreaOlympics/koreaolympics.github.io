@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Shanghai",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 5000 m Relay",
+  "state": "Finished",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-4-shanghai/"
  },
- "checked_at": "2026-11-29T09:38:58.828740+00:00",
+ "checked_at": "2026-11-29T09:50:47.966783+00:00",
  "sessions": [
   {
    "start_utc": "2026-11-27T01:00:00.000Z",
@@ -20485,56 +20485,20 @@
     {
      "id": 23707,
      "name": "Final",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-11-29T09:22:13.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Canada",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 2,
-         "slug": ""
-        },
-        {
-         "rank": null,
-         "name": "Japan",
-         "noc": "JPN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 5,
-         "slug": ""
-        },
-        {
-         "rank": null,
-         "name": "Italy",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 4,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Netherlands",
          "noc": "NED",
-         "time": "",
+         "time": "6:49.223",
          "qual": "",
          "status": "",
          "record": "",
@@ -20543,15 +20507,51 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Canada",
+         "noc": "CAN",
+         "time": "6:49.774",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 2,
+         "slug": ""
+        },
+        {
+         "rank": 3,
          "name": "Ain2",
          "noc": "AIN2",
-         "time": "",
+         "time": "6:52.879",
          "qual": "",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 3,
+         "slug": ""
+        },
+        {
+         "rank": 4,
+         "name": "Japan",
+         "noc": "JPN",
+         "time": "6:53.303",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 5,
+         "slug": ""
+        },
+        {
+         "rank": 5,
+         "name": "Italy",
+         "noc": "ITA",
+         "time": "7:05.915",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 4,
          "slug": ""
         }
        ]
