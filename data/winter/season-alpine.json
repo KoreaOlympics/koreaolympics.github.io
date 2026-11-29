@@ -248,7 +248,31 @@
    "country": "USA",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62938&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Men's Giant Slalom",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "PINHEIRO BRAATHEN Lucas",
+       "noc": "BRA",
+       "time": "2:21.01"
+      },
+      {
+       "rank": 2,
+       "name": "BRENNSTEINER Stefan",
+       "noc": "AUT",
+       "time": "2:21.15"
+      },
+      {
+       "rank": 3,
+       "name": "GRAMMEL Anton",
+       "noc": "GER",
+       "time": "2:21.55"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62939",
@@ -650,10 +674,10 @@
  "medals": [
   [
    "BRA",
-   2,
+   3,
    0,
    0,
-   2
+   3
   ],
   [
    "ALB",
@@ -687,8 +711,8 @@
    "GER",
    1,
    0,
-   1,
-   2
+   2,
+   3
   ],
   [
    "NZL",
@@ -696,6 +720,13 @@
    0,
    0,
    1
+  ],
+  [
+   "AUT",
+   0,
+   1,
+   1,
+   2
   ],
   [
    "SWE",
@@ -709,13 +740,6 @@
    0,
    1,
    0,
-   1
-  ],
-  [
-   "AUT",
-   0,
-   0,
-   1,
    1
   ]
  ]
