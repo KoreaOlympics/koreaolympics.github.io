@@ -18,7 +18,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
   "raw": "4xDH SG GS"
  },
- "checked_at": "2026-12-01T21:09:58.613277+00:00",
+ "checked_at": "2026-12-01T21:20:10.213831+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-01T19:00:00Z",
@@ -54,809 +54,952 @@
  "results": {
   "131700": {
    "title": "Men's Downhill Training",
-   "columns": [],
+   "columns": [
+    "Time",
+    "Diff. Time"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "1",
-     "code": "512038",
-     "name": "ROGENTIN Stefan",
-     "year": "1994",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "2",
-     "code": "53975",
-     "name": "HEMETSBERGER Daniel",
-     "year": "1991",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "3",
-     "code": "194167",
-     "name": "MUZATON Maxence",
-     "year": "1990",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "4",
-     "code": "561310",
-     "name": "HROBAT Miha",
-     "year": "1995",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "5",
-     "code": "104537",
-     "name": "ALEXANDER Cameron",
-     "year": "1997",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "6",
-     "code": "291459",
-     "name": "PARIS Dominik",
-     "year": "1989",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
+     "rank": 1,
      "bib": "7",
      "code": "512408",
      "name": "MONNEY Alexis",
      "year": "2000",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:41.86",
+      "Diff. Time": ""
+     },
      "status": ""
     },
     {
-     "order": "8",
-     "bib": "8",
-     "code": "194858",
-     "name": "ALLEGRE Nils",
-     "year": "1994",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "9",
-     "code": "6293831",
-     "name": "FRANZONI Giovanni",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "10",
-     "code": "512471",
-     "name": "VON ALLMEN Franjo",
-     "year": "2001",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "11",
-     "code": "6530319",
-     "name": "COCHRAN-SIEGLE Ryan",
-     "year": "1992",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "12",
-     "code": "194873",
-     "name": "SARRAZIN Cyprien",
-     "year": "1994",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
+     "rank": 2,
      "bib": "13",
      "code": "53980",
      "name": "KRIECHMAYR Vincent",
      "year": "1991",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:42.14",
+      "Diff. Time": "+0.28"
+     },
      "status": ""
     },
     {
-     "order": "14",
-     "bib": "14",
-     "code": "6291625",
-     "name": "SCHIEDER Florian",
-     "year": "1995",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
+     "rank": 3,
+     "bib": "11",
+     "code": "6530319",
+     "name": "COCHRAN-SIEGLE Ryan",
+     "year": "1992",
+     "noc": "USA",
+     "cells": {
+      "Time": "1:42.16",
+      "Diff. Time": "+0.30"
+     },
      "status": ""
     },
     {
-     "order": "15",
+     "rank": 4,
+     "bib": "10",
+     "code": "512471",
+     "name": "VON ALLMEN Franjo",
+     "year": "2001",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:42.52",
+      "Diff. Time": "+0.66"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
      "bib": "15",
      "code": "512269",
      "name": "ODERMATT Marco",
      "year": "1997",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:42.74",
+      "Diff. Time": "+0.88"
+     },
      "status": ""
     },
     {
-     "order": "16",
+     "rank": 6,
+     "bib": "9",
+     "code": "6293831",
+     "name": "FRANZONI Giovanni",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:42.77",
+      "Diff. Time": "+0.91"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
      "bib": "16",
      "code": "54445",
      "name": "HAASER Raphael",
      "year": "1997",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:42.86",
+      "Diff. Time": "+1.00"
+     },
      "status": ""
     },
     {
-     "order": "17",
-     "bib": "17",
-     "code": "6293445",
-     "name": "ALLIOD Benjamin Jacques",
-     "year": "2000",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
-     "bib": "18",
-     "code": "422310",
-     "name": "SEJERSTED Adrian Smiseth",
+     "rank": 8,
+     "bib": "1",
+     "code": "512038",
+     "name": "ROGENTIN Stefan",
      "year": "1994",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "19",
-     "bib": "19",
-     "code": "511896",
-     "name": "MURISIER Justin",
-     "year": "1992",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.00",
+      "Diff. Time": "+1.14"
+     },
      "status": ""
     },
     {
-     "order": "20",
-     "bib": "20",
-     "code": "990081",
-     "name": "CASSE Mattia",
-     "year": "1990",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "21",
-     "bib": "21",
-     "code": "6190179",
-     "name": "ALPHAND Nils",
-     "year": "1996",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "22",
-     "bib": "22",
-     "code": "512527",
-     "name": "MIGGIANO Alessio",
-     "year": "2002",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "23",
-     "code": "54609",
-     "name": "EICHBERGER Stefan",
-     "year": "2000",
+     "rank": 9,
+     "bib": "2",
+     "code": "53975",
+     "name": "HEMETSBERGER Daniel",
+     "year": "1991",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.21",
+      "Diff. Time": "+1.35"
+     },
      "status": ""
     },
     {
-     "order": "24",
-     "bib": "24",
-     "code": "6532123",
-     "name": "NEGOMIR Kyle",
-     "year": "1998",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
+     "rank": 10,
+     "bib": "8",
+     "code": "194858",
+     "name": "ALLEGRE Nils",
+     "year": "1994",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:43.25",
+      "Diff. Time": "+1.39"
+     },
      "status": ""
     },
     {
-     "order": "25",
-     "bib": "25",
-     "code": "512281",
-     "name": "ROESTI Lars",
-     "year": "1998",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "26",
-     "bib": "26",
-     "code": "561255",
-     "name": "CATER Martin",
-     "year": "1992",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "27",
-     "bib": "27",
-     "code": "203096",
-     "name": "VOGT Luis",
-     "year": "2002",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
-     "bib": "28",
-     "code": "293006",
-     "name": "INNERHOFER Christof",
-     "year": "1984",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "29",
-     "code": "104531",
-     "name": "CRAWFORD James",
+     "rank": 10,
+     "bib": "5",
+     "code": "104537",
+     "name": "ALEXANDER Cameron",
      "year": "1997",
      "noc": "CAN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.25",
+      "Diff. Time": "+1.39"
+     },
      "status": ""
     },
     {
-     "order": "30",
-     "bib": "30",
-     "code": "54371",
-     "name": "BABINSKY Stefan",
-     "year": "1996",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "31",
-     "bib": "31",
-     "code": "54320",
-     "name": "SCHWARZ Marco",
-     "year": "1995",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "32",
-     "bib": "32",
-     "code": "422732",
-     "name": "MCGRATH Atle Lie",
-     "year": "2000",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "33",
-     "bib": "33",
-     "code": "561397",
-     "name": "NARALOCNIK Nejc",
-     "year": "1999",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "34",
-     "bib": "34",
-     "code": "501987",
-     "name": "MONSEN Felix",
-     "year": "1994",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "35",
-     "bib": "35",
-     "code": "203243",
-     "name": "ROESLE Felix",
-     "year": "2005",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "36",
-     "bib": "36",
-     "code": "512694",
-     "name": "MANSER Sandro",
-     "year": "2005",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "37",
-     "bib": "37",
-     "code": "6190556",
-     "name": "CAILLOT Ken",
-     "year": "1998",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "38",
-     "bib": "38",
-     "code": "6531444",
-     "name": "ARVIDSSON Erik",
-     "year": "1996",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "39",
-     "bib": "39",
-     "code": "512549",
-     "name": "HILTBRAND Livio",
-     "year": "2003",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "40",
-     "bib": "40",
-     "code": "151238",
-     "name": "ZABYSTRAN Jan",
-     "year": "1998",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "41",
-     "bib": "41",
-     "code": "6292783",
-     "name": "MOLTENI Nicolo",
-     "year": "1998",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "42",
-     "bib": "42",
-     "code": "930024",
-     "name": "MAPLE Wiley",
-     "year": "1990",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "43",
-     "bib": "43",
-     "code": "6294638",
-     "name": "PERATHONER Max",
-     "year": "2003",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "44",
-     "bib": "44",
-     "code": "512410",
-     "name": "ZULAUF Gael",
-     "year": "2000",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "45",
-     "bib": "45",
-     "code": "512228",
-     "name": "KOHLER Marco",
-     "year": "1997",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "46",
-     "bib": "46",
-     "code": "54538",
-     "name": "RIESER Stefan",
-     "year": "1999",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "47",
-     "bib": "47",
-     "code": "6191134",
-     "name": "GAMEL SEIGNEUR Charles",
-     "year": "2002",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "48",
-     "bib": "48",
-     "code": "194298",
-     "name": "GIEZENDANNER Blaise",
-     "year": "1991",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "49",
-     "bib": "49",
-     "code": "512303",
-     "name": "BOISSET Arnaud",
-     "year": "1998",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "50",
-     "bib": "50",
-     "code": "6530104",
-     "name": "BENNETT Bryce",
-     "year": "1992",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "51",
-     "bib": "51",
-     "code": "202762",
-     "name": "JOCHER Simon",
-     "year": "1996",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "52",
+     "rank": 12,
      "bib": "52",
      "code": "512588",
      "name": "HAECHLER Lenz",
      "year": "2003",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.29",
+      "Diff. Time": "+1.43"
+     },
      "status": ""
     },
     {
-     "order": "53",
-     "bib": "53",
-     "code": "54481",
-     "name": "TRANINGER Manuel",
-     "year": "1998",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "rank": 13,
+     "bib": "12",
+     "code": "194873",
+     "name": "SARRAZIN Cyprien",
+     "year": "1994",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:43.32",
+      "Diff. Time": "+1.46"
+     },
      "status": ""
     },
     {
-     "order": "54",
-     "bib": "54",
-     "code": "6531520",
-     "name": "MORSE Sam",
+     "rank": 14,
+     "bib": "17",
+     "code": "6293445",
+     "name": "ALLIOD Benjamin Jacques",
+     "year": "2000",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:43.52",
+      "Diff. Time": "+1.66"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "34",
+     "code": "501987",
+     "name": "MONSEN Felix",
+     "year": "1994",
+     "noc": "SWE",
+     "cells": {
+      "Time": "1:43.53",
+      "Diff. Time": "+1.67"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "45",
+     "code": "512228",
+     "name": "KOHLER Marco",
+     "year": "1997",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:43.57",
+      "Diff. Time": "+1.71"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "38",
+     "code": "6531444",
+     "name": "ARVIDSSON Erik",
      "year": "1996",
      "noc": "USA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.58",
+      "Diff. Time": "+1.72"
+     },
      "status": ""
     },
     {
-     "order": "55",
-     "bib": "55",
-     "code": "54438",
-     "name": "PLOIER Andreas",
-     "year": "1997",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "56",
-     "bib": "56",
-     "code": "6190459",
-     "name": "ALPHAND Sam",
-     "year": "1997",
+     "rank": 18,
+     "bib": "48",
+     "code": "194298",
+     "name": "GIEZENDANNER Blaise",
+     "year": "1991",
      "noc": "FRA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.68",
+      "Diff. Time": "+1.82"
+     },
      "status": ""
     },
     {
-     "order": "57",
-     "bib": "57",
-     "code": "6190176",
-     "name": "BAILET Matthieu",
-     "year": "1996",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "58",
-     "bib": "58",
-     "code": "6294868",
-     "name": "BERNARDI Gregorio",
-     "year": "2004",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "59",
-     "bib": "59",
-     "code": "6294207",
-     "name": "ABBRUZZESE Marco",
-     "year": "2002",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "60",
+     "rank": 19,
      "bib": "60",
      "code": "104272",
      "name": "SEGER Brodie",
      "year": "1995",
      "noc": "CAN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:43.73",
+      "Diff. Time": "+1.87"
+     },
      "status": ""
     },
     {
-     "order": "61",
+     "rank": 19,
+     "bib": "25",
+     "code": "512281",
+     "name": "ROESTI Lars",
+     "year": "1998",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:43.73",
+      "Diff. Time": "+1.87"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "19",
+     "code": "511896",
+     "name": "MURISIER Justin",
+     "year": "1992",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:43.77",
+      "Diff. Time": "+1.91"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "20",
+     "code": "990081",
+     "name": "CASSE Mattia",
+     "year": "1990",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:43.83",
+      "Diff. Time": "+1.97"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "14",
+     "code": "6291625",
+     "name": "SCHIEDER Florian",
+     "year": "1995",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:44.01",
+      "Diff. Time": "+2.15"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "31",
+     "code": "54320",
+     "name": "SCHWARZ Marco",
+     "year": "1995",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:44.03",
+      "Diff. Time": "+2.17"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
      "bib": "61",
      "code": "104468",
      "name": "READ Jeffrey",
      "year": "1997",
      "noc": "CAN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:44.15",
+      "Diff. Time": "+2.29"
+     },
      "status": ""
     },
     {
-     "order": "62",
-     "bib": "62",
-     "code": "6290845",
-     "name": "BOSCA Guglielmo",
-     "year": "1993",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "63",
-     "bib": "63",
-     "code": "54733",
-     "name": "WIESER Vincent",
-     "year": "2002",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "64",
-     "bib": "64",
-     "code": "6191334",
-     "name": "ELEZI CANNAFERINA Alban",
-     "year": "2003",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "65",
-     "bib": "65",
-     "code": "6100011",
-     "name": "LESSARD Raphael",
-     "year": "2001",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "66",
-     "bib": "66",
-     "code": "6190726",
-     "name": "FRESQUET Adrien",
-     "year": "1999",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "67",
-     "bib": "67",
-     "code": "54678",
-     "name": "BACHLER Fabian",
-     "year": "2001",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "68",
-     "bib": "68",
-     "code": "6532790",
-     "name": "NELSON Isaiah",
-     "year": "2001",
+     "rank": 26,
+     "bib": "24",
+     "code": "6532123",
+     "name": "NEGOMIR Kyle",
+     "year": "1998",
      "noc": "USA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:44.21",
+      "Diff. Time": "+2.35"
+     },
      "status": ""
     },
     {
-     "order": "69",
+     "rank": 27,
+     "bib": "6",
+     "code": "291459",
+     "name": "PARIS Dominik",
+     "year": "1989",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:44.23",
+      "Diff. Time": "+2.37"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "49",
+     "code": "512303",
+     "name": "BOISSET Arnaud",
+     "year": "1998",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:44.26",
+      "Diff. Time": "+2.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "57",
+     "code": "6190176",
+     "name": "BAILET Matthieu",
+     "year": "1996",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:44.27",
+      "Diff. Time": "+2.41"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "29",
+     "code": "104531",
+     "name": "CRAWFORD James",
+     "year": "1997",
+     "noc": "CAN",
+     "cells": {
+      "Time": "1:44.29",
+      "Diff. Time": "+2.43"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "50",
+     "code": "6530104",
+     "name": "BENNETT Bryce",
+     "year": "1992",
+     "noc": "USA",
+     "cells": {
+      "Time": "1:44.33",
+      "Diff. Time": "+2.47"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
      "bib": "69",
      "code": "422707",
      "name": "MOELLER Fredrik",
      "year": "2000",
      "noc": "NOR",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:44.41",
+      "Diff. Time": "+2.55"
+     },
      "status": ""
     },
     {
-     "order": "70",
-     "bib": "70",
-     "code": "390041",
-     "name": "LUIK Juhan",
-     "year": "1997",
-     "noc": "EST",
-     "cells": {},
-     "rank": null,
+     "rank": 33,
+     "bib": "63",
+     "code": "54733",
+     "name": "WIESER Vincent",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:44.45",
+      "Diff. Time": "+2.59"
+     },
      "status": ""
     },
     {
-     "order": "71",
+     "rank": 34,
+     "bib": "44",
+     "code": "512410",
+     "name": "ZULAUF Gael",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:44.54",
+      "Diff. Time": "+2.68"
+     },
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "4",
+     "code": "561310",
+     "name": "HROBAT Miha",
+     "year": "1995",
+     "noc": "SLO",
+     "cells": {
+      "Time": "1:44.56",
+      "Diff. Time": "+2.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "26",
+     "code": "561255",
+     "name": "CATER Martin",
+     "year": "1992",
+     "noc": "SLO",
+     "cells": {
+      "Time": "1:44.73",
+      "Diff. Time": "+2.87"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "18",
+     "code": "422310",
+     "name": "SEJERSTED Adrian Smiseth",
+     "year": "1994",
+     "noc": "NOR",
+     "cells": {
+      "Time": "1:44.76",
+      "Diff. Time": "+2.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "36",
+     "code": "512694",
+     "name": "MANSER Sandro",
+     "year": "2005",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:44.77",
+      "Diff. Time": "+2.91"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "40",
+     "code": "151238",
+     "name": "ZABYSTRAN Jan",
+     "year": "1998",
+     "noc": "CZE",
+     "cells": {
+      "Time": "1:44.83",
+      "Diff. Time": "+2.97"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "3",
+     "code": "194167",
+     "name": "MUZATON Maxence",
+     "year": "1990",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:44.93",
+      "Diff. Time": "+3.07"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "53",
+     "code": "54481",
+     "name": "TRANINGER Manuel",
+     "year": "1998",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:45.03",
+      "Diff. Time": "+3.17"
+     },
+     "status": ""
+    },
+    {
+     "rank": 42,
+     "bib": "39",
+     "code": "512549",
+     "name": "HILTBRAND Livio",
+     "year": "2003",
+     "noc": "SUI",
+     "cells": {
+      "Time": "1:45.14",
+      "Diff. Time": "+3.28"
+     },
+     "status": ""
+    },
+    {
+     "rank": 43,
+     "bib": "54",
+     "code": "6531520",
+     "name": "MORSE Sam",
+     "year": "1996",
+     "noc": "USA",
+     "cells": {
+      "Time": "1:45.23",
+      "Diff. Time": "+3.37"
+     },
+     "status": ""
+    },
+    {
+     "rank": 44,
+     "bib": "41",
+     "code": "6292783",
+     "name": "MOLTENI Nicolo",
+     "year": "1998",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:45.29",
+      "Diff. Time": "+3.43"
+     },
+     "status": ""
+    },
+    {
+     "rank": 45,
+     "bib": "62",
+     "code": "6290845",
+     "name": "BOSCA Guglielmo",
+     "year": "1993",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:45.35",
+      "Diff. Time": "+3.49"
+     },
+     "status": ""
+    },
+    {
+     "rank": 46,
+     "bib": "59",
+     "code": "6294207",
+     "name": "ABBRUZZESE Marco",
+     "year": "2002",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:45.38",
+      "Diff. Time": "+3.52"
+     },
+     "status": ""
+    },
+    {
+     "rank": 47,
      "bib": "71",
      "code": "54628",
      "name": "FEURSTEIN Lukas",
      "year": "2001",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Time": "1:45.50",
+      "Diff. Time": "+3.64"
+     },
      "status": ""
     },
     {
-     "order": "72",
+     "rank": 48,
+     "bib": "65",
+     "code": "6100011",
+     "name": "LESSARD Raphael",
+     "year": "2001",
+     "noc": "CAN",
+     "cells": {
+      "Time": "1:45.51",
+      "Diff. Time": "+3.65"
+     },
+     "status": ""
+    },
+    {
+     "rank": 49,
+     "bib": "42",
+     "code": "930024",
+     "name": "MAPLE Wiley",
+     "year": "1990",
+     "noc": "USA",
+     "cells": {
+      "Time": "1:45.59",
+      "Diff. Time": "+3.73"
+     },
+     "status": ""
+    },
+    {
+     "rank": 50,
+     "bib": "30",
+     "code": "54371",
+     "name": "BABINSKY Stefan",
+     "year": "1996",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:45.60",
+      "Diff. Time": "+3.74"
+     },
+     "status": ""
+    },
+    {
+     "rank": 51,
+     "bib": "21",
+     "code": "6190179",
+     "name": "ALPHAND Nils",
+     "year": "1996",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:45.64",
+      "Diff. Time": "+3.78"
+     },
+     "status": ""
+    },
+    {
+     "rank": 52,
+     "bib": "64",
+     "code": "6191334",
+     "name": "ELEZI CANNAFERINA Alban",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:45.65",
+      "Diff. Time": "+3.79"
+     },
+     "status": ""
+    },
+    {
+     "rank": 53,
+     "bib": "27",
+     "code": "203096",
+     "name": "VOGT Luis",
+     "year": "2002",
+     "noc": "GER",
+     "cells": {
+      "Time": "1:45.77",
+      "Diff. Time": "+3.91"
+     },
+     "status": ""
+    },
+    {
+     "rank": 54,
+     "bib": "55",
+     "code": "54438",
+     "name": "PLOIER Andreas",
+     "year": "1997",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:45.82",
+      "Diff. Time": "+3.96"
+     },
+     "status": ""
+    },
+    {
+     "rank": 55,
+     "bib": "33",
+     "code": "561397",
+     "name": "NARALOCNIK Nejc",
+     "year": "1999",
+     "noc": "SLO",
+     "cells": {
+      "Time": "1:45.96",
+      "Diff. Time": "+4.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 55,
+     "bib": "28",
+     "code": "293006",
+     "name": "INNERHOFER Christof",
+     "year": "1984",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:45.96",
+      "Diff. Time": "+4.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 57,
+     "bib": "43",
+     "code": "6294638",
+     "name": "PERATHONER Max",
+     "year": "2003",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:46.10",
+      "Diff. Time": "+4.24"
+     },
+     "status": ""
+    },
+    {
+     "rank": 58,
+     "bib": "47",
+     "code": "6191134",
+     "name": "GAMEL SEIGNEUR Charles",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:46.20",
+      "Diff. Time": "+4.34"
+     },
+     "status": ""
+    },
+    {
+     "rank": 59,
+     "bib": "51",
+     "code": "202762",
+     "name": "JOCHER Simon",
+     "year": "1996",
+     "noc": "GER",
+     "cells": {
+      "Time": "1:46.40",
+      "Diff. Time": "+4.54"
+     },
+     "status": ""
+    },
+    {
+     "rank": 60,
+     "bib": "56",
+     "code": "6190459",
+     "name": "ALPHAND Sam",
+     "year": "1997",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:46.49",
+      "Diff. Time": "+4.63"
+     },
+     "status": ""
+    },
+    {
+     "rank": 61,
+     "bib": "46",
+     "code": "54538",
+     "name": "RIESER Stefan",
+     "year": "1999",
+     "noc": "AUT",
+     "cells": {
+      "Time": "1:46.69",
+      "Diff. Time": "+4.83"
+     },
+     "status": ""
+    },
+    {
+     "rank": 62,
+     "bib": "37",
+     "code": "6190556",
+     "name": "CAILLOT Ken",
+     "year": "1998",
+     "noc": "FRA",
+     "cells": {
+      "Time": "1:46.82",
+      "Diff. Time": "+4.96"
+     },
+     "status": ""
+    },
+    {
+     "rank": 63,
+     "bib": "35",
+     "code": "203243",
+     "name": "ROESLE Felix",
+     "year": "2005",
+     "noc": "GER",
+     "cells": {
+      "Time": "1:47.43",
+      "Diff. Time": "+5.57"
+     },
+     "status": ""
+    },
+    {
+     "rank": 64,
+     "bib": "58",
+     "code": "6294868",
+     "name": "BERNARDI Gregorio",
+     "year": "2004",
+     "noc": "ITA",
+     "cells": {
+      "Time": "1:47.79",
+      "Diff. Time": "+5.93"
+     },
+     "status": ""
+    },
+    {
+     "rank": 65,
+     "bib": "68",
+     "code": "6532790",
+     "name": "NELSON Isaiah",
+     "year": "2001",
+     "noc": "USA",
+     "cells": {
+      "Time": "1:48.02",
+      "Diff. Time": "+6.16"
+     },
+     "status": ""
+    },
+    {
+     "rank": 66,
+     "bib": "70",
+     "code": "390041",
+     "name": "LUIK Juhan",
+     "year": "1997",
+     "noc": "EST",
+     "cells": {
+      "Time": "1:48.39",
+      "Diff. Time": "+6.53"
+     },
+     "status": ""
+    },
+    {
+     "rank": 67,
+     "bib": "23",
+     "code": "54609",
+     "name": "EICHBERGER Stefan",
+     "year": "2000",
+     "noc": "AUT",
+     "cells": {
+      "Time": "5:58.05",
+      "Diff. Time": "+4:16.19"
+     },
+     "status": ""
+    },
+    {
+     "rank": 68,
+     "bib": "67",
+     "code": "54678",
+     "name": "BACHLER Fabian",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "Time": "11:25.69",
+      "Diff. Time": "+9:43.83"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
      "bib": "72",
      "code": "30488",
      "name": "GRAVIER Tiziano",
      "year": "2002",
      "noc": "ARG",
-     "cells": {},
+     "cells": {
+      "Time": ""
+     },
+     "status": "Did not finish"
+    },
+    {
      "rank": null,
-     "status": ""
+     "bib": "66",
+     "code": "6190726",
+     "name": "FRESQUET Adrien",
+     "year": "1999",
+     "noc": "FRA",
+     "cells": {
+      "Time": ""
+     },
+     "status": "Did not finish"
+    },
+    {
+     "rank": null,
+     "bib": "22",
+     "code": "512527",
+     "name": "MIGGIANO Alessio",
+     "year": "2002",
+     "noc": "SUI",
+     "cells": {
+      "Time": ""
+     },
+     "status": "Did not finish"
+    },
+    {
+     "rank": null,
+     "bib": "32",
+     "code": "422732",
+     "name": "MCGRATH Atle Lie",
+     "year": "2000",
+     "noc": "NOR",
+     "cells": {
+      "Time": ""
+     },
+     "status": "Did not start"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-01T19:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Official result"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "131701": {
    "columns": [],
