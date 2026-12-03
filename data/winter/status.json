@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T09:09:40.237187+00:00",
+ "updated_at": "2026-12-03T09:23:21.267284+00:00",
  "mode": "quick",
  "last_full": "2026-12-03T05:54:45.914745+00:00",
  "active": [
@@ -39,7 +39,7 @@
   },
   "short-track:isu-16202": {
    "ok": true,
-   "at": "2026-12-03T09:09:03.818230+00:00"
+   "at": "2026-12-03T09:19:49.915625+00:00"
   },
   "short-track:isu-16188": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "short-track": {
    "ok": true,
-   "at": "2026-12-03T09:09:03.818333+00:00"
+   "at": "2026-12-03T09:19:49.915715+00:00"
   },
   "figure-skating:isu-16076": {
    "ok": true,
@@ -147,7 +147,7 @@
   },
   "figure-skating": {
    "ok": true,
-   "at": "2026-12-03T09:09:04.662149+00:00"
+   "at": "2026-12-03T09:19:50.741617+00:00"
   },
   "speed-skating:ssr-2027_CHN_0001": {
    "ok": true,
@@ -159,7 +159,7 @@
   },
   "speed-skating:ssr-2027_NED_0001": {
    "ok": true,
-   "at": "2026-12-03T09:09:21.563457+00:00"
+   "at": "2026-12-03T09:20:08.202082+00:00"
   },
   "speed-skating:ssr-2027_NOR_0001": {
    "ok": true,
@@ -183,7 +183,7 @@
   },
   "speed-skating": {
    "ok": true,
-   "at": "2026-12-03T09:09:21.563572+00:00"
+   "at": "2026-12-03T09:20:08.202158+00:00"
   },
   "snowboard": {
    "ok": true,
@@ -276,28 +276,33 @@
    "at": "2026-11-30T23:59:23.804493+00:00"
   },
   "alpine:fis-62939": {
-   "ok": true,
-   "at": "2026-12-03T09:09:26.347901+00:00"
+   "ok": false,
+   "at": "2026-12-03T09:21:44.366102+00:00",
+   "error": "TimeoutError: The read operation timed out"
   },
   "freestyle:fis-62854": {
-   "ok": true,
-   "at": "2026-12-03T09:09:31.527285+00:00"
+   "ok": false,
+   "at": "2026-12-03T09:23:06.171909+00:00",
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "snowboard:fis-62865": {
-   "ok": true,
-   "at": "2026-12-03T09:09:32.643775+00:00"
+   "ok": false,
+   "at": "2026-12-03T09:23:13.702358+00:00",
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "cross-country:fis-63003": {
-   "ok": true,
-   "at": "2026-12-03T09:09:27.206624+00:00"
+   "ok": false,
+   "at": "2026-12-03T09:22:51.072356+00:00",
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "ski-jumping:fis-63026": {
-   "ok": true,
-   "at": "2026-12-03T09:09:28.074014+00:00"
+   "ok": false,
+   "at": "2026-12-03T09:22:58.647487+00:00",
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "biathlon:ibu-BT2627SWRLCP02": {
    "ok": false,
-   "at": "2026-12-03T09:09:40.177922+00:00",
+   "at": "2026-12-03T09:23:21.209851+00:00",
    "error": "HTTPError: HTTP Error 401: Unauthorized"
   }
  }
