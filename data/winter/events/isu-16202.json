@@ -18,7 +18,7 @@
   "live": "Men 1500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T08:50:53.603076+00:00",
+ "checked_at": "2026-12-04T09:01:49.328726+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -101,7 +101,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-04T08:32:00.000Z",
+   "start_utc": "2026-12-04T08:42:00.000Z",
    "title": "Men 1500 m",
    "round": "Quarterfinals",
    "event_result_id": 16447,
@@ -7438,7 +7438,7 @@
      "id": 23771,
      "name": "Quarterfinals",
      "status": "Live",
-     "start_utc": "2026-12-04T08:36:00.000Z",
+     "start_utc": "2026-12-04T08:42:47.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of five fastest third place skaters qualify for Semifinals.",
      "heats": [
       {
@@ -7522,15 +7522,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Shogo MIYATA",
          "noc": "JPN",
-         "time": "",
-         "qual": "",
+         "time": "2:27.711",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 9,
@@ -7538,35 +7538,11 @@
          "slug": "shogo-miyata"
         },
         {
-         "rank": null,
-         "name": "Benjamin SULLIVAN",
-         "noc": "USA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 113,
-         "lane": 3,
-         "slug": "benjamin-sullivan"
-        },
-        {
-         "rank": null,
-         "name": "Pietro MARINELLI",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 86,
-         "lane": 5,
-         "slug": "pietro-marinelli"
-        },
-        {
-         "rank": null,
+         "rank": 2,
          "name": "Daniil NIKOLAEV",
          "noc": "AIN2",
-         "time": "",
-         "qual": "",
+         "time": "2:27.738",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 126,
@@ -7574,10 +7550,34 @@
          "slug": "daniil-nikolaev"
         },
         {
-         "rank": null,
+         "rank": 3,
+         "name": "Zhanshuo LOU",
+         "noc": "HKG",
+         "time": "2:28.103",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 45,
+         "lane": 6,
+         "slug": "zhanshuo-lou"
+        },
+        {
+         "rank": 4,
+         "name": "Benjamin SULLIVAN",
+         "noc": "USA",
+         "time": "2:28.192",
+         "qual": "ADV",
+         "status": "",
+         "record": "",
+         "bib": 113,
+         "lane": 3,
+         "slug": "benjamin-sullivan"
+        },
+        {
+         "rank": 5,
          "name": "Mathieu PELLETIER",
          "noc": "CAN",
-         "time": "",
+         "time": "2:31.122",
          "qual": "",
          "status": "",
          "record": "",
@@ -7586,29 +7586,65 @@
          "slug": "mathieu-pelletier"
         },
         {
-         "rank": null,
-         "name": "Zhanshuo LOU",
-         "noc": "HKG",
-         "time": "",
+         "rank": 6,
+         "name": "Pietro MARINELLI",
+         "noc": "ITA",
+         "time": "2:41.230",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 45,
-         "lane": 6,
-         "slug": "zhanshuo-lou"
+         "bib": 86,
+         "lane": 5,
+         "slug": "pietro-marinelli"
         }
        ]
       },
       {
        "name": "Heat 3",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "William DANDJINOU",
+         "noc": "CAN",
+         "time": "2:15.353",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 4,
+         "slug": "william-dandjinou"
+        },
+        {
+         "rank": 2,
+         "name": "Semen ELISTRATOV",
+         "noc": "AIN2",
+         "time": "2:15.408",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 123,
+         "lane": 2,
+         "slug": "semen-elistratov"
+        },
+        {
+         "rank": 3,
+         "name": "Clayton DE CLEMENTE",
+         "noc": "USA",
+         "time": "2:15.477",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 25,
+         "lane": 3,
+         "slug": "clayton-de-clemente"
+        },
+        {
+         "rank": 4,
          "name": "Felix ROUSSEL",
          "noc": "CAN",
-         "time": "",
+         "time": "2:15.825",
          "qual": "",
          "status": "",
          "record": "",
@@ -7617,77 +7653,41 @@
          "slug": "felix-roussel"
         },
         {
-         "rank": null,
-         "name": "Semen ELISTRATOV",
-         "noc": "AIN2",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 123,
-         "lane": 2,
-         "slug": "semen-elistratov"
-        },
-        {
-         "rank": null,
-         "name": "Clayton DE CLEMENTE",
-         "noc": "USA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 25,
-         "lane": 3,
-         "slug": "clayton-de-clemente"
-        },
-        {
-         "rank": null,
-         "name": "William DANDJINOU",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 1,
-         "lane": 4,
-         "slug": "william-dandjinou"
-        },
-        {
-         "rank": null,
-         "name": "Samuel Oliver SULC",
-         "noc": "CZE",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 144,
-         "lane": 5,
-         "slug": "samuel-oliver-sulc"
-        },
-        {
-         "rank": null,
+         "rank": 5,
          "name": "Muhammed BOZDAG",
          "noc": "TUR",
-         "time": "",
+         "time": "2:16.571",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 109,
          "lane": 6,
          "slug": "muhammed-bozdag"
+        },
+        {
+         "rank": 6,
+         "name": "Samuel Oliver SULC",
+         "noc": "CZE",
+         "time": "2:17.566",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 144,
+         "lane": 5,
+         "slug": "samuel-oliver-sulc"
         }
        ]
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Live",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Dong Min SHIN",
          "noc": "KOR",
-         "time": "",
+         "time": "2:24.130",
          "qual": "",
          "status": "",
          "record": "",
@@ -7696,10 +7696,10 @@
          "slug": "dong-min-shin"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Bohao ZHANG",
          "noc": "CHN",
-         "time": "",
+         "time": "2:24.220",
          "qual": "",
          "status": "",
          "record": "",
@@ -7708,34 +7708,10 @@
          "slug": "bohao-zhang"
         },
         {
-         "rank": null,
-         "name": "Kazuki YOSHINAGA",
-         "noc": "JPN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 19,
-         "lane": 3,
-         "slug": "kazuki-yoshinaga"
-        },
-        {
-         "rank": null,
-         "name": "Tianyou WANG",
-         "noc": "CHN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 153,
-         "lane": 4,
-         "slug": "tianyou-wang"
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Kay HUISMAN",
          "noc": "NED",
-         "time": "",
+         "time": "2:24.430",
          "qual": "",
          "status": "",
          "record": "",
@@ -7744,16 +7720,40 @@
          "slug": "kay-huisman"
         },
         {
-         "rank": null,
+         "rank": 4,
+         "name": "Tianyou WANG",
+         "noc": "CHN",
+         "time": "2:24.600",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 153,
+         "lane": 4,
+         "slug": "tianyou-wang"
+        },
+        {
+         "rank": 5,
          "name": "Gleb IVCHENKO",
          "noc": "KAZ",
-         "time": "",
+         "time": "2:24.770",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 47,
          "lane": 6,
          "slug": "gleb-ivchenko"
+        },
+        {
+         "rank": 6,
+         "name": "Kazuki YOSHINAGA",
+         "noc": "JPN",
+         "time": "2:24.800",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 19,
+         "lane": 3,
+         "slug": "kazuki-yoshinaga"
         }
        ]
       },
@@ -9414,7 +9414,7 @@
    "distance": "Men 1500 m",
    "round": "Quarterfinals",
    "heat": "Heat 1",
-   "start_utc": "2026-12-04T08:36:00.000Z",
+   "start_utc": "2026-12-04T08:42:47.000Z",
    "rank": 4,
    "name": "Jeongmin LEE",
    "noc": "KOR",
@@ -9433,11 +9433,11 @@
    "distance": "Men 1500 m",
    "round": "Quarterfinals",
    "heat": "Heat 4",
-   "start_utc": "2026-12-04T08:36:00.000Z",
-   "rank": null,
+   "start_utc": "2026-12-04T08:42:47.000Z",
+   "rank": 1,
    "name": "Dong Min SHIN",
    "noc": "KOR",
-   "time": "",
+   "time": "2:24.130",
    "qual": "",
    "status": "",
    "record": "",
@@ -9452,7 +9452,7 @@
    "distance": "Men 1500 m",
    "round": "Quarterfinals",
    "heat": "Heat 5",
-   "start_utc": "2026-12-04T08:36:00.000Z",
+   "start_utc": "2026-12-04T08:42:47.000Z",
    "rank": null,
    "name": "Seochan BAE",
    "noc": "KOR",
@@ -9471,7 +9471,7 @@
    "distance": "Men 1500 m",
    "round": "Quarterfinals",
    "heat": "Heat 6",
-   "start_utc": "2026-12-04T08:36:00.000Z",
+   "start_utc": "2026-12-04T08:42:47.000Z",
    "rank": null,
    "name": "Jongun RIM",
    "noc": "KOR",
