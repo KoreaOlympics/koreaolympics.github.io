@@ -18,7 +18,7 @@
   "live": "Men 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T02:54:04.345453+00:00",
+ "checked_at": "2026-12-04T03:05:06.172947+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -45,7 +45,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-04T02:37:00.000Z",
+   "start_utc": "2026-12-04T02:35:00.000Z",
    "title": "Men 1000 m",
    "round": "Preliminaries",
    "event_result_id": 16445,
@@ -96,9 +96,9 @@
    "start_utc": "2026-12-04T07:52:00.000Z",
    "title": "Women 1500 m",
    "round": "Quarterfinals",
-   "event_result_id": 16446,
-   "round_id": 23784,
-   "type": "Singles"
+   "event_result_id": null,
+   "round_id": null,
+   "type": null
   },
   {
    "start_utc": "2026-12-04T08:32:00.000Z",
@@ -336,9 +336,9 @@
    "start_utc": "2026-12-06T04:02:00.000Z",
    "title": "Women 1500 m",
    "round": "Rep. Quarterfinals",
-   "event_result_id": 16446,
-   "round_id": 23785,
-   "type": "Singles"
+   "event_result_id": null,
+   "round_id": null,
+   "type": null
   },
   {
    "start_utc": "2026-12-06T04:27:00.000Z",
@@ -352,9 +352,9 @@
    "start_utc": "2026-12-06T04:42:00.000Z",
    "title": "Women 1500 m",
    "round": "Rep. Semifinals",
-   "event_result_id": 16446,
-   "round_id": 23786,
-   "type": "Singles"
+   "event_result_id": null,
+   "round_id": null,
+   "type": null
   },
   {
    "start_utc": "2026-12-06T06:05:00.000Z",
@@ -416,17 +416,17 @@
    "start_utc": "2026-12-06T08:21:00.000Z",
    "title": "Women 1500 m",
    "round": "Semifinals",
-   "event_result_id": 16446,
-   "round_id": 23787,
-   "type": "Singles"
+   "event_result_id": null,
+   "round_id": null,
+   "type": null
   },
   {
    "start_utc": "2026-12-06T08:59:00.000Z",
    "title": "Women 1500 m",
    "round": "Finals",
-   "event_result_id": 16446,
-   "round_id": 23788,
-   "type": "Singles"
+   "event_result_id": null,
+   "round_id": null,
+   "type": null
   },
   {
    "start_utc": "2026-12-06T09:19:00.000Z",
@@ -3114,15 +3114,15 @@
       },
       {
        "name": "Heat 6",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Bohao ZHANG",
          "noc": "CHN",
-         "time": "",
-         "qual": "",
+         "time": "1:27.406",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 42,
@@ -3130,11 +3130,11 @@
          "slug": "bohao-zhang"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Tobias Wolf",
          "noc": "AUT",
-         "time": "",
-         "qual": "",
+         "time": "1:27.791",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 52,
@@ -3142,22 +3142,22 @@
          "slug": "tobias-wolf"
         },
         {
-         "rank": null,
-         "name": "Peter Joseph GROSECLOSE",
-         "noc": "PHI",
-         "time": "",
+         "rank": 3,
+         "name": "Leon VISSER",
+         "noc": "NED",
+         "time": "1:27.837",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 102,
-         "lane": 3,
-         "slug": "peter-joseph-groseclose"
+         "bib": 158,
+         "lane": 5,
+         "slug": "leon-visser"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Asen GYUROV",
          "noc": "BUL",
-         "time": "",
+         "time": "1:28.476",
          "qual": "",
          "status": "",
          "record": "",
@@ -3167,29 +3167,41 @@
         },
         {
          "rank": null,
-         "name": "Leon VISSER",
-         "noc": "NED",
-         "time": "",
+         "name": "Peter Joseph GROSECLOSE",
+         "noc": "PHI",
+         "time": "DNS",
          "qual": "",
-         "status": "",
+         "status": "Did Not Start",
          "record": "",
-         "bib": 158,
-         "lane": 5,
-         "slug": "leon-visser"
+         "bib": 102,
+         "lane": 3,
+         "slug": "peter-joseph-groseclose"
         }
        ]
       },
       {
        "name": "Heat 7",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "Yuheng LI",
+         "noc": "CHN",
+         "time": "1:27.594",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 152,
+         "lane": 5,
+         "slug": "yuheng-li-1"
+        },
+        {
+         "rank": 2,
          "name": "Niels KINGMA",
          "noc": "NED",
-         "time": "",
-         "qual": "",
+         "time": "1:27.701",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 99,
@@ -3197,10 +3209,10 @@
          "slug": "niels-kingma"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Lucas Henry KOO",
          "noc": "BRA",
-         "time": "",
+         "time": "1:28.099",
          "qual": "",
          "status": "",
          "record": "",
@@ -3209,22 +3221,10 @@
          "slug": "lucas-henry-koo"
         },
         {
-         "rank": null,
-         "name": "Denis ORS",
-         "noc": "TUR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 40,
-         "lane": 3,
-         "slug": "denis-ors"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Samuel Oliver SULC",
          "noc": "CZE",
-         "time": "",
+         "time": "1:28.432",
          "qual": "",
          "status": "",
          "record": "",
@@ -3233,42 +3233,30 @@
          "slug": "samuel-oliver-sulc"
         },
         {
-         "rank": null,
-         "name": "Yuheng LI",
-         "noc": "CHN",
-         "time": "",
+         "rank": 5,
+         "name": "Denis ORS",
+         "noc": "TUR",
+         "time": "1:28.616",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 152,
-         "lane": 5,
-         "slug": "yuheng-li-1"
+         "bib": 40,
+         "lane": 3,
+         "slug": "denis-ors"
         }
        ]
       },
       {
        "name": "Heat 8",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Justin LIU",
-         "noc": "USA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 111,
-         "lane": 1,
-         "slug": "justin-liu"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Jeongmin LEE",
          "noc": "KOR",
-         "time": "",
-         "qual": "",
+         "time": "1:28.586",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 32,
@@ -3276,10 +3264,22 @@
          "slug": "jeongmin-lee"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Justin LIU",
+         "noc": "USA",
+         "time": "1:28.653",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 111,
+         "lane": 1,
+         "slug": "justin-liu"
+        },
+        {
+         "rank": 3,
          "name": "Maxim MAXIMOV",
          "noc": "BUL",
-         "time": "",
+         "time": "1:29.529",
          "qual": "",
          "status": "",
          "record": "",
@@ -3288,10 +3288,10 @@
          "slug": "maxim-maximov"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Kritsanapon PHUATRAKUL",
          "noc": "THA",
-         "time": "",
+         "time": "1:31.240",
          "qual": "",
          "status": "",
          "record": "",
@@ -3303,7 +3303,7 @@
       },
       {
        "name": "Heat 9",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -3599,51 +3599,6 @@
     }
    ]
   },
-  "16446": {
-   "title": "Women 1500 m",
-   "rounds": [
-    {
-     "id": 23784,
-     "name": "Quarterfinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-04T07:52:00.000Z",
-     "rule": "The first and second placed skaters from each race and up to a maximum of three fastest third place skaters qualify for Semifinals.",
-     "heats": []
-    },
-    {
-     "id": 23785,
-     "name": "Rep. Quarterfinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-06T04:02:00.000Z",
-     "rule": "The first and second placed skaters from each race and up to a maximum of four fastest third place skaters qualify for Rep. Semifinals.",
-     "heats": []
-    },
-    {
-     "id": 23786,
-     "name": "Rep. Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-06T04:42:00.000Z",
-     "rule": "The first placed skater from each race qualify for Semifinals.",
-     "heats": []
-    },
-    {
-     "id": 23787,
-     "name": "Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-06T08:21:00.000Z",
-     "rule": "The first and second placed skaters from each race and up to a maximum of one fastest third place skater qualify for Final, the third and fourth placed skaters from each race and up to a maximum of next two fastest fifth place skaters qualify for Final B.",
-     "heats": []
-    },
-    {
-     "id": 23788,
-     "name": "Finals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-06T08:59:00.000Z",
-     "rule": "",
-     "heats": []
-    }
-   ]
-  },
   "16440": {
    "title": "Mixed Team Relay",
    "rounds": [
@@ -3779,11 +3734,11 @@
    "round": "Preliminaries",
    "heat": "Heat 8",
    "start_utc": "2026-12-04T02:35:47.000Z",
-   "rank": null,
+   "rank": 1,
    "name": "Jeongmin LEE",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "1:28.586",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": 32,
