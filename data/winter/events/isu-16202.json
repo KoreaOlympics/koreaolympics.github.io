@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 5000 m Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T11:05:15.204172+00:00",
+ "checked_at": "2026-12-04T11:16:19.710135+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -9676,7 +9676,7 @@
     {
      "id": 23810,
      "name": "Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-04T10:27:27.000Z",
      "rule": "The first and second placed teams from each race qualify for Semifinals.",
      "heats": [
@@ -9835,15 +9835,15 @@
       },
       {
        "name": "Heat 4",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "People's Republic of China",
          "noc": "CHN",
-         "time": "",
-         "qual": "",
+         "time": "7:22.844",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -9851,11 +9851,11 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Japan",
          "noc": "JPN",
-         "time": "",
-         "qual": "",
+         "time": "7:22.899",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -9863,32 +9863,109 @@
          "slug": ""
         },
         {
-         "rank": null,
-         "name": "Belgium",
-         "noc": "BEL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 3,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Hungary",
          "noc": "HUN",
-         "time": "",
+         "time": "7:24.375",
          "qual": "",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 4,
          "slug": ""
+        },
+        {
+         "rank": 4,
+         "name": "Belgium",
+         "noc": "BEL",
+         "time": "7:24.413",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 3,
+         "slug": ""
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Italy",
+        "noc": "ITA",
+        "rank": 1,
+        "time": "6:49.918",
+        "qual": "Q"
+       },
+       {
+        "name": "Canada",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "7:14.398",
+        "qual": "Q"
+       },
+       {
+        "name": "People's Republic of China",
+        "noc": "CHN",
+        "rank": 1,
+        "time": "7:22.844",
+        "qual": "Q"
+       },
+       {
+        "name": "Republic of Korea",
+        "noc": "KOR",
+        "rank": 1,
+        "time": "7:39.845",
+        "qual": "Q"
+       },
+       {
+        "name": "Turkiye",
+        "noc": "TUR",
+        "rank": 2,
+        "time": "6:51.317",
+        "qual": "Q"
+       },
+       {
+        "name": "United States of America",
+        "noc": "USA",
+        "rank": 2,
+        "time": "7:15.614",
+        "qual": "Q"
+       },
+       {
+        "name": "Japan",
+        "noc": "JPN",
+        "rank": 2,
+        "time": "7:22.899",
+        "qual": "Q"
+       },
+       {
+        "name": "Ain2",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "7:39.908",
+        "qual": "Q"
+       }
+      ],
+      "races": [
+       [
+        "Italy (ITA)",
+        "Republic of Korea (KOR)",
+        "Turkiye (TUR)",
+        "Ain2 (AIN2)"
+       ],
+       [
+        "Canada (CAN)",
+        "People's Republic of China (CHN)",
+        "United States of America (USA)",
+        "Japan (JPN)"
+       ]
+      ]
+     }
     },
     {
      "id": 23811,
