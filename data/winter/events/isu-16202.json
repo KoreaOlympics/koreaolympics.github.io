@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Mixed Team Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T09:46:56.414707+00:00",
+ "checked_at": "2026-12-04T09:57:53.651496+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -9132,7 +9132,7 @@
     {
      "id": 23807,
      "name": "Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-04T09:33:28.000Z",
      "rule": "The first and second placed teams from each race and up to a maximum of two fastest third place teams qualify for Semifinals.",
      "heats": [
@@ -9170,7 +9170,7 @@
          "name": "Ain2",
          "noc": "AIN2",
          "time": "2:37.479",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": null,
@@ -9225,7 +9225,7 @@
          "name": "Kazakhstan",
          "noc": "KAZ",
          "time": "2:41.301",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": null,
@@ -9248,15 +9248,15 @@
       },
       {
        "name": "Heat 3",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Poland",
          "noc": "POL",
-         "time": "",
-         "qual": "",
+         "time": "2:38.169",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -9264,11 +9264,11 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Republic of Korea",
          "noc": "KOR",
-         "time": "",
-         "qual": "",
+         "time": "2:38.267",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -9276,32 +9276,109 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 3,
+         "name": "Hungary",
+         "noc": "HUN",
+         "time": "2:38.797",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 4,
+         "slug": ""
+        },
+        {
+         "rank": 4,
          "name": "Germany",
          "noc": "GER",
-         "time": "",
+         "time": "2:38.948",
          "qual": "",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 3,
          "slug": ""
-        },
-        {
-         "rank": null,
-         "name": "Hungary",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 4,
-         "slug": ""
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Netherlands",
+        "noc": "NED",
+        "rank": 1,
+        "time": "2:36.399",
+        "qual": "Q"
+       },
+       {
+        "name": "Canada",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "2:37.097",
+        "qual": "Q"
+       },
+       {
+        "name": "Poland",
+        "noc": "POL",
+        "rank": 1,
+        "time": "2:38.169",
+        "qual": "Q"
+       },
+       {
+        "name": "People's Republic of China",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "2:37.159",
+        "qual": "Q"
+       },
+       {
+        "name": "Italy",
+        "noc": "ITA",
+        "rank": 2,
+        "time": "2:37.166",
+        "qual": "Q"
+       },
+       {
+        "name": "Republic of Korea",
+        "noc": "KOR",
+        "rank": 2,
+        "time": "2:38.267",
+        "qual": "Q"
+       },
+       {
+        "name": "Ain2",
+        "noc": "AIN2",
+        "rank": 3,
+        "time": "2:37.479",
+        "qual": "q"
+       },
+       {
+        "name": "Hungary",
+        "noc": "HUN",
+        "rank": 3,
+        "time": "2:38.797",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Netherlands (NED)",
+        "People's Republic of China (CHN)",
+        "Italy (ITA)",
+        "Hungary (HUN)"
+       ],
+       [
+        "Canada (CAN)",
+        "Poland (POL)",
+        "Republic of Korea (KOR)",
+        "Ain2 (AIN2)"
+       ]
+      ]
+     }
     },
     {
      "id": 23808,
@@ -9902,11 +9979,11 @@
    "round": "Quarterfinals",
    "heat": "Heat 3",
    "start_utc": "2026-12-04T09:33:28.000Z",
-   "rank": null,
+   "rank": 2,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "2:38.267",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": null,
