@@ -18,7 +18,7 @@
   "live": "Men 1500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T03:37:45.534566+00:00",
+ "checked_at": "2026-12-04T03:48:39.613440+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -3730,20 +3730,20 @@
      "id": 23769,
      "name": "Heats",
      "status": "Live",
-     "start_utc": "2026-12-04T03:36:00.000Z",
+     "start_utc": "2026-12-04T03:36:51.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of six fastest third place skaters qualify for Quarterfinals.",
      "heats": [
       {
        "name": "Heat 1",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Daniil NIKOLAEV",
          "noc": "AIN2",
-         "time": "",
-         "qual": "",
+         "time": "2:25.075",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 126,
@@ -3751,10 +3751,34 @@
          "slug": "daniil-nikolaev"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Leon VISSER",
+         "noc": "NED",
+         "time": "2:25.097",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 158,
+         "lane": 7,
+         "slug": "leon-visser"
+        },
+        {
+         "rank": 3,
+         "name": "Metehan ATAN",
+         "noc": "TUR",
+         "time": "2:25.253",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 108,
+         "lane": 4,
+         "slug": "metehan-atan"
+        },
+        {
+         "rank": 4,
          "name": "Shuta MATSUZU",
          "noc": "JPN",
-         "time": "",
+         "time": "2:25.269",
          "qual": "",
          "status": "",
          "record": "",
@@ -3763,34 +3787,10 @@
          "slug": "shuta-matsuzu"
         },
         {
-         "rank": null,
-         "name": "Nicolas ANDERMANN",
-         "noc": "AUT",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 51,
-         "lane": 3,
-         "slug": "nicolas-andermann"
-        },
-        {
-         "rank": null,
-         "name": "Metehan ATAN",
-         "noc": "TUR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 108,
-         "lane": 4,
-         "slug": "metehan-atan"
-        },
-        {
-         "rank": null,
+         "rank": 5,
          "name": "David WU JIA WEI",
          "noc": "HUN",
-         "time": "",
+         "time": "2:25.595",
          "qual": "",
          "status": "",
          "record": "",
@@ -3799,42 +3799,42 @@
          "slug": "david-wu-jia-wei"
         },
         {
-         "rank": null,
+         "rank": 6,
+         "name": "Nicolas ANDERMANN",
+         "noc": "AUT",
+         "time": "2:28.055",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 51,
+         "lane": 3,
+         "slug": "nicolas-andermann"
+        },
+        {
+         "rank": 7,
          "name": "Yaroslav MOROZOV",
          "noc": "UKR",
-         "time": "",
+         "time": "2:30.262",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 150,
          "lane": 6,
          "slug": "yaroslav-morozov"
-        },
-        {
-         "rank": null,
-         "name": "Leon VISSER",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 158,
-         "lane": 7,
-         "slug": "leon-visser"
         }
        ]
       },
       {
        "name": "Heat 2",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Jeongmin LEE",
          "noc": "KOR",
-         "time": "",
-         "qual": "",
+         "time": "2:34.332",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 32,
@@ -3842,16 +3842,64 @@
          "slug": "jeongmin-lee"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Borisz Z MOLNAR",
+         "noc": "HUN",
+         "time": "2:34.861",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 151,
+         "lane": 6,
+         "slug": "borisz-z-molnar"
+        },
+        {
+         "rank": 3,
+         "name": "Aibek NASSEN",
+         "noc": "KAZ",
+         "time": "2:34.944",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 91,
+         "lane": 4,
+         "slug": "aibek-nassen"
+        },
+        {
+         "rank": 4,
+         "name": "Denis ORS",
+         "noc": "TUR",
+         "time": "2:35.273",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 40,
+         "lane": 7,
+         "slug": "denis-ors"
+        },
+        {
+         "rank": 5,
          "name": "Tobias WOLF",
          "noc": "AUT",
-         "time": "",
+         "time": "2:35.595",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 52,
          "lane": 2,
          "slug": "tobias-wolf"
+        },
+        {
+         "rank": 6,
+         "name": "Radek FAJKUS",
+         "noc": "CZE",
+         "time": "2:37.098",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 71,
+         "lane": 5,
+         "slug": "radek-fajkus"
         },
         {
          "rank": null,
@@ -3864,73 +3912,25 @@
          "bib": 102,
          "lane": 3,
          "slug": "peter-joseph-groseclose"
-        },
-        {
-         "rank": null,
-         "name": "Aibek NASSEN",
-         "noc": "KAZ",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 91,
-         "lane": 4,
-         "slug": "aibek-nassen"
-        },
-        {
-         "rank": null,
-         "name": "Radek FAJKUS",
-         "noc": "CZE",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 71,
-         "lane": 5,
-         "slug": "radek-fajkus"
-        },
-        {
-         "rank": null,
-         "name": "Borisz Z MOLNAR",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 151,
-         "lane": 6,
-         "slug": "borisz-z-molnar"
-        },
-        {
-         "rank": null,
-         "name": "Denis ORS",
-         "noc": "TUR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 40,
-         "lane": 7,
-         "slug": "denis-ors"
         }
        ]
       },
       {
        "name": "Heat 3",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Live",
+       "official": "Live",
        "competitors": [
         {
          "rank": null,
-         "name": "Brendan COREY",
-         "noc": "AUS",
+         "name": "Muhammed BOZDAG",
+         "noc": "TUR",
          "time": "",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 18,
-         "lane": 1,
-         "slug": "brendan-corey"
+         "bib": 109,
+         "lane": 3,
+         "slug": "muhammed-bozdag"
         },
         {
          "rank": null,
@@ -3946,18 +3946,6 @@
         },
         {
          "rank": null,
-         "name": "Muhammed BOZDAG",
-         "noc": "TUR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 109,
-         "lane": 3,
-         "slug": "muhammed-bozdag"
-        },
-        {
-         "rank": null,
          "name": "Tsz Fung KWOK",
          "noc": "HKG",
          "time": "",
@@ -3967,6 +3955,30 @@
          "bib": 80,
          "lane": 4,
          "slug": "tsz-fung-kwok"
+        },
+        {
+         "rank": null,
+         "name": "Brendan COREY",
+         "noc": "AUS",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 18,
+         "lane": 1,
+         "slug": "brendan-corey"
+        },
+        {
+         "rank": null,
+         "name": "Rafael SCHLOSSAREK",
+         "noc": "GER",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 157,
+         "lane": 7,
+         "slug": "rafael-schlossarek"
         },
         {
          "rank": null,
@@ -3991,18 +4003,6 @@
          "bib": 149,
          "lane": 6,
          "slug": "rostyslav-leontenko"
-        },
-        {
-         "rank": null,
-         "name": "Rafael SCHLOSSAREK",
-         "noc": "GER",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 157,
-         "lane": 7,
-         "slug": "rafael-schlossarek"
         }
        ]
       },
@@ -4630,12 +4630,12 @@
    "distance": "Men 1500 m",
    "round": "Heats",
    "heat": "Heat 2",
-   "start_utc": "2026-12-04T03:36:00.000Z",
-   "rank": null,
+   "start_utc": "2026-12-04T03:36:51.000Z",
+   "rank": 1,
    "name": "Jeongmin LEE",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "2:34.332",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": 32,
