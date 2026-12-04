@@ -18,7 +18,7 @@
   "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T03:15:59.569899+00:00",
+ "checked_at": "2026-12-04T03:26:50.062250+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -2799,7 +2799,7 @@
          "name": "Daniele ZAMPEDRI",
          "noc": "ITA",
          "time": "1:26.715",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 116,
@@ -2866,7 +2866,7 @@
          "name": "David WU JIA WEI",
          "noc": "HUN",
          "time": "1:26.447",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 83,
@@ -2933,7 +2933,7 @@
          "name": "Marten TAUBERT",
          "noc": "GER",
          "time": "1:28.177",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 79,
@@ -3000,7 +3000,7 @@
          "name": "Taiga SASAKI",
          "noc": "JPN",
          "time": "1:28.324",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 146,
@@ -3067,7 +3067,7 @@
          "name": "Yanghun Ben JUNG",
          "noc": "GER",
          "time": "1:27.912",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 78,
@@ -3134,7 +3134,7 @@
          "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "1:27.791",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 52,
@@ -3201,7 +3201,7 @@
          "name": "Niels KINGMA",
          "noc": "NED",
          "time": "1:27.701",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 99,
@@ -3268,7 +3268,7 @@
          "name": "Justin LIU",
          "noc": "USA",
          "time": "1:28.653",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 111,
@@ -3323,7 +3323,7 @@
          "name": "Marek PROCHAZKA",
          "noc": "CZE",
          "time": "1:27.758",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 72,
@@ -3425,15 +3425,15 @@
       },
       {
        "name": "Heat 11",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Daniil NIKOLAEV",
          "noc": "AIN2",
-         "time": "",
-         "qual": "",
+         "time": "1:26.724",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 126,
@@ -3441,11 +3441,11 @@
          "slug": "daniil-nikolaev"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Nicolas ANDERMANN",
          "noc": "AUT",
-         "time": "",
-         "qual": "",
+         "time": "1:27.067",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 51,
@@ -3453,10 +3453,10 @@
          "slug": "nicolas-andermann"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Radek FAJKUS",
          "noc": "CZE",
-         "time": "",
+         "time": "1:28.742",
          "qual": "",
          "status": "",
          "record": "",
@@ -3465,10 +3465,10 @@
          "slug": "radek-fajkus"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Kayshan Azri Putra FIRDAUS",
          "noc": "INA",
-         "time": "",
+         "time": "1:28.768",
          "qual": "",
          "status": "",
          "record": "",
@@ -3496,6 +3496,13 @@
         "noc": "AUS",
         "rank": 1,
         "time": "1:26.591",
+        "qual": "Q"
+       },
+       {
+        "name": "Daniil NIKOLAEV",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "1:26.724",
         "qual": "Q"
        },
        {
@@ -3553,34 +3560,107 @@
         "rank": 1,
         "time": "1:28.731",
         "qual": "Q"
+       },
+       {
+        "name": "David WU JIA WEI",
+        "noc": "HUN",
+        "rank": 2,
+        "time": "1:26.447",
+        "qual": "q"
+       },
+       {
+        "name": "Daniele ZAMPEDRI",
+        "noc": "ITA",
+        "rank": 2,
+        "time": "1:26.715",
+        "qual": "q"
+       },
+       {
+        "name": "Nicolas ANDERMANN",
+        "noc": "AUT",
+        "rank": 2,
+        "time": "1:27.067",
+        "qual": "q"
+       },
+       {
+        "name": "Niels KINGMA",
+        "noc": "NED",
+        "rank": 2,
+        "time": "1:27.701",
+        "qual": "q"
+       },
+       {
+        "name": "Marek PROCHAZKA",
+        "noc": "CZE",
+        "rank": 2,
+        "time": "1:27.758",
+        "qual": "q"
+       },
+       {
+        "name": "Tobias WOLF",
+        "noc": "AUT",
+        "rank": 2,
+        "time": "1:27.791",
+        "qual": "q"
+       },
+       {
+        "name": "Yanghun Ben JUNG",
+        "noc": "GER",
+        "rank": 2,
+        "time": "1:27.912",
+        "qual": "q"
+       },
+       {
+        "name": "Marten TAUBERT",
+        "noc": "GER",
+        "rank": 2,
+        "time": "1:28.177",
+        "qual": "q"
+       },
+       {
+        "name": "Taiga SASAKI",
+        "noc": "JPN",
+        "rank": 2,
+        "time": "1:28.324",
+        "qual": "q"
        }
       ],
       "races": [
        [
-        "Niall TREACY (GBR)"
+        "Niall TREACY (GBR)",
+        "Marek PROCHAZKA (CZE)",
+        "Tobias WOLF (AUT)"
        ],
        [
-        "Brendan COREY (AUS)"
+        "Brendan COREY (AUS)",
+        "Niels KINGMA (NED)",
+        "Yanghun Ben JUNG (GER)"
        ],
        [
-        "Lorenzo PREVITALI (ITA)"
+        "Daniil NIKOLAEV (AIN2)",
+        "Nicolas ANDERMANN (AUT)",
+        "Marten TAUBERT (GER)"
        ],
        [
-        "Bohao ZHANG (CHN)"
+        "Lorenzo PREVITALI (ITA)",
+        "Daniele ZAMPEDRI (ITA)",
+        "Taiga SASAKI (JPN)"
        ],
        [
-        "Yuheng LI (CHN)"
+        "Bohao ZHANG (CHN)",
+        "David WU JIA WEI (HUN)"
        ],
        [
-        "Kazuki YOSHINAGA (JPN)"
-       ],
-       [
-        "Clayton DE CLEMENTE (USA)",
+        "Yuheng LI (CHN)",
         "Adil GALIAKHMETOV (KAZ)"
        ],
        [
-        "Benjamin SULLIVAN (USA)",
+        "Kazuki YOSHINAGA (JPN)",
         "Jeongmin LEE (KOR)"
+       ],
+       [
+        "Clayton DE CLEMENTE (USA)",
+        "Benjamin SULLIVAN (USA)"
        ]
       ]
      }
