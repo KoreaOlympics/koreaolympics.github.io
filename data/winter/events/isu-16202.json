@@ -18,7 +18,7 @@
   "live": "Men 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T01:25:53.648027+00:00",
+ "checked_at": "2026-12-04T01:36:37.056439+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -29,7 +29,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-04T01:21:00.000Z",
+   "start_utc": "2026-12-04T01:24:00.000Z",
    "title": "Men 500 m",
    "round": "Preliminaries",
    "event_result_id": 16442,
@@ -1145,20 +1145,20 @@
      "id": 23813,
      "name": "Preliminaries",
      "status": "Live",
-     "start_utc": "2026-12-04T01:21:00.000Z",
+     "start_utc": "2026-12-04T01:24:35.000Z",
      "rule": "The first placed skater from each race and up to a maximum of ten fastest second place skaters qualify for Heats.",
      "heats": [
       {
        "name": "Heat 1",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "William DANDJINOU",
          "noc": "CAN",
-         "time": "",
-         "qual": "",
+         "time": "40.612",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 1,
@@ -1166,10 +1166,34 @@
          "slug": "william-dandjinou"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Rostyslav LEONTENKO",
+         "noc": "UKR",
+         "time": "41.847",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 149,
+         "lane": 5,
+         "slug": "rostyslav-leontenko"
+        },
+        {
+         "rank": 3,
+         "name": "Kayshan Azri Putra FIRDAUS",
+         "noc": "INA",
+         "time": "42.623",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 132,
+         "lane": 4,
+         "slug": "kayshan-azri-putra-firdaus"
+        },
+        {
+         "rank": 4,
          "name": "Tibor KOMERICKI",
          "noc": "SLO",
-         "time": "",
+         "time": "43.629",
          "qual": "",
          "status": "",
          "record": "",
@@ -1181,51 +1205,27 @@
          "rank": null,
          "name": "Tobias WOLF",
          "noc": "AUT",
-         "time": "",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
          "bib": 52,
          "lane": 3,
          "slug": "tobias-wolf"
-        },
-        {
-         "rank": null,
-         "name": "Rostyslav LEONTENKO",
-         "noc": "UKR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 149,
-         "lane": 5,
-         "slug": "rostyslav-leontenko"
-        },
-        {
-         "rank": null,
-         "name": "Kayshan Azri Putra FIRDAUS",
-         "noc": "INA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 132,
-         "lane": 4,
-         "slug": "kayshan-azri-putra-firdaus"
         }
        ]
       },
       {
        "name": "Heat 2",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Lorenzo PREVITALI",
          "noc": "ITA",
-         "time": "",
-         "qual": "",
+         "time": "41.012",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 48,
@@ -1233,10 +1233,22 @@
          "slug": "lorenzo-previtali"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Yuheng LI",
+         "noc": "CHN",
+         "time": "41.046",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 152,
+         "lane": 3,
+         "slug": "yuheng-li-1"
+        },
+        {
+         "rank": 3,
          "name": "Muhammed BOZDAG",
          "noc": "TUR",
-         "time": "",
+         "time": "41.831",
          "qual": "",
          "status": "",
          "record": "",
@@ -1245,22 +1257,10 @@
          "slug": "muhammed-bozdag"
         },
         {
-         "rank": null,
-         "name": "Yuheng LI",
-         "noc": "CHN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 152,
-         "lane": 3,
-         "slug": "yuheng-li-1"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Samuel Oliver SULC",
          "noc": "CZE",
-         "time": "",
+         "time": "41.837",
          "qual": "",
          "status": "",
          "record": "",
@@ -1269,10 +1269,10 @@
          "slug": "samuel-oliver-sulc"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Tymofii KHOKHELKO",
          "noc": "UKR",
-         "time": "",
+         "time": "41.972",
          "qual": "",
          "status": "",
          "record": "",
@@ -1284,15 +1284,27 @@
       },
       {
        "name": "Heat 3",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "Daniele ZAMPEDRI",
+         "noc": "ITA",
+         "time": "41.604",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 116,
+         "lane": 3,
+         "slug": "daniele-zampedri"
+        },
+        {
+         "rank": 2,
          "name": "Brendan COREY",
          "noc": "AUS",
-         "time": "",
-         "qual": "",
+         "time": "41.679",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 18,
@@ -1300,10 +1312,10 @@
          "slug": "brendan-corey"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Adriaan DEWAGTERE",
          "noc": "BEL",
-         "time": "",
+         "time": "41.932",
          "qual": "",
          "status": "",
          "record": "",
@@ -1312,54 +1324,42 @@
          "slug": "adriaan-dewagtere"
         },
         {
-         "rank": null,
-         "name": "Daniele ZAMPEDRI",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 116,
-         "lane": 3,
-         "slug": "daniele-zampedri"
-        },
-        {
-         "rank": null,
-         "name": "Munkh-Erdene ERDENEBILEG",
-         "noc": "MGL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 138,
-         "lane": 4,
-         "slug": "munkh-erdene-erdenebileg"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Marek PROCHAZKA",
          "noc": "CZE",
-         "time": "",
+         "time": "42.031",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 72,
          "lane": 5,
          "slug": "marek-prochazka"
+        },
+        {
+         "rank": 5,
+         "name": "Munkh-Erdene ERDENEBILEG",
+         "noc": "MGL",
+         "time": "1:11.109",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 138,
+         "lane": 4,
+         "slug": "munkh-erdene-erdenebileg"
         }
        ]
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Felix PIGEON",
          "noc": "POL",
-         "time": "",
-         "qual": "",
+         "time": "41.209",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 23,
@@ -1367,11 +1367,11 @@
          "slug": "felix-pigeon"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Nicolas ANDERMANN",
          "noc": "AUT",
-         "time": "",
-         "qual": "",
+         "time": "41.286",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 51,
@@ -1379,10 +1379,10 @@
          "slug": "nicolas-andermann"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Marten TAUBERT",
          "noc": "GER",
-         "time": "",
+         "time": "41.400",
          "qual": "",
          "status": "",
          "record": "",
@@ -1391,10 +1391,10 @@
          "slug": "marten-taubert"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Martin PRANTL",
          "noc": "CRO",
-         "time": "",
+         "time": "42.411",
          "qual": "",
          "status": "",
          "record": "",
@@ -1403,10 +1403,10 @@
          "slug": "martin-prantl"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Yaroslav MOROZOV",
          "noc": "UKR",
-         "time": "",
+         "time": "43.360",
          "qual": "",
          "status": "",
          "record": "",
@@ -1418,7 +1418,7 @@
       },
       {
        "name": "Heat 5",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -2229,7 +2229,7 @@
    "distance": "Men 500 m",
    "round": "Preliminaries",
    "heat": "Heat 8",
-   "start_utc": "2026-12-04T01:21:00.000Z",
+   "start_utc": "2026-12-04T01:24:35.000Z",
    "rank": null,
    "name": "Dong Min SHIN",
    "noc": "KOR",
