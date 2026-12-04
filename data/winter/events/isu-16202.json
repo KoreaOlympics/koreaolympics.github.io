@@ -18,7 +18,7 @@
   "live": "Women 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T05:40:37.985829+00:00",
+ "checked_at": "2026-12-04T05:41:51.488721+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -96,9 +96,9 @@
    "start_utc": "2026-12-04T07:52:00.000Z",
    "title": "Women 1500 m",
    "round": "Quarterfinals",
-   "event_result_id": null,
-   "round_id": null,
-   "type": null
+   "event_result_id": 16592,
+   "round_id": 23821,
+   "type": "Singles"
   },
   {
    "start_utc": "2026-12-04T08:32:00.000Z",
@@ -336,9 +336,9 @@
    "start_utc": "2026-12-06T04:02:00.000Z",
    "title": "Women 1500 m",
    "round": "Rep. Quarterfinals",
-   "event_result_id": null,
-   "round_id": null,
-   "type": null
+   "event_result_id": 16592,
+   "round_id": 23822,
+   "type": "Singles"
   },
   {
    "start_utc": "2026-12-06T04:27:00.000Z",
@@ -352,9 +352,9 @@
    "start_utc": "2026-12-06T04:42:00.000Z",
    "title": "Women 1500 m",
    "round": "Rep. Semifinals",
-   "event_result_id": null,
-   "round_id": null,
-   "type": null
+   "event_result_id": 16592,
+   "round_id": 23823,
+   "type": "Singles"
   },
   {
    "start_utc": "2026-12-06T06:05:00.000Z",
@@ -416,17 +416,17 @@
    "start_utc": "2026-12-06T08:21:00.000Z",
    "title": "Women 1500 m",
    "round": "Semifinals",
-   "event_result_id": null,
-   "round_id": null,
-   "type": null
+   "event_result_id": 16592,
+   "round_id": 23824,
+   "type": "Singles"
   },
   {
    "start_utc": "2026-12-06T08:59:00.000Z",
    "title": "Women 1500 m",
    "round": "Finals",
-   "event_result_id": null,
-   "round_id": null,
-   "type": null
+   "event_result_id": 16592,
+   "round_id": 23825,
+   "type": "Singles"
   },
   {
    "start_utc": "2026-12-06T09:19:00.000Z",
@@ -1121,7 +1121,7 @@
          "name": "Aurelie LEVEQUE",
          "noc": "FRA",
          "time": "44.255",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 31,
@@ -1223,15 +1223,15 @@
       },
       {
        "name": "Heat 3",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
          "rank": 1,
          "name": "Danae BLAIS",
          "noc": "CAN",
-         "time": "42.750",
-         "qual": "",
+         "time": "42.743",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 25,
@@ -1242,8 +1242,8 @@
          "rank": 2,
          "name": "Valentina ASCIC",
          "noc": "CRO",
-         "time": "43.930",
-         "qual": "",
+         "time": "43.918",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 29,
@@ -1254,8 +1254,8 @@
          "rank": 3,
          "name": "Natalia MALISZEWSKA",
          "noc": "POL",
-         "time": "44.160",
-         "qual": "",
+         "time": "44.147",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 17,
@@ -1266,7 +1266,7 @@
          "rank": 4,
          "name": "Chien Hua HUANG",
          "noc": "TPE",
-         "time": "44.340",
+         "time": "44.328",
          "qual": "",
          "status": "",
          "record": "",
@@ -1275,10 +1275,10 @@
          "slug": "chien-hua-huang"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Ji Hyun CHOI",
          "noc": "KOR",
-         "time": "",
+         "time": "1:02.934",
          "qual": "",
          "status": "",
          "record": "",
@@ -1290,7 +1290,7 @@
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -5213,6 +5213,51 @@
     }
    ]
   },
+  "16592": {
+   "title": "Women 1500 m",
+   "rounds": [
+    {
+     "id": 23821,
+     "name": "Quarterfinals",
+     "status": "Scheduled",
+     "start_utc": "2026-12-04T07:52:00.000Z",
+     "rule": "The first and second placed skaters from each race and up to a maximum of three fastest third place skaters qualify for Semifinals.",
+     "heats": []
+    },
+    {
+     "id": 23822,
+     "name": "Rep. Quarterfinals",
+     "status": "Scheduled",
+     "start_utc": "2026-12-06T04:02:00.000Z",
+     "rule": "The first and second placed skaters from each race and up to a maximum of four fastest third place skaters qualify for Rep. Semifinals.",
+     "heats": []
+    },
+    {
+     "id": 23823,
+     "name": "Rep. Semifinals",
+     "status": "Scheduled",
+     "start_utc": "2026-12-06T04:42:00.000Z",
+     "rule": "The first placed skater from each race qualify for Semifinals.",
+     "heats": []
+    },
+    {
+     "id": 23824,
+     "name": "Semifinals",
+     "status": "Scheduled",
+     "start_utc": "2026-12-06T08:21:00.000Z",
+     "rule": "The first and second placed skaters from each race and up to a maximum of one fastest third place skater qualify for Final, the third and fourth placed skaters from each race and up to a maximum of next two fastest fifth place skaters qualify for Final B.",
+     "heats": []
+    },
+    {
+     "id": 23825,
+     "name": "Finals",
+     "status": "Scheduled",
+     "start_utc": "2026-12-06T08:59:00.000Z",
+     "rule": "",
+     "heats": []
+    }
+   ]
+  },
   "16440": {
    "title": "Mixed Team Relay",
    "rounds": [
@@ -5329,10 +5374,10 @@
    "round": "Heats",
    "heat": "Heat 3",
    "start_utc": "2026-12-04T05:30:47.000Z",
-   "rank": null,
+   "rank": 5,
    "name": "Ji Hyun CHOI",
    "noc": "KOR",
-   "time": "",
+   "time": "1:02.934",
    "qual": "",
    "status": "",
    "record": "",
