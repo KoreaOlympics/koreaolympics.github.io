@@ -18,7 +18,7 @@
   "live": "Men 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T07:32:54.879540+00:00",
+ "checked_at": "2026-12-04T07:33:51.165374+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -5777,7 +5777,7 @@
      "id": 23778,
      "name": "Heats",
      "status": "Live",
-     "start_utc": "2026-12-04T07:14:00.000Z",
+     "start_utc": "2026-12-04T07:17:00.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of two fastest third place skaters qualify for Quarterfinals.",
      "heats": [
       {
@@ -5814,7 +5814,7 @@
          "name": "Zixia ZHANG",
          "noc": "CHN",
          "time": "1:25.152",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 69,
@@ -5984,13 +5984,37 @@
       {
        "name": "Heat 4",
        "status": "Finished",
-       "official": "Live",
+       "official": "Official",
        "competitors": [
+        {
+         "rank": 1,
+         "name": "Benjamin SULLIVAN",
+         "noc": "USA",
+         "time": "1:24.670",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 113,
+         "lane": 4,
+         "slug": "benjamin-sullivan"
+        },
+        {
+         "rank": 2,
+         "name": "Felix ROUSSEL",
+         "noc": "CAN",
+         "time": "1:24.676",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 11,
+         "lane": 1,
+         "slug": "felix-roussel"
+        },
         {
          "rank": 3,
          "name": "Marek PROCHAZKA",
          "noc": "CZE",
-         "time": "1:26.040",
+         "time": "1:26.031",
          "qual": "",
          "status": "",
          "record": "",
@@ -5999,35 +6023,11 @@
          "slug": "marek-prochazka"
         },
         {
-         "rank": null,
-         "name": "Benjamin SULLIVAN",
-         "noc": "USA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 113,
-         "lane": 4,
-         "slug": "benjamin-sullivan"
-        },
-        {
-         "rank": null,
-         "name": "Felix ROUSSEL",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 11,
-         "lane": 1,
-         "slug": "felix-roussel"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Felix PIGEON",
          "noc": "POL",
-         "time": "",
-         "qual": "",
+         "time": "1:53.795",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 23,
@@ -6038,9 +6038,9 @@
          "rank": null,
          "name": "Luca SPECHENHAUSER",
          "noc": "ITA",
-         "time": "",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
          "bib": 24,
          "lane": 2,
@@ -6050,7 +6050,7 @@
       },
       {
        "name": "Heat 5",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -7728,7 +7728,7 @@
    "distance": "Men 1000 m",
    "round": "Heats",
    "heat": "Heat 2",
-   "start_utc": "2026-12-04T07:14:00.000Z",
+   "start_utc": "2026-12-04T07:17:00.000Z",
    "rank": 4,
    "name": "Taesung KIM",
    "noc": "KOR",
@@ -7747,7 +7747,7 @@
    "distance": "Men 1000 m",
    "round": "Heats",
    "heat": "Heat 3",
-   "start_utc": "2026-12-04T07:14:00.000Z",
+   "start_utc": "2026-12-04T07:17:00.000Z",
    "rank": 5,
    "name": "Jeongmin LEE",
    "noc": "KOR",
@@ -7766,7 +7766,7 @@
    "distance": "Men 1000 m",
    "round": "Heats",
    "heat": "Heat 6",
-   "start_utc": "2026-12-04T07:14:00.000Z",
+   "start_utc": "2026-12-04T07:17:00.000Z",
    "rank": null,
    "name": "Jongun RIM",
    "noc": "KOR",
@@ -7785,7 +7785,7 @@
    "distance": "Men 1000 m",
    "round": "Heats",
    "heat": "Heat 7",
-   "start_utc": "2026-12-04T07:14:00.000Z",
+   "start_utc": "2026-12-04T07:17:00.000Z",
    "rank": null,
    "name": "Seochan BAE",
    "noc": "KOR",
