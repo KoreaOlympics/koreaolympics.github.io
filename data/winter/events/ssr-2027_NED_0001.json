@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NED_0001/schedule"
  },
- "checked_at": "2026-12-04T16:42:57.249717+00:00",
+ "checked_at": "2026-12-04T16:54:10.134033+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T13:50:00Z",
@@ -868,8 +868,8 @@
   "3": {
    "title": "1000m Women Division B",
    "start_utc": "2026-12-04T16:15:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "1,000 Meter",
    "division": "B",
    "start_list": false,
@@ -915,6 +915,19 @@
     },
     {
      "rank": 4,
+     "name": "Ellia Smeding",
+     "noc": "GBR",
+     "time": "1:17.611",
+     "behind": "1.354",
+     "lane": "I",
+     "pair": 12,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 5,
      "name": "Sofie Adeberg",
      "noc": "GER",
      "time": "1:17.698",
@@ -927,7 +940,7 @@
      "official": true
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Arina Ilyachshenko",
      "noc": "KAZ",
      "time": "1:17.891",
@@ -940,7 +953,7 @@
      "official": true
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Rose Laliberte-Roy",
      "noc": "CAN",
      "time": "1:17.901",
@@ -953,7 +966,7 @@
      "official": true
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Hanna Damaratskaya",
      "noc": "AIN1",
      "time": "1:18.092",
@@ -966,7 +979,7 @@
      "official": true
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Ying-Chu Chen",
      "noc": "TPE",
      "time": "1:18.204",
@@ -979,7 +992,7 @@
      "official": true
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Kristina Silaeva",
      "noc": "KAZ",
      "time": "1:18.230",
@@ -992,7 +1005,7 @@
      "official": true
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Hana Noake",
      "noc": "JPN",
      "time": "1:18.483",
@@ -1005,7 +1018,7 @@
      "official": true
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Martyna Baran",
      "noc": "POL",
      "time": "1:19.132",
@@ -1018,7 +1031,7 @@
      "official": true
     },
     {
-     "rank": 12,
+     "rank": 13,
      "name": "Isabelle van Elst",
      "noc": "BEL",
      "time": "1:19.180",
@@ -1031,7 +1044,7 @@
      "official": true
     },
     {
-     "rank": 13,
+     "rank": 14,
      "name": "Shihui Yu",
      "noc": "CHN",
      "time": "1:19.227",
@@ -1044,7 +1057,7 @@
      "official": true
     },
     {
-     "rank": 14,
+     "rank": 15,
      "name": "Inessa Shumekova",
      "noc": "KAZ",
      "time": "1:19.368",
@@ -1057,7 +1070,7 @@
      "official": true
     },
     {
-     "rank": 15,
+     "rank": 16,
      "name": "Kimi Goetz",
      "noc": "USA",
      "time": "1:19.423",
@@ -1070,7 +1083,20 @@
      "official": true
     },
     {
-     "rank": 16,
+     "rank": 17,
+     "name": "Chrysta Rands-Evans",
+     "noc": "USA",
+     "time": "1:19.582",
+     "behind": "3.325",
+     "lane": "O",
+     "pair": 12,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 18,
      "name": "Mathilde Pedronno",
      "noc": "FRA",
      "time": "1:19.895",
@@ -1083,7 +1109,7 @@
      "official": true
     },
     {
-     "rank": 17,
+     "rank": 19,
      "name": "Marlen Ehseluns",
      "noc": "GER",
      "time": "1:20.443",
@@ -1096,7 +1122,7 @@
      "official": true
     },
     {
-     "rank": 18,
+     "rank": 20,
      "name": "Piper Yde",
      "noc": "USA",
      "time": "1:20.455",
@@ -1109,7 +1135,7 @@
      "official": true
     },
     {
-     "rank": 19,
+     "rank": 21,
      "name": "Laura Kivioja",
      "noc": "FIN",
      "time": "1:21.538",
@@ -1122,7 +1148,7 @@
      "official": true
     },
     {
-     "rank": 20,
+     "rank": 22,
      "name": "Sara Cabrera",
      "noc": "ESP",
      "time": "1:22.434",
@@ -1135,7 +1161,7 @@
      "official": true
     },
     {
-     "rank": 21,
+     "rank": 23,
      "name": "Hanna Biro",
      "noc": "HUN",
      "time": "1:23.246",
@@ -1148,7 +1174,7 @@
      "official": true
     },
     {
-     "rank": 22,
+     "rank": 24,
      "name": "Jessica Carolina Santos Rodrigues",
      "noc": "POR",
      "time": "1:23.486",
@@ -1159,43 +1185,17 @@
      "status": 0,
      "points": null,
      "official": true
-    },
-    {
-     "rank": null,
-     "name": "Ellia Smeding",
-     "noc": "GBR",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 12,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Chrysta Rands-Evans",
-     "noc": "USA",
-     "time": "",
-     "behind": "",
-     "lane": "O",
-     "pair": 12,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
     }
    ]
   },
   "4": {
    "title": "5000m Women",
    "start_utc": "2026-12-04T17:55:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "5,000 Meter",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
