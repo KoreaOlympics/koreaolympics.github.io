@@ -18,7 +18,7 @@
   "live": "Women 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T01:04:17.480564+00:00",
+ "checked_at": "2026-12-04T01:15:09.809513+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -517,15 +517,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Alena KRYLOVA",
          "noc": "AIN2",
-         "time": "",
-         "qual": "",
+         "time": "44.320",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 92,
@@ -533,22 +533,34 @@
          "slug": "alena-krylova"
         },
         {
-         "rank": null,
-         "name": "Katia FILIPPI",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
+         "rank": 2,
+         "name": "Natalia MALISZEWSKA",
+         "noc": "POL",
+         "time": "44.427",
+         "qual": "Q",
          "status": "",
          "record": "",
-         "bib": 101,
-         "lane": 2,
-         "slug": "katia-filippi-1"
+         "bib": 17,
+         "lane": 4,
+         "slug": "natalia-maliszewska"
         },
         {
-         "rank": null,
+         "rank": 3,
+         "name": "Kira Judit AMSCHL",
+         "noc": "HUN",
+         "time": "44.690",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 110,
+         "lane": 5,
+         "slug": "kira-judit-amschl"
+        },
+        {
+         "rank": 4,
          "name": "Ayano SEKIGUCHI",
          "noc": "JPN",
-         "time": "",
+         "time": "44.807",
          "qual": "",
          "status": "",
          "record": "",
@@ -557,78 +569,30 @@
          "slug": "ayano-sekiguchi"
         },
         {
-         "rank": null,
-         "name": "Natalia MALISZEWSKA",
-         "noc": "POL",
-         "time": "",
+         "rank": 5,
+         "name": "Katia FILIPPI",
+         "noc": "ITA",
+         "time": "DNF",
          "qual": "",
-         "status": "",
+         "status": "Did Not Finish",
          "record": "",
-         "bib": 17,
-         "lane": 4,
-         "slug": "natalia-maliszewska"
-        },
-        {
-         "rank": null,
-         "name": "Kira Judit AMSCHL",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 110,
-         "lane": 5,
-         "slug": "kira-judit-amschl"
+         "bib": 101,
+         "lane": 2,
+         "slug": "katia-filippi-1"
         }
        ]
       },
       {
        "name": "Heat 3",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Aurelie LEVEQUE",
-         "noc": "FRA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 31,
-         "lane": 1,
-         "slug": "aurelie-leveque"
-        },
-        {
-         "rank": null,
-         "name": "Ching Yan LAM",
-         "noc": "HKG",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 97,
-         "lane": 2,
-         "slug": "ching-yan-lam"
-        },
-        {
-         "rank": null,
-         "name": "Maja Dora SOMODI",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 32,
-         "lane": 3,
-         "slug": "maja-dora-somodi"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Yelyzaveta SYDORKO",
          "noc": "UKR",
-         "time": "",
-         "qual": "",
+         "time": "44.449",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 106,
@@ -636,42 +600,66 @@
          "slug": "yelyzaveta-sydorko"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Aurelie LEVEQUE",
+         "noc": "FRA",
+         "time": "44.756",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 31,
+         "lane": 1,
+         "slug": "aurelie-leveque"
+        },
+        {
+         "rank": 3,
+         "name": "Maja Dora SOMODI",
+         "noc": "HUN",
+         "time": "44.802",
+         "qual": "p",
+         "status": "",
+         "record": "",
+         "bib": 32,
+         "lane": 3,
+         "slug": "maja-dora-somodi"
+        },
+        {
+         "rank": 4,
          "name": "Diede VAN OORSCHOT",
          "noc": "NED",
-         "time": "",
+         "time": "44.884",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 36,
          "lane": 5,
          "slug": "diede-van-oorschot"
+        },
+        {
+         "rank": 5,
+         "name": "Ching Yan LAM",
+         "noc": "HKG",
+         "time": "45.106",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 97,
+         "lane": 2,
+         "slug": "ching-yan-lam"
         }
        ]
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Eva GRENOUILLOUX",
-         "noc": "FRA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 59,
-         "lane": 1,
-         "slug": "eva-grenouilloux"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Haruna NAGAMORI",
          "noc": "JPN",
-         "time": "",
-         "qual": "",
+         "time": "45.252",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 69,
@@ -679,11 +667,23 @@
          "slug": "haruna-nagamori"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Eva GRENOUILLOUX",
+         "noc": "FRA",
+         "time": "45.345",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 59,
+         "lane": 1,
+         "slug": "eva-grenouilloux"
+        },
+        {
+         "rank": 3,
          "name": "Lia MEAD",
          "noc": "NZL",
-         "time": "",
-         "qual": "",
+         "time": "45.420",
+         "qual": "p",
          "status": "",
          "record": "",
          "bib": 81,
@@ -691,34 +691,34 @@
          "slug": "lia-mead"
         },
         {
-         "rank": null,
-         "name": "Thanutchaya CHATTHAISONG",
-         "noc": "THA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 102,
-         "lane": 4,
-         "slug": "thanutchaya-chatthaisong"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Paula KUHNT TORZEWSKI",
          "noc": "GER",
-         "time": "",
+         "time": "45.697",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 109,
          "lane": 5,
          "slug": "paula-kuhnt-torzewski"
+        },
+        {
+         "rank": 5,
+         "name": "Thanutchaya CHATTHAISONG",
+         "noc": "THA",
+         "time": "45.805",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 102,
+         "lane": 4,
+         "slug": "thanutchaya-chatthaisong"
         }
        ]
       },
       {
        "name": "Heat 5",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -961,7 +961,7 @@
      "name": "Preliminaries",
      "status": "Scheduled",
      "start_utc": "2026-12-04T01:21:00.000Z",
-     "rule": "The first placed skater from each race and up to a maximum of nine fastest second place skaters qualify for Heats.",
+     "rule": "The first placed skater from each race and up to a maximum of ten fastest second place skaters qualify for Heats.",
      "heats": []
     },
     {
