@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T01:47:21.236183+00:00",
+ "checked_at": "2026-12-04T01:58:03.768600+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -1144,7 +1144,7 @@
     {
      "id": 23813,
      "name": "Preliminaries",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-04T01:24:35.000Z",
      "rule": "The first placed skater from each race and up to a maximum of ten fastest second place skaters qualify for Heats.",
      "heats": [
@@ -1170,7 +1170,7 @@
          "name": "Rostyslav LEONTENKO",
          "noc": "UKR",
          "time": "41.847",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 149,
@@ -1237,7 +1237,7 @@
          "name": "Yuheng LI",
          "noc": "CHN",
          "time": "41.046",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 152,
@@ -1304,7 +1304,7 @@
          "name": "Brendan COREY",
          "noc": "AUS",
          "time": "41.679",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 18,
@@ -1371,7 +1371,7 @@
          "name": "Nicolas ANDERMANN",
          "noc": "AUT",
          "time": "41.286",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 51,
@@ -1438,7 +1438,7 @@
          "name": "Lukasz KUCZYNSKI",
          "noc": "POL",
          "time": "41.606",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 39,
@@ -1505,7 +1505,7 @@
          "name": "Tamirlan ZHOLDAS",
          "noc": "KAZ",
          "time": "41.268",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 95,
@@ -1572,7 +1572,7 @@
          "name": "Pavel SITNIKOV",
          "noc": "AIN2",
          "time": "40.866",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 154,
@@ -1639,7 +1639,7 @@
          "name": "Dong Min SHIN",
          "noc": "KOR",
          "time": "41.112",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 16,
@@ -1686,15 +1686,27 @@
       },
       {
        "name": "Heat 9",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "Yuchen ZHONG",
+         "noc": "CHN",
+         "time": "41.147",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 159,
+         "lane": 5,
+         "slug": "yuchen-zhong"
+        },
+        {
+         "rank": 2,
          "name": "Shuta MATSUZU",
          "noc": "JPN",
-         "time": "",
-         "qual": "",
+         "time": "41.384",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 89,
@@ -1702,10 +1714,10 @@
          "slug": "shuta-matsuzu"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Yanghun Ben JUNG",
          "noc": "GER",
-         "time": "",
+         "time": "41.493",
          "qual": "",
          "status": "",
          "record": "",
@@ -1714,10 +1726,10 @@
          "slug": "yanghun-ben-jung"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Aleyandro RIVERO MAERSCHALCK",
          "noc": "BEL",
-         "time": "",
+         "time": "41.569",
          "qual": "",
          "status": "",
          "record": "",
@@ -1726,42 +1738,30 @@
          "slug": "aleyandro-rivero-maerschalck"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Asen GYUROV",
          "noc": "BUL",
-         "time": "",
+         "time": "56.230",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 61,
          "lane": 4,
          "slug": "asen-gyurov"
-        },
-        {
-         "rank": null,
-         "name": "Yuchen ZHONG",
-         "noc": "CHN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 159,
-         "lane": 5,
-         "slug": "yuchen-zhong"
         }
        ]
       },
       {
        "name": "Heat 10",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Niall TREACY",
          "noc": "GBR",
-         "time": "",
-         "qual": "",
+         "time": "41.212",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 20,
@@ -1769,11 +1769,11 @@
          "slug": "niall-treacy"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Peter JASZAPATI",
          "noc": "HUN",
-         "time": "",
-         "qual": "",
+         "time": "41.350",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 81,
@@ -1781,22 +1781,10 @@
          "slug": "peter-jaszapati"
         },
         {
-         "rank": null,
-         "name": "Warre NOIRON",
-         "noc": "BEL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 54,
-         "lane": 3,
-         "slug": "warre-noiron"
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Gleb IVCHENKO",
          "noc": "KAZ",
-         "time": "",
+         "time": "41.469",
          "qual": "",
          "status": "",
          "record": "",
@@ -1805,10 +1793,22 @@
          "slug": "gleb-ivchenko"
         },
         {
-         "rank": null,
+         "rank": 4,
+         "name": "Warre NOIRON",
+         "noc": "BEL",
+         "time": "41.692",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 54,
+         "lane": 3,
+         "slug": "warre-noiron"
+        },
+        {
+         "rank": 5,
          "name": "Stefan-Alexander KUMURDJIEV",
          "noc": "BUL",
-         "time": "",
+         "time": "1:00.044",
          "qual": "",
          "status": "",
          "record": "",
@@ -1818,7 +1818,192 @@
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Heats",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "William DANDJINOU",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "40.612",
+        "qual": "Q"
+       },
+       {
+        "name": "Niels KINGMA",
+        "noc": "NED",
+        "rank": 1,
+        "time": "40.698",
+        "qual": "Q"
+       },
+       {
+        "name": "Benjamin SULLIVAN",
+        "noc": "USA",
+        "rank": 1,
+        "time": "41.006",
+        "qual": "Q"
+       },
+       {
+        "name": "Lorenzo PREVITALI",
+        "noc": "ITA",
+        "rank": 1,
+        "time": "41.012",
+        "qual": "Q"
+       },
+       {
+        "name": "Yuchen ZHONG",
+        "noc": "CHN",
+        "rank": 1,
+        "time": "41.147",
+        "qual": "Q"
+       },
+       {
+        "name": "Kazuki YOSHINAGA",
+        "noc": "JPN",
+        "rank": 1,
+        "time": "41.190",
+        "qual": "Q"
+       },
+       {
+        "name": "Felix PIGEON",
+        "noc": "POL",
+        "rank": 1,
+        "time": "41.209",
+        "qual": "Q"
+       },
+       {
+        "name": "Niall TREACY",
+        "noc": "GBR",
+        "rank": 1,
+        "time": "41.212",
+        "qual": "Q"
+       },
+       {
+        "name": "Takumi WADA",
+        "noc": "JPN",
+        "rank": 1,
+        "time": "41.245",
+        "qual": "Q"
+       },
+       {
+        "name": "Daniele ZAMPEDRI",
+        "noc": "ITA",
+        "rank": 1,
+        "time": "41.604",
+        "qual": "Q"
+       },
+       {
+        "name": "Pavel SITNIKOV",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "40.866",
+        "qual": "q"
+       },
+       {
+        "name": "Yuheng LI",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "41.046",
+        "qual": "q"
+       },
+       {
+        "name": "Dong Min SHIN",
+        "noc": "KOR",
+        "rank": 2,
+        "time": "41.112",
+        "qual": "q"
+       },
+       {
+        "name": "Tamirlan ZHOLDAS",
+        "noc": "KAZ",
+        "rank": 2,
+        "time": "41.268",
+        "qual": "q"
+       },
+       {
+        "name": "Nicolas ANDERMANN",
+        "noc": "AUT",
+        "rank": 2,
+        "time": "41.286",
+        "qual": "q"
+       },
+       {
+        "name": "Peter JASZAPATI",
+        "noc": "HUN",
+        "rank": 2,
+        "time": "41.350",
+        "qual": "q"
+       },
+       {
+        "name": "Shuta MATSUZU",
+        "noc": "JPN",
+        "rank": 2,
+        "time": "41.384",
+        "qual": "q"
+       },
+       {
+        "name": "Lukasz KUCZYNSKI",
+        "noc": "POL",
+        "rank": 2,
+        "time": "41.606",
+        "qual": "q"
+       },
+       {
+        "name": "Brendan COREY",
+        "noc": "AUS",
+        "rank": 2,
+        "time": "41.679",
+        "qual": "q"
+       },
+       {
+        "name": "Rostyslav LEONTENKO",
+        "noc": "UKR",
+        "rank": 2,
+        "time": "41.847",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "William DANDJINOU (CAN)",
+        "Peter JASZAPATI (HUN)",
+        "Shuta MATSUZU (JPN)"
+       ],
+       [
+        "Niels KINGMA (NED)",
+        "Nicolas ANDERMANN (AUT)",
+        "Lukasz KUCZYNSKI (POL)"
+       ],
+       [
+        "Benjamin SULLIVAN (USA)",
+        "Tamirlan ZHOLDAS (KAZ)",
+        "Brendan COREY (AUS)"
+       ],
+       [
+        "Lorenzo PREVITALI (ITA)",
+        "Dong Min SHIN (KOR)",
+        "Rostyslav LEONTENKO (UKR)"
+       ],
+       [
+        "Yuchen ZHONG (CHN)",
+        "Yuheng LI (CHN)"
+       ],
+       [
+        "Kazuki YOSHINAGA (JPN)",
+        "Pavel SITNIKOV (AIN2)"
+       ],
+       [
+        "Felix PIGEON (POL)",
+        "Daniele ZAMPEDRI (ITA)"
+       ],
+       [
+        "Niall TREACY (GBR)",
+        "Takumi WADA (JPN)"
+       ]
+      ]
+     }
     },
     {
      "id": 23815,
@@ -2234,7 +2419,7 @@
    "name": "Dong Min SHIN",
    "noc": "KOR",
    "time": "41.112",
-   "qual": "p",
+   "qual": "q",
    "status": "",
    "record": "",
    "bib": 16,
