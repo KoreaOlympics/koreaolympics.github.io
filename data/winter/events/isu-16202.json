@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "Women 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-04T07:00:37.574858+00:00",
+ "checked_at": "2026-12-04T07:11:22.273631+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -1845,7 +1845,7 @@
      "id": 23813,
      "name": "Preliminaries",
      "status": "Finished",
-     "start_utc": "2026-12-04T01:21:00.000Z",
+     "start_utc": "2026-12-04T01:24:35.000Z",
      "rule": "The first placed skater from each race and up to a maximum of ten fastest second place skaters qualify for Heats.",
      "heats": [
       {
@@ -4469,15 +4469,15 @@
       },
       {
        "name": "Heat 6",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Chutong ZHANG",
          "noc": "CHN",
-         "time": "",
-         "qual": "",
+         "time": "1:29.895",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 11,
@@ -4485,10 +4485,22 @@
          "slug": "chutong-zhang"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Gloria IORIATTI",
+         "noc": "ITA",
+         "time": "1:30.009",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 21,
+         "lane": 1,
+         "slug": "gloria-ioriatti"
+        },
+        {
+         "rank": 3,
          "name": "Failia AIMALETDINOVA",
          "noc": "AIN2",
-         "time": "",
+         "time": "1:30.075",
          "qual": "",
          "status": "",
          "record": "",
@@ -4497,22 +4509,10 @@
          "slug": "failia-aimaletdinova"
         },
         {
-         "rank": null,
-         "name": "Gloria IORIATTI",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 21,
-         "lane": 1,
-         "slug": "gloria-ioriatti"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Betty MOESKE",
          "noc": "GER",
-         "time": "",
+         "time": "1:30.168",
          "qual": "",
          "status": "",
          "record": "",
@@ -4521,10 +4521,10 @@
          "slug": "betty-moeske"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Anastassiya GALECHINA",
          "noc": "KAZ",
-         "time": "",
+         "time": "1:32.237",
          "qual": "",
          "status": "",
          "record": "",
@@ -4536,9 +4536,45 @@
       },
       {
        "name": "Heat 7",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Live",
+       "official": "Live",
        "competitors": [
+        {
+         "rank": null,
+         "name": "Diede VAN OORSCHOT",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 36,
+         "lane": 3,
+         "slug": "diede-van-oorschot"
+        },
+        {
+         "rank": null,
+         "name": "Natalia MALISZEWSKA",
+         "noc": "POL",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 17,
+         "lane": 5,
+         "slug": "natalia-maliszewska"
+        },
+        {
+         "rank": null,
+         "name": "Margherita BETTI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 66,
+         "lane": 4,
+         "slug": "margherita-betti"
+        },
         {
          "rank": null,
          "name": "Danae BLAIS",
@@ -4562,42 +4598,6 @@
          "bib": 79,
          "lane": 2,
          "slug": "sukhee-shim"
-        },
-        {
-         "rank": null,
-         "name": "Diede VAN OORSCHOT",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 36,
-         "lane": 3,
-         "slug": "diede-van-oorschot"
-        },
-        {
-         "rank": null,
-         "name": "Margherita BETTI",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 66,
-         "lane": 4,
-         "slug": "margherita-betti"
-        },
-        {
-         "rank": null,
-         "name": "Natalia MALISZEWSKA",
-         "noc": "POL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 17,
-         "lane": 5,
-         "slug": "natalia-maliszewska"
         }
        ]
       },
@@ -6838,7 +6838,7 @@
    "distance": "Men 500 m",
    "round": "Preliminaries",
    "heat": "Heat 8",
-   "start_utc": "2026-12-04T01:21:00.000Z",
+   "start_utc": "2026-12-04T01:24:35.000Z",
    "rank": 2,
    "name": "Dong Min SHIN",
    "noc": "KOR",
