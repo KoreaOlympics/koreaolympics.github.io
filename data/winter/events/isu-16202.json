@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 1500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T02:11:11.475103+00:00",
+ "checked_at": "2026-12-05T02:22:22.306410+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -8589,7 +8589,7 @@
     {
      "id": 23770,
      "name": "Rep. Heats",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T01:56:46.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of four fastest third place skaters qualify for Rep Quarterfinals.",
      "heats": [
@@ -8627,7 +8627,7 @@
          "name": "Warre VAN DAMME",
          "noc": "BEL",
          "time": "2:26.449",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 58,
@@ -8718,7 +8718,7 @@
          "name": "Marten TAUBERT",
          "noc": "GER",
          "time": "2:26.312",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 79,
@@ -8778,26 +8778,14 @@
       {
        "name": "Heat 3",
        "status": "Finished",
-       "official": "Live",
+       "official": "Official",
        "competitors": [
-        {
-         "rank": 1,
-         "name": "Franciszek IZBICKI",
-         "noc": "POL",
-         "time": "no time",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 104,
-         "lane": 3,
-         "slug": "franciszek-izbicki"
-        },
         {
          "rank": 1,
          "name": "Denis ORS",
          "noc": "TUR",
-         "time": "2:32.120",
-         "qual": "",
+         "time": "2:32.102",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 40,
@@ -8808,8 +8796,8 @@
          "rank": 2,
          "name": "Pawel ADAMSKI",
          "noc": "POL",
-         "time": "2:33.400",
-         "qual": "",
+         "time": "2:33.376",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 103,
@@ -8820,7 +8808,7 @@
          "rank": 3,
          "name": "Marek PROCHAZKA",
          "noc": "CZE",
-         "time": "2:34.860",
+         "time": "2:34.836",
          "qual": "",
          "status": "",
          "record": "",
@@ -8830,22 +8818,10 @@
         },
         {
          "rank": 4,
-         "name": "Asen GYUROV",
-         "noc": "BUL",
-         "time": "2:53.410",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 61,
-         "lane": 2,
-         "slug": "asen-gyurov"
-        },
-        {
-         "rank": 5,
          "name": "Kritsanapon PHUATRAKUL",
          "noc": "THA",
-         "time": "2:59.680",
-         "qual": "",
+         "time": "2:59.662",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 147,
@@ -8853,30 +8829,54 @@
          "slug": "kritsanapon-phuatrakul"
         },
         {
-         "rank": 6,
+         "rank": 5,
          "name": "Tibor KOMERICKI",
          "noc": "SLO",
-         "time": "3:09.150",
-         "qual": "",
+         "time": "3:09.099",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 106,
          "lane": 6,
          "slug": "tibor-komericki"
+        },
+        {
+         "rank": null,
+         "name": "Asen GYUROV",
+         "noc": "BUL",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": 61,
+         "lane": 2,
+         "slug": "asen-gyurov"
+        },
+        {
+         "rank": null,
+         "name": "Franciszek IZBICKI",
+         "noc": "POL",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": 104,
+         "lane": 3,
+         "slug": "franciszek-izbicki"
         }
        ]
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Nikita NIKOLAEV",
          "noc": "AIN2",
-         "time": "",
-         "qual": "",
+         "time": "2:22.224",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 127,
@@ -8884,10 +8884,34 @@
          "slug": "nikita-nikolaev"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "David WU JIA WEI",
+         "noc": "HUN",
+         "time": "2:22.291",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 83,
+         "lane": 3,
+         "slug": "david-wu-jia-wei"
+        },
+        {
+         "rank": 3,
+         "name": "Tobias WOLF",
+         "noc": "AUT",
+         "time": "2:22.764",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 52,
+         "lane": 7,
+         "slug": "tobias-wolf"
+        },
+        {
+         "rank": 4,
          "name": "Tsz Fung KWOK",
          "noc": "HKG",
-         "time": "",
+         "time": "2:23.400",
          "qual": "",
          "status": "",
          "record": "",
@@ -8896,34 +8920,10 @@
          "slug": "tsz-fung-kwok"
         },
         {
-         "rank": null,
-         "name": "David WU JIA WEI",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 83,
-         "lane": 3,
-         "slug": "david-wu-jia-wei"
-        },
-        {
-         "rank": null,
-         "name": "Warre NOIRON",
-         "noc": "BEL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 54,
-         "lane": 4,
-         "slug": "warre-noiron"
-        },
-        {
-         "rank": null,
+         "rank": 5,
          "name": "Rostyslav LEONTENKO",
          "noc": "UKR",
-         "time": "",
+         "time": "2:25.450",
          "qual": "",
          "status": "",
          "record": "",
@@ -8932,10 +8932,10 @@
          "slug": "rostyslav-leontenko"
         },
         {
-         "rank": null,
+         "rank": 6,
          "name": "Nicolas ANDERMANN",
          "noc": "AUT",
-         "time": "",
+         "time": "2:26.939",
          "qual": "",
          "status": "",
          "record": "",
@@ -8944,32 +8944,147 @@
          "slug": "nicolas-andermann"
         },
         {
-         "rank": null,
-         "name": "Tobias WOLF",
-         "noc": "AUT",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 52,
-         "lane": 7,
-         "slug": "tobias-wolf"
-        },
-        {
-         "rank": null,
+         "rank": 7,
          "name": "Radek FAJKUS",
          "noc": "CZE",
-         "time": "",
+         "time": "2:27.451",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 71,
          "lane": 8,
          "slug": "radek-fajkus"
+        },
+        {
+         "rank": 8,
+         "name": "Warre NOIRON",
+         "noc": "BEL",
+         "time": "no time",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 54,
+         "lane": 4,
+         "slug": "warre-noiron"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep. Quarterfinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Nikita NIKOLAEV",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "2:22.224",
+        "qual": "Q"
+       },
+       {
+        "name": "Shuta MATSUZU",
+        "noc": "JPN",
+        "rank": 1,
+        "time": "2:25.760",
+        "qual": "Q"
+       },
+       {
+        "name": "Bas VAN DER VALK",
+        "noc": "NED",
+        "rank": 1,
+        "time": "2:26.107",
+        "qual": "Q"
+       },
+       {
+        "name": "Denis ORS",
+        "noc": "TUR",
+        "rank": 1,
+        "time": "2:32.102",
+        "qual": "Q"
+       },
+       {
+        "name": "David WU JIA WEI",
+        "noc": "HUN",
+        "rank": 2,
+        "time": "2:22.291",
+        "qual": "Q"
+       },
+       {
+        "name": "Aibek NASSEN",
+        "noc": "KAZ",
+        "rank": 2,
+        "time": "2:26.216",
+        "qual": "Q"
+       },
+       {
+        "name": "Tymofii KHOKHELKO",
+        "noc": "UKR",
+        "rank": 2,
+        "time": "2:26.404",
+        "qual": "Q"
+       },
+       {
+        "name": "Pawel ADAMSKI",
+        "noc": "POL",
+        "rank": 2,
+        "time": "2:33.376",
+        "qual": "Q"
+       },
+       {
+        "name": "Kritsanapon PHUATRAKUL",
+        "noc": "THA",
+        "rank": 4,
+        "time": "2:59.662",
+        "qual": "ADV"
+       },
+       {
+        "name": "Tibor KOMERICKI",
+        "noc": "SLO",
+        "rank": 5,
+        "time": "3:09.099",
+        "qual": "ADV"
+       },
+       {
+        "name": "Tobias WOLF",
+        "noc": "AUT",
+        "rank": 3,
+        "time": "2:22.764",
+        "qual": "q"
+       },
+       {
+        "name": "Marten TAUBERT",
+        "noc": "GER",
+        "rank": 3,
+        "time": "2:26.312",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Nikita NIKOLAEV (AIN2)",
+        "Tibor KOMERICKI (SLO)",
+        "Tobias WOLF (AUT)"
+       ],
+       [
+        "Shuta MATSUZU (JPN)",
+        "Kritsanapon PHUATRAKUL (THA)",
+        "Marten TAUBERT (GER)"
+       ],
+       [
+        "Bas VAN DER VALK (NED)",
+        "Pawel ADAMSKI (POL)"
+       ],
+       [
+        "Denis ORS (TUR)",
+        "Tymofii KHOKHELKO (UKR)"
+       ],
+       [
+        "David WU JIA WEI (HUN)",
+        "Aibek NASSEN (KAZ)"
+       ]
+      ]
+     }
     },
     {
      "id": 23772,
