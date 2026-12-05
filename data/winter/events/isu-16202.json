@@ -15,10 +15,10 @@
   "city": "Beijing",
   "country": "CHN",
   "state": "Live",
-  "live": "Women 1000 m",
+  "live": "Men 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T07:07:42.725304+00:00",
+ "checked_at": "2026-12-05T07:18:53.631844+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -249,7 +249,7 @@
    "title": "Women 1000 m",
    "round": "Finals",
    "event_result_id": 16443,
-   "round_id": 23795,
+   "round_id": null,
    "type": "Singles"
   },
   {
@@ -5065,7 +5065,7 @@
      ],
      "projection": {
       "next": "Finals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -5126,10 +5126,109 @@
     {
      "id": 23827,
      "name": "Finals",
-     "status": "Scheduled",
+     "status": "Live",
      "start_utc": "2026-12-05T07:08:00.000Z",
      "rule": "",
-     "heats": []
+     "heats": [
+      {
+       "name": "Final",
+       "status": "Finished",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Jens VAN 'T WOUT",
+         "noc": "NED",
+         "time": "41.880",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 7,
+         "lane": 2,
+         "slug": "jens-van-t-wout"
+        },
+        {
+         "rank": 2,
+         "name": "William DANDJINOU",
+         "noc": "CAN",
+         "time": "42.070",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 1,
+         "slug": "william-dandjinou"
+        },
+        {
+         "rank": 3,
+         "name": "Vladimir BALBEKOV",
+         "noc": "AIN2",
+         "time": "42.150",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 122,
+         "lane": 4,
+         "slug": "vladimir-balbekov"
+        },
+        {
+         "rank": 4,
+         "name": "Taesung KIM",
+         "noc": "KOR",
+         "time": "42.330",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 97,
+         "lane": 5,
+         "slug": "taesung-kim"
+        },
+        {
+         "rank": 5,
+         "name": "Maxime LAOUN",
+         "noc": "CAN",
+         "time": "42.480",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 26,
+         "lane": 6,
+         "slug": "maxime-laoun"
+        },
+        {
+         "rank": 6,
+         "name": "Thomas NADALINI",
+         "noc": "ITA",
+         "time": "43.310",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 6,
+         "lane": 3,
+         "slug": "thomas-nadalini"
+        }
+       ]
+      },
+      {
+       "name": "Final B",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Steven DUBOIS",
+         "noc": "CAN",
+         "time": "no time",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 3,
+         "lane": 1,
+         "slug": "steven-dubois"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -7577,7 +7676,7 @@
     {
      "id": 23794,
      "name": "Semifinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T07:00:46.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of one fastest third place skater qualify for Final, the third and fourth placed skaters from each race and up to a maximum of next two fastest fifth place skaters qualify for Final B.",
      "heats": [
@@ -7615,7 +7714,7 @@
          "name": "Danae BLAIS",
          "noc": "CAN",
          "time": "1:28.049",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 25,
@@ -7650,15 +7749,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Courtney SARAULT",
          "noc": "CAN",
-         "time": "",
-         "qual": "",
+         "time": "1:28.864",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 1,
@@ -7666,23 +7765,11 @@
          "slug": "courtney-sarault"
         },
         {
-         "rank": null,
-         "name": "Chutong ZHANG",
-         "noc": "CHN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 11,
-         "lane": 2,
-         "slug": "chutong-zhang"
-        },
-        {
-         "rank": null,
+         "rank": 2,
          "name": "Elisa CONFORTOLA",
          "noc": "ITA",
-         "time": "",
-         "qual": "",
+         "time": "1:28.954",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 8,
@@ -7690,35 +7777,98 @@
          "slug": "elisa-confortola"
         },
         {
-         "rank": null,
-         "name": "Aurelie LEVEQUE",
-         "noc": "FRA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 31,
-         "lane": 4,
-         "slug": "aurelie-leveque"
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Ann-Sophie BACHAND",
          "noc": "CAN",
-         "time": "",
-         "qual": "",
+         "time": "1:29.012",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": 51,
          "lane": 5,
          "slug": "ann-sophie-bachand"
+        },
+        {
+         "rank": 4,
+         "name": "Chutong ZHANG",
+         "noc": "CHN",
+         "time": "1:29.191",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": 11,
+         "lane": 2,
+         "slug": "chutong-zhang"
+        },
+        {
+         "rank": 5,
+         "name": "Aurelie LEVEQUE",
+         "noc": "FRA",
+         "time": "1:30.002",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": 31,
+         "lane": 4,
+         "slug": "aurelie-leveque"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Finals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Xandra VELZEBOER",
+        "noc": "NED",
+        "rank": 1,
+        "time": "1:27.662",
+        "qual": "Q"
+       },
+       {
+        "name": "Courtney SARAULT",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "1:28.864",
+        "qual": "Q"
+       },
+       {
+        "name": "Florence BRUNELLE",
+        "noc": "CAN",
+        "rank": 2,
+        "time": "1:27.770",
+        "qual": "Q"
+       },
+       {
+        "name": "Elisa CONFORTOLA",
+        "noc": "ITA",
+        "rank": 2,
+        "time": "1:28.954",
+        "qual": "Q"
+       },
+       {
+        "name": "Danae BLAIS",
+        "noc": "CAN",
+        "rank": 3,
+        "time": "1:28.049",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Xandra VELZEBOER (NED)",
+        "Courtney SARAULT (CAN)",
+        "Florence BRUNELLE (CAN)",
+        "Elisa CONFORTOLA (ITA)",
+        "Danae BLAIS (CAN)"
+       ]
+      ]
+     }
     },
     {
-     "id": 23795,
+     "id": 23828,
      "name": "Finals",
      "status": "Scheduled",
      "start_utc": "2026-12-05T07:26:00.000Z",
@@ -14479,6 +14629,25 @@
    "record": "",
    "bib": 97,
    "lane": 2,
+   "slug": "taesung-kim"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Men 500 m",
+   "round": "Finals",
+   "heat": "Final",
+   "start_utc": "2026-12-05T07:08:00.000Z",
+   "rank": 4,
+   "name": "Taesung KIM",
+   "noc": "KOR",
+   "time": "42.330",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 97,
+   "lane": 5,
    "slug": "taesung-kim"
   },
   {
