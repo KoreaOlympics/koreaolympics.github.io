@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "Women 3000 m Relay",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T08:15:25.044769+00:00",
+ "checked_at": "2026-12-05T08:26:29.788373+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -273,7 +273,7 @@
    "title": "Men 1500 m",
    "round": "Finals",
    "event_result_id": 16447,
-   "round_id": 23775,
+   "round_id": null,
    "type": "Singles"
   },
   {
@@ -12551,7 +12551,7 @@
     {
      "id": 23774,
      "name": "Semifinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T07:59:20.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of one fastest third place skater qualify for Final, the third and fourth placed skaters from each race and up to a maximum of next two fastest fifth place skaters qualify for Final B.",
      "heats": [
@@ -12613,7 +12613,7 @@
          "name": "Michal NIEWINSKI",
          "noc": "POL",
          "time": "2:14.633",
-         "qual": "pB",
+         "qual": "qB",
          "status": "",
          "record": "",
          "bib": 33,
@@ -12739,15 +12739,15 @@
       },
       {
        "name": "Heat 3",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
          "rank": 1,
          "name": "Semen ELISTRATOV",
          "noc": "AIN2",
-         "time": "2:20.470",
-         "qual": "",
+         "time": "2:20.442",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 123,
@@ -12758,8 +12758,8 @@
          "rank": 2,
          "name": "Thomas NADALINI",
          "noc": "ITA",
-         "time": "2:20.540",
-         "qual": "",
+         "time": "2:20.530",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 6,
@@ -12770,8 +12770,8 @@
          "rank": 3,
          "name": "Adil GALIAKHMETOV",
          "noc": "KAZ",
-         "time": "2:20.800",
-         "qual": "",
+         "time": "2:20.788",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": 43,
@@ -12782,8 +12782,8 @@
          "rank": 4,
          "name": "Lorenzo PREVITALI",
          "noc": "ITA",
-         "time": "2:21.000",
-         "qual": "",
+         "time": "2:20.988",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": 48,
@@ -12794,7 +12794,7 @@
          "rank": 5,
          "name": "Dong Min SHIN",
          "noc": "KOR",
-         "time": "2:21.290",
+         "time": "2:21.271",
          "qual": "",
          "status": "",
          "record": "",
@@ -12806,7 +12806,7 @@
          "rank": 6,
          "name": "Benjamin SULLIVAN",
          "noc": "USA",
-         "time": "2:23.500",
+         "time": "2:23.488",
          "qual": "",
          "status": "",
          "record": "",
@@ -12815,10 +12815,10 @@
          "slug": "benjamin-sullivan"
         },
         {
-         "rank": null,
+         "rank": 7,
          "name": "Philippe DAUDELIN",
          "noc": "CAN",
-         "time": "",
+         "time": "2:50.433",
          "qual": "",
          "status": "",
          "record": "",
@@ -12828,10 +12828,85 @@
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Finals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Seochan BAE",
+        "noc": "KOR",
+        "rank": 1,
+        "time": "2:14.190",
+        "qual": "Q"
+       },
+       {
+        "name": "William DANDJINOU",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "2:14.496",
+        "qual": "Q"
+       },
+       {
+        "name": "Semen ELISTRATOV",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "2:20.442",
+        "qual": "Q"
+       },
+       {
+        "name": "Jens VAN 'T WOUT",
+        "noc": "NED",
+        "rank": 2,
+        "time": "2:14.247",
+        "qual": "Q"
+       },
+       {
+        "name": "Bohao ZHANG",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "2:14.694",
+        "qual": "Q"
+       },
+       {
+        "name": "Thomas NADALINI",
+        "noc": "ITA",
+        "rank": 2,
+        "time": "2:20.530",
+        "qual": "Q"
+       },
+       {
+        "name": "Tianyou WANG",
+        "noc": "CHN",
+        "rank": 5,
+        "time": "2:50.683",
+        "qual": "ADV"
+       },
+       {
+        "name": "Jongun RIM",
+        "noc": "KOR",
+        "rank": 6,
+        "time": "no time",
+        "qual": "ADV"
+       }
+      ],
+      "races": [
+       [
+        "Seochan BAE (KOR)",
+        "William DANDJINOU (CAN)",
+        "Semen ELISTRATOV (AIN2)",
+        "Jens VAN 'T WOUT (NED)",
+        "Bohao ZHANG (CHN)",
+        "Thomas NADALINI (ITA)",
+        "Tianyou WANG (CHN)",
+        "Jongun RIM (KOR)"
+       ]
+      ]
+     }
     },
     {
-     "id": 23775,
+     "id": 23829,
      "name": "Finals",
      "status": "Scheduled",
      "start_utc": "2026-12-05T08:48:00.000Z",
@@ -14363,7 +14438,7 @@
      ],
      "projection": {
       "next": "Semifinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -14442,10 +14517,121 @@
     {
      "id": 23797,
      "name": "Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-05T08:17:00.000Z",
+     "status": "Live",
+     "start_utc": "2026-12-05T08:17:27.000Z",
      "rule": "The first and second placed teams from each race qualify for Final, the third and fourth placed teams from each race qualify for Final B.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Canada",
+         "noc": "CAN",
+         "time": "4:11.604",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 1,
+         "slug": ""
+        },
+        {
+         "rank": 2,
+         "name": "Ain2",
+         "noc": "AIN2",
+         "time": "4:12.978",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 2,
+         "slug": ""
+        },
+        {
+         "rank": 3,
+         "name": "Hungary",
+         "noc": "HUN",
+         "time": "4:13.036",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 3,
+         "slug": ""
+        },
+        {
+         "rank": 4,
+         "name": "Japan",
+         "noc": "JPN",
+         "time": "4:13.037",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 4,
+         "slug": ""
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Live",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Republic of Korea",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 2,
+         "slug": ""
+        },
+        {
+         "rank": null,
+         "name": "Netherlands",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 3,
+         "slug": ""
+        },
+        {
+         "rank": null,
+         "name": "People's Republic of China",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 1,
+         "slug": ""
+        },
+        {
+         "rank": null,
+         "name": "France",
+         "noc": "FRA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 4,
+         "slug": ""
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23798,
@@ -15507,7 +15693,7 @@
    "rank": 5,
    "name": "Dong Min SHIN",
    "noc": "KOR",
-   "time": "2:21.290",
+   "time": "2:21.271",
    "qual": "",
    "status": "",
    "record": "",
@@ -15646,6 +15832,25 @@
    "record": "",
    "bib": null,
    "lane": 1,
+   "slug": ""
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Women 3000 m Relay",
+   "round": "Semifinals",
+   "heat": "Heat 2",
+   "start_utc": "2026-12-05T08:17:27.000Z",
+   "rank": null,
+   "name": "Republic of Korea",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": null,
+   "lane": 2,
    "slug": ""
   },
   {
