@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 5000 m Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T09:59:10.883940+00:00",
+ "checked_at": "2026-12-05T10:10:32.610899+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -285,7 +285,7 @@
    "type": "Couples"
   },
   {
-   "start_utc": "2026-12-05T09:36:00.000Z",
+   "start_utc": "2026-12-05T09:41:00.000Z",
    "title": "Men 5000 m Relay",
    "round": "Semifinals",
    "event_result_id": 16441,
@@ -15292,7 +15292,7 @@
     {
      "id": 23811,
      "name": "Semifinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T09:41:58.000Z",
      "rule": "The first and second placed teams from each race qualify for Final, the third and fourth placed teams from each race qualify for Final B.",
      "heats": [
@@ -15353,15 +15353,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Canada",
          "noc": "CAN",
-         "time": "",
-         "qual": "",
+         "time": "7:11.532",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -15369,11 +15369,11 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "People's Republic of China",
          "noc": "CHN",
-         "time": "",
-         "qual": "",
+         "time": "7:11.877",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -15381,32 +15381,75 @@
          "slug": ""
         },
         {
-         "rank": null,
-         "name": "United States of America",
-         "noc": "USA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 3,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Japan",
          "noc": "JPN",
-         "time": "",
-         "qual": "",
+         "time": "7:12.406",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 4,
          "slug": ""
+        },
+        {
+         "rank": 4,
+         "name": "United States of America",
+         "noc": "USA",
+         "time": "7:13.208",
+         "qual": "QB",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 3,
+         "slug": ""
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Finals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Italy",
+        "noc": "ITA",
+        "rank": 1,
+        "time": "6:55.153",
+        "qual": "Q"
+       },
+       {
+        "name": "Canada",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "7:11.532",
+        "qual": "Q"
+       },
+       {
+        "name": "Republic of Korea",
+        "noc": "KOR",
+        "rank": 2,
+        "time": "7:01.484",
+        "qual": "Q"
+       },
+       {
+        "name": "People's Republic of China",
+        "noc": "CHN",
+        "rank": 2,
+        "time": "7:11.877",
+        "qual": "Q"
+       }
+      ],
+      "races": [
+       [
+        "Italy (ITA)",
+        "Canada (CAN)",
+        "Republic of Korea (KOR)",
+        "People's Republic of China (CHN)"
+       ]
+      ]
+     }
     },
     {
      "id": 23812,
