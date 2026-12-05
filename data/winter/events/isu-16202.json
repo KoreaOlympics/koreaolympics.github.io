@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "Men 1500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T08:48:43.749151+00:00",
+ "checked_at": "2026-12-05T08:59:49.932225+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -12831,7 +12831,7 @@
      ],
      "projection": {
       "next": "Finals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -12908,10 +12908,205 @@
     {
      "id": 23829,
      "name": "Finals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-05T08:48:00.000Z",
+     "status": "Live",
+     "start_utc": "2026-12-05T08:49:27.000Z",
      "rule": "",
-     "heats": []
+     "heats": [
+      {
+       "name": "Final",
+       "status": "Getting Ready",
+       "official": "Start List",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Seochan BAE",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 96,
+         "lane": 1,
+         "slug": "seochan-bae"
+        },
+        {
+         "rank": null,
+         "name": "William DANDJINOU",
+         "noc": "CAN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 2,
+         "slug": "william-dandjinou"
+        },
+        {
+         "rank": null,
+         "name": "Semen ELISTRATOV",
+         "noc": "AIN2",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 123,
+         "lane": 3,
+         "slug": "semen-elistratov"
+        },
+        {
+         "rank": null,
+         "name": "Jens VAN 'T WOUT",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 7,
+         "lane": 4,
+         "slug": "jens-van-t-wout"
+        },
+        {
+         "rank": null,
+         "name": "Bohao ZHANG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 42,
+         "lane": 5,
+         "slug": "bohao-zhang"
+        },
+        {
+         "rank": null,
+         "name": "Thomas NADALINI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 6,
+         "lane": 6,
+         "slug": "thomas-nadalini"
+        },
+        {
+         "rank": null,
+         "name": "Tianyou WANG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 153,
+         "lane": 7,
+         "slug": "tianyou-wang"
+        },
+        {
+         "rank": null,
+         "name": "Jongun RIM",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 8,
+         "lane": 8,
+         "slug": "jongun-rim"
+        }
+       ]
+      },
+      {
+       "name": "Final B",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Brendan COREY",
+         "noc": "AUS",
+         "time": "2:36.708",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 18,
+         "lane": 5,
+         "slug": "brendan-corey"
+        },
+        {
+         "rank": 2,
+         "name": "Niall TREACY",
+         "noc": "GBR",
+         "time": "2:36.939",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 20,
+         "lane": 2,
+         "slug": "niall-treacy"
+        },
+        {
+         "rank": 3,
+         "name": "Yuheng LI",
+         "noc": "CHN",
+         "time": "2:39.634",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 152,
+         "lane": 4,
+         "slug": "yuheng-li-1"
+        },
+        {
+         "rank": 4,
+         "name": "Adil GALIAKHMETOV",
+         "noc": "KAZ",
+         "time": "2:55.391",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 43,
+         "lane": 3,
+         "slug": "adil-galiakhmetov"
+        },
+        {
+         "rank": 5,
+         "name": "Luca SPECHENHAUSER",
+         "noc": "ITA",
+         "time": "3:16.859",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 24,
+         "lane": 1,
+         "slug": "luca-spechenhauser"
+        },
+        {
+         "rank": null,
+         "name": "Michal NIEWINSKI",
+         "noc": "POL",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": 33,
+         "lane": 7,
+         "slug": "michal-niewinski"
+        },
+        {
+         "rank": null,
+         "name": "Lorenzo PREVITALI",
+         "noc": "ITA",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": 48,
+         "lane": 6,
+         "slug": "lorenzo-previtali"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -15743,6 +15938,44 @@
    "bib": 16,
    "lane": 2,
    "slug": "dong-min-shin"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Men 1500 m",
+   "round": "Finals",
+   "heat": "Final",
+   "start_utc": "2026-12-05T08:49:27.000Z",
+   "rank": null,
+   "name": "Seochan BAE",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 96,
+   "lane": 1,
+   "slug": "seochan-bae"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Men 1500 m",
+   "round": "Finals",
+   "heat": "Final",
+   "start_utc": "2026-12-05T08:49:27.000Z",
+   "rank": null,
+   "name": "Jongun RIM",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 8,
+   "lane": 8,
+   "slug": "jongun-rim"
   },
   {
    "event_id": "isu-16202",
