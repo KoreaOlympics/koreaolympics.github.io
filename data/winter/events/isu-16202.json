@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Women 1000 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T07:29:57.880967+00:00",
+ "checked_at": "2026-12-05T07:41:00.446081+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -229,7 +229,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-05T06:59:00.000Z",
+   "start_utc": "2026-12-05T07:00:00.000Z",
    "title": "Women 1000 m",
    "round": "Semifinals",
    "event_result_id": 16443,
@@ -247,9 +247,9 @@
   {
    "start_utc": "2026-12-05T07:26:00.000Z",
    "title": "Women 1000 m",
-   "round": "Finals",
+   "round": "Final",
    "event_result_id": 16443,
-   "round_id": null,
+   "round_id": 23828,
    "type": "Singles"
   },
   {
@@ -7870,32 +7870,20 @@
     {
      "id": 23828,
      "name": "Finals",
-     "status": "Live",
-     "start_utc": "2026-12-05T07:26:00.000Z",
+     "status": "Finished",
+     "start_utc": "2026-12-05T07:27:46.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Xandra VELZEBOER",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 3,
-         "lane": 1,
-         "slug": "xandra-velzeboer"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Courtney SARAULT",
          "noc": "CAN",
-         "time": "",
+         "time": "1:30.362",
          "qual": "",
          "status": "",
          "record": "",
@@ -7904,22 +7892,22 @@
          "slug": "courtney-sarault"
         },
         {
-         "rank": null,
-         "name": "Florence BRUNELLE",
-         "noc": "CAN",
-         "time": "",
+         "rank": 2,
+         "name": "Xandra VELZEBOER",
+         "noc": "NED",
+         "time": "1:30.465",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 10,
-         "lane": 3,
-         "slug": "florence-brunelle"
+         "bib": 3,
+         "lane": 1,
+         "slug": "xandra-velzeboer"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Elisa CONFORTOLA",
          "noc": "ITA",
-         "time": "",
+         "time": "1:30.644",
          "qual": "",
          "status": "",
          "record": "",
@@ -7928,10 +7916,22 @@
          "slug": "elisa-confortola"
         },
         {
-         "rank": null,
+         "rank": 4,
+         "name": "Florence BRUNELLE",
+         "noc": "CAN",
+         "time": "1:30.735",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 10,
+         "lane": 3,
+         "slug": "florence-brunelle"
+        },
+        {
+         "rank": 4,
          "name": "Danae BLAIS",
          "noc": "CAN",
-         "time": "",
+         "time": "1:30.735",
          "qual": "",
          "status": "",
          "record": "",
@@ -7943,14 +7943,14 @@
       },
       {
        "name": "Final B",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Failia AIMALETDINOVA",
          "noc": "AIN2",
-         "time": "",
+         "time": "1:31.611",
          "qual": "",
          "status": "",
          "record": "",
@@ -7959,10 +7959,10 @@
          "slug": "failia-aimaletdinova"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Chutong ZHANG",
          "noc": "CHN",
-         "time": "",
+         "time": "1:31.725",
          "qual": "",
          "status": "",
          "record": "",
@@ -7971,10 +7971,10 @@
          "slug": "chutong-zhang"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Ann-Sophie BACHAND",
          "noc": "CAN",
-         "time": "",
+         "time": "1:31.846",
          "qual": "",
          "status": "",
          "record": "",
@@ -7983,10 +7983,10 @@
          "slug": "ann-sophie-bachand"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Aurelie LEVEQUE",
          "noc": "FRA",
-         "time": "",
+         "time": "1:33.278",
          "qual": "",
          "status": "",
          "record": "",
@@ -14963,7 +14963,7 @@
    "distance": "Women 1000 m",
    "round": "Finals",
    "heat": "Final B",
-   "start_utc": "2026-12-05T07:26:00.000Z",
+   "start_utc": "2026-12-05T07:27:46.000Z",
    "rank": null,
    "name": "Minjeong CHOI",
    "noc": "KOR",
