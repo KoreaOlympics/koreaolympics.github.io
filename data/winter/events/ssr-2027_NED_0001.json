@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NED_0001/schedule"
  },
- "checked_at": "2026-12-05T15:47:20.624279+00:00",
+ "checked_at": "2026-12-05T15:58:56.864456+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T13:50:00Z",
@@ -3166,8 +3166,8 @@
   "11": {
    "title": "1500m Women",
    "start_utc": "2026-12-05T15:16:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "1,500 Meter",
    "division": "A",
    "start_list": false,
@@ -3189,8 +3189,8 @@
      "rank": 2,
      "name": "Gioya Lancee",
      "noc": "NED",
-     "time": "1:55.067",
-     "behind": "1.771",
+     "time": "1:55.048",
+     "behind": "1.752",
      "lane": "I",
      "pair": 7,
      "medal": null,
@@ -3200,6 +3200,19 @@
     },
     {
      "rank": 3,
+     "name": "Joy Beune",
+     "noc": "NED",
+     "time": "1:55.054",
+     "behind": "1.758",
+     "lane": "I",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 4,
      "name": "Antoinette Rijpma-De Jong",
      "noc": "NED",
      "time": "1:55.449",
@@ -3212,7 +3225,7 @@
      "official": true
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Sofia Thorup",
      "noc": "DEN",
      "time": "1:55.762",
@@ -3225,7 +3238,7 @@
      "official": true
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Merel Conijn",
      "noc": "NED",
      "time": "1:55.778",
@@ -3238,7 +3251,7 @@
      "official": true
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Mei Han",
      "noc": "CHN",
      "time": "1:56.385",
@@ -3251,7 +3264,20 @@
      "official": true
     },
     {
-     "rank": 7,
+     "rank": 8,
+     "name": "Binyu Yang",
+     "noc": "CHN",
+     "time": "1:56.419",
+     "behind": "3.123",
+     "lane": "O",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 9,
      "name": "Valerie Maltais",
      "noc": "CAN",
      "time": "1:56.688",
@@ -3264,7 +3290,7 @@
      "official": true
     },
     {
-     "rank": 8,
+     "rank": 10,
      "name": "Kristina Shumekova",
      "noc": "KAZ",
      "time": "1:57.772",
@@ -3277,7 +3303,7 @@
      "official": true
     },
     {
-     "rank": 9,
+     "rank": 11,
      "name": "Anna Kubo",
      "noc": "JPN",
      "time": "1:57.942",
@@ -3290,7 +3316,7 @@
      "official": true
     },
     {
-     "rank": 10,
+     "rank": 12,
      "name": "Momoka Horikawa",
      "noc": "JPN",
      "time": "1:58.073",
@@ -3303,7 +3329,7 @@
      "official": true
     },
     {
-     "rank": 11,
+     "rank": 13,
      "name": "Vanessa Herzog",
      "noc": "AUT",
      "time": "1:58.403",
@@ -3316,7 +3342,7 @@
      "official": true
     },
     {
-     "rank": 12,
+     "rank": 14,
      "name": "Laura Hall",
      "noc": "CAN",
      "time": "1:58.662",
@@ -3329,7 +3355,7 @@
      "official": true
     },
     {
-     "rank": 13,
+     "rank": 15,
      "name": "Katsiaryna Hahiyeva",
      "noc": "AIN1",
      "time": "1:59.133",
@@ -3342,7 +3368,7 @@
      "official": true
     },
     {
-     "rank": 14,
+     "rank": 16,
      "name": "Jiwoo Park",
      "noc": "KOR",
      "time": "1:59.388",
@@ -3355,7 +3381,7 @@
      "official": true
     },
     {
-     "rank": 15,
+     "rank": 17,
      "name": "Emilia Zawisza",
      "noc": "POL",
      "time": "1:59.736",
@@ -3368,7 +3394,7 @@
      "official": true
     },
     {
-     "rank": 16,
+     "rank": 18,
      "name": "Anna Ostlender",
      "noc": "GER",
      "time": "2:00.161",
@@ -3381,7 +3407,7 @@
      "official": true
     },
     {
-     "rank": 17,
+     "rank": 19,
      "name": "Jiaxuan Li",
      "noc": "CHN",
      "time": "2:00.319",
@@ -3394,7 +3420,7 @@
      "official": true
     },
     {
-     "rank": 18,
+     "rank": 20,
      "name": "Hana Noake",
      "noc": "JPN",
      "time": "2:01.638",
@@ -3405,43 +3431,17 @@
      "status": 0,
      "points": null,
      "official": true
-    },
-    {
-     "rank": null,
-     "name": "Joy Beune",
-     "noc": "NED",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Binyu Yang",
-     "noc": "CHN",
-     "time": "",
-     "behind": "",
-     "lane": "O",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
     }
    ]
   },
   "12": {
    "title": "1000m Men",
    "start_utc": "2026-12-05T16:07:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "1,000 Meter",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -3883,7 +3883,7 @@
    "round": "Division A",
    "heat": "",
    "start_utc": "2026-12-05T15:16:00Z",
-   "rank": 14,
+   "rank": 16,
    "name": "Jiwoo Park",
    "noc": "KOR",
    "time": "1:59.388",
