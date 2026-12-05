@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62865&seasoncode=2027",
   "raw": "4xBA"
  },
- "checked_at": "2026-12-05T11:20:28.552562+00:00",
+ "checked_at": "2026-12-05T11:31:54.531590+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T03:00:00Z",
@@ -818,127 +818,254 @@
   },
   "25536": {
    "title": "Women's Big Air",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "13",
-     "code": "9295175",
-     "name": "POLUZZI Marilu",
-     "year": "2004",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "18",
-     "code": "9125129",
-     "name": "JIN Rongxi",
-     "year": "2006",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "10",
-     "code": "9055119",
-     "name": "KARRER Hanna",
-     "year": "2008",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "5",
-     "code": "9045165",
-     "name": "HICKMAN Ally",
-     "year": "2009",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "9",
-     "code": "9305540",
-     "name": "ISHII Himari",
-     "year": "2009",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "4",
-     "code": "9325080",
-     "name": "YU Seungeun",
-     "year": "2008",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "3",
-     "code": "9305495",
-     "name": "SUZUKI Momo",
-     "year": "2007",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
+     "rank": 1,
      "bib": "1",
      "code": "9305415",
      "name": "MURASE Kokomo",
      "year": "2004",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "175.75",
+      "FIS Points": "1000.00"
+     },
      "status": ""
     },
     {
-     "order": "9",
+     "rank": 2,
+     "bib": "3",
+     "code": "9305495",
+     "name": "SUZUKI Momo",
+     "year": "2007",
+     "noc": "JPN",
+     "cells": {
+      "Result": "171.25",
+      "FIS Points": "818.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "13",
+     "code": "9295175",
+     "name": "POLUZZI Marilu",
+     "year": "2004",
+     "noc": "ITA",
+     "cells": {
+      "Result": "146.50",
+      "FIS Points": "674.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "18",
+     "code": "9125129",
+     "name": "JIN Rongxi",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "85.50",
+      "FIS Points": "558.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "9",
+     "code": "9305540",
+     "name": "ISHII Himari",
+     "year": "2009",
+     "noc": "JPN",
+     "cells": {
+      "Result": "79.00",
+      "FIS Points": "464.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "4",
+     "code": "9325080",
+     "name": "YU Seungeun",
+     "year": "2008",
+     "noc": "KOR",
+     "cells": {
+      "Result": "75.25",
+      "FIS Points": "388.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
      "bib": "2",
      "code": "9305481",
      "name": "FUKADA Mari",
      "year": "2007",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "15.50",
+      "FIS Points": "325.60"
+     },
      "status": ""
     },
     {
-     "order": "10",
+     "rank": 8,
+     "bib": "10",
+     "code": "9055119",
+     "name": "KARRER Hanna",
+     "year": "2008",
+     "noc": "AUT",
+     "cells": {
+      "Result": "9.00",
+      "FIS Points": "273.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "5",
+     "code": "9045165",
+     "name": "HICKMAN Ally",
+     "year": "2009",
+     "noc": "AUS",
+     "cells": {
+      "Result": "6.75",
+      "FIS Points": "229.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
      "bib": "6",
      "code": "9205078",
      "name": "MORGAN Annika",
      "year": "2002",
      "noc": "GER",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "5.75",
+      "FIS Points": "191.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "15",
+     "code": "9205095",
+     "name": "PERACH Yugala",
+     "year": "2006",
+     "noc": "GER",
+     "cells": {
+      "Result": "150.75",
+      "FIS Points": "158.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "7",
+     "code": "9125143",
+     "name": "ZHANG Xiaonan",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "150.25",
+      "FIS Points": "129.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "12",
+     "code": "9295213",
+     "name": "VERGANI Alessia",
+     "year": "2004",
+     "noc": "ITA",
+     "cells": {
+      "Result": "148.25",
+      "FIS Points": "103.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "11",
+     "code": "9185078",
+     "name": "TAKA Eveliina",
+     "year": "2002",
+     "noc": "FIN",
+     "cells": {
+      "Result": "145.50",
+      "FIS Points": "80.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "17",
+     "code": "9485376",
+     "name": "ROMANOVA Varvara",
+     "year": "2003",
+     "noc": "AIN",
+     "cells": {
+      "Result": "132.50",
+      "FIS Points": "58.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "8",
+     "code": "9045144",
+     "name": "STALKER Meila",
+     "year": "2004",
+     "noc": "AUS",
+     "cells": {
+      "Result": "126.00",
+      "FIS Points": "38.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "16",
+     "code": "9295229",
+     "name": "ACCATI Stella",
+     "year": "2008",
+     "noc": "ITA",
+     "cells": {
+      "Result": "105.50",
+      "FIS Points": "19.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "14",
+     "code": "9205110",
+     "name": "WALZ Janina",
+     "year": "2008",
+     "noc": "GER",
+     "cells": {
+      "Result": "75.25",
+      "FIS Points": "0.60"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-05T10:30:00Z",
    "gender": "W",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   }
  },
  "korea": [
@@ -954,6 +1081,21 @@
    "name": "YU Seungeun",
    "noc": "KOR",
    "time": "167.25",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62865",
+   "sport": "snowboard",
+   "event": "live 빅에어",
+   "distance": "Women's Big Air",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-05T10:30:00Z",
+   "rank": 6,
+   "name": "YU Seungeun",
+   "noc": "KOR",
+   "time": "75.25",
    "qual": "",
    "status": ""
   }

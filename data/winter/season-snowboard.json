@@ -134,7 +134,31 @@
    "country": "CHN",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62865&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Women's Big Air",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "MURASE Kokomo",
+       "noc": "JPN",
+       "time": "175.75"
+      },
+      {
+       "rank": 2,
+       "name": "SUZUKI Momo",
+       "noc": "JPN",
+       "time": "171.25"
+      },
+      {
+       "rank": 3,
+       "name": "POLUZZI Marilu",
+       "noc": "ITA",
+       "time": "146.50"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62791",
@@ -509,8 +533,15 @@
    "ITA",
    2,
    1,
-   0,
-   3
+   1,
+   4
+  ],
+  [
+   "JPN",
+   2,
+   1,
+   1,
+   4
   ],
   [
    "AUT",
@@ -518,13 +549,6 @@
    1,
    1,
    3
-  ],
-  [
-   "JPN",
-   1,
-   0,
-   1,
-   2
   ],
   [
    "CAN",
