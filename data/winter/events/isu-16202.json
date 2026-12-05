@@ -18,7 +18,7 @@
   "live": "Men 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T03:18:50.059778+00:00",
+ "checked_at": "2026-12-05T03:20:06.166239+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -4352,14 +4352,14 @@
       {
        "name": "Heat 1",
        "status": "Finished",
-       "official": "Live",
+       "official": "Official",
        "competitors": [
         {
          "rank": 1,
          "name": "Steven DUBOIS",
          "noc": "CAN",
-         "time": "41.550",
-         "qual": "",
+         "time": "41.542",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 3,
@@ -4368,21 +4368,9 @@
         },
         {
          "rank": 2,
-         "name": "Niall TREACY",
-         "noc": "GBR",
-         "time": "41.700",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 20,
-         "lane": 5,
-         "slug": "niall-treacy"
-        },
-        {
-         "rank": 3,
          "name": "Daniele ZAMPEDRI",
          "noc": "ITA",
-         "time": "41.860",
+         "time": "41.841",
          "qual": "",
          "status": "",
          "record": "",
@@ -4391,10 +4379,10 @@
          "slug": "daniele-zampedri"
         },
         {
-         "rank": 4,
+         "rank": 3,
          "name": "Shuta MATSUZU",
          "noc": "JPN",
-         "time": "42.140",
+         "time": "42.129",
          "qual": "",
          "status": "",
          "record": "",
@@ -4403,23 +4391,35 @@
          "slug": "shuta-matsuzu"
         },
         {
-         "rank": 5,
+         "rank": 4,
          "name": "Benjamin SULLIVAN",
          "noc": "USA",
-         "time": "1:01.140",
-         "qual": "",
+         "time": "1:01.120",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 113,
          "lane": 3,
          "slug": "benjamin-sullivan"
+        },
+        {
+         "rank": null,
+         "name": "Niall TREACY",
+         "noc": "GBR",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": 20,
+         "lane": 5,
+         "slug": "niall-treacy"
         }
        ]
       },
       {
        "name": "Heat 2",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Live",
+       "official": "Live",
        "competitors": [
         {
          "rank": null,
