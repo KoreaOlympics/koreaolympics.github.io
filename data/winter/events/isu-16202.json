@@ -15,10 +15,10 @@
   "city": "Beijing",
   "country": "CHN",
   "state": "Live",
-  "live": "Men 500 m",
+  "live": "Women 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T06:09:50.988018+00:00",
+ "checked_at": "2026-12-05T06:21:01.448227+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -4518,7 +4518,7 @@
     {
      "id": 23818,
      "name": "Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T06:05:36.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of two fastest third place skaters qualify for Semifinals.",
      "heats": [
@@ -4556,7 +4556,7 @@
          "name": "Marcus HOWARD",
          "noc": "USA",
          "time": "40.802",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 110,
@@ -4591,15 +4591,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Taesung KIM",
          "noc": "KOR",
-         "time": "",
-         "qual": "",
+         "time": "40.774",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 97,
@@ -4607,10 +4607,22 @@
          "slug": "taesung-kim"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Vladimir BALBEKOV",
+         "noc": "AIN2",
+         "time": "40.860",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 122,
+         "lane": 3,
+         "slug": "vladimir-balbekov"
+        },
+        {
+         "rank": 3,
          "name": "Mathieu PELLETIER",
          "noc": "CAN",
-         "time": "",
+         "time": "40.940",
          "qual": "",
          "status": "",
          "record": "",
@@ -4619,22 +4631,10 @@
          "slug": "mathieu-pelletier"
         },
         {
-         "rank": null,
-         "name": "Vladimir BALBEKOV",
-         "noc": "AIN2",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 122,
-         "lane": 3,
-         "slug": "vladimir-balbekov"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Felix PIGEON",
          "noc": "POL",
-         "time": "",
+         "time": "41.049",
          "qual": "",
          "status": "",
          "record": "",
@@ -4643,10 +4643,10 @@
          "slug": "felix-pigeon"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Long SUN",
          "noc": "CHN",
-         "time": "",
+         "time": "41.346",
          "qual": "",
          "status": "",
          "record": "",
@@ -4655,10 +4655,10 @@
          "slug": "long-sun"
         },
         {
-         "rank": null,
+         "rank": 6,
          "name": "Justin LIU",
          "noc": "USA",
-         "time": "",
+         "time": "no time",
          "qual": "",
          "status": "",
          "record": "",
@@ -4670,27 +4670,15 @@
       },
       {
        "name": "Heat 3",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Maxime LAOUN",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 26,
-         "lane": 1,
-         "slug": "maxime-laoun"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "William DANDJINOU",
          "noc": "CAN",
-         "time": "",
-         "qual": "",
+         "time": "39.967",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 1,
@@ -4698,22 +4686,34 @@
          "slug": "william-dandjinou"
         },
         {
-         "rank": null,
-         "name": "Furkan AKAR",
-         "noc": "TUR",
-         "time": "",
-         "qual": "",
+         "rank": 2,
+         "name": "Maxime LAOUN",
+         "noc": "CAN",
+         "time": "40.081",
+         "qual": "Q",
          "status": "",
          "record": "",
-         "bib": 27,
-         "lane": 3,
-         "slug": "furkan-akar"
+         "bib": 26,
+         "lane": 1,
+         "slug": "maxime-laoun"
         },
         {
-         "rank": null,
+         "rank": 3,
+         "name": "Benjamin SULLIVAN",
+         "noc": "USA",
+         "time": "40.279",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 113,
+         "lane": 6,
+         "slug": "benjamin-sullivan"
+        },
+        {
+         "rank": 4,
          "name": "Seochan BAE",
          "noc": "KOR",
-         "time": "",
+         "time": "40.848",
          "qual": "",
          "status": "",
          "record": "",
@@ -4722,10 +4722,10 @@
          "slug": "seochan-bae"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Andrew HEO",
          "noc": "USA",
-         "time": "",
+         "time": "41.128",
          "qual": "",
          "status": "",
          "record": "",
@@ -4734,30 +4734,30 @@
          "slug": "andrew-heo"
         },
         {
-         "rank": null,
-         "name": "Benjamin SULLIVAN",
-         "noc": "USA",
-         "time": "",
+         "rank": 6,
+         "name": "Furkan AKAR",
+         "noc": "TUR",
+         "time": "41.144",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 113,
-         "lane": 6,
-         "slug": "benjamin-sullivan"
+         "bib": 27,
+         "lane": 3,
+         "slug": "furkan-akar"
         }
        ]
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Jens VAN 'T WOUT",
          "noc": "NED",
-         "time": "",
-         "qual": "",
+         "time": "39.960",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 7,
@@ -4765,11 +4765,11 @@
          "slug": "jens-van-t-wout"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Michal NIEWINSKI",
          "noc": "POL",
-         "time": "",
-         "qual": "",
+         "time": "40.033",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 33,
@@ -4777,22 +4777,22 @@
          "slug": "michal-niewinski"
         },
         {
-         "rank": null,
-         "name": "Tamirlan ZHOLDAS",
-         "noc": "KAZ",
-         "time": "",
-         "qual": "",
+         "rank": 3,
+         "name": "Steven DUBOIS",
+         "noc": "CAN",
+         "time": "40.494",
+         "qual": "q",
          "status": "",
          "record": "",
-         "bib": 95,
-         "lane": 3,
-         "slug": "tamirlan-zholdas"
+         "bib": 3,
+         "lane": 6,
+         "slug": "steven-dubois"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Kazuki YOSHINAGA",
          "noc": "JPN",
-         "time": "",
+         "time": "40.509",
          "qual": "",
          "status": "",
          "record": "",
@@ -4801,10 +4801,10 @@
          "slug": "kazuki-yoshinaga"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Yuheng LI",
          "noc": "CHN",
-         "time": "",
+         "time": "40.886",
          "qual": "",
          "status": "",
          "record": "",
@@ -4813,20 +4813,113 @@
          "slug": "yuheng-li-1"
         },
         {
-         "rank": null,
-         "name": "Steven DUBOIS",
-         "noc": "CAN",
-         "time": "",
+         "rank": 6,
+         "name": "Tamirlan ZHOLDAS",
+         "noc": "KAZ",
+         "time": "41.317",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 3,
-         "lane": 6,
-         "slug": "steven-dubois"
+         "bib": 95,
+         "lane": 3,
+         "slug": "tamirlan-zholdas"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Jens VAN 'T WOUT",
+        "noc": "NED",
+        "rank": 1,
+        "time": "39.960",
+        "qual": "Q"
+       },
+       {
+        "name": "William DANDJINOU",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "39.967",
+        "qual": "Q"
+       },
+       {
+        "name": "Thomas NADALINI",
+        "noc": "ITA",
+        "rank": 1,
+        "time": "40.110",
+        "qual": "Q"
+       },
+       {
+        "name": "Taesung KIM",
+        "noc": "KOR",
+        "rank": 1,
+        "time": "40.774",
+        "qual": "Q"
+       },
+       {
+        "name": "Michal NIEWINSKI",
+        "noc": "POL",
+        "rank": 2,
+        "time": "40.033",
+        "qual": "Q"
+       },
+       {
+        "name": "Maxime LAOUN",
+        "noc": "CAN",
+        "rank": 2,
+        "time": "40.081",
+        "qual": "Q"
+       },
+       {
+        "name": "Kay HUISMAN",
+        "noc": "NED",
+        "rank": 2,
+        "time": "40.187",
+        "qual": "Q"
+       },
+       {
+        "name": "Vladimir BALBEKOV",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "40.860",
+        "qual": "Q"
+       },
+       {
+        "name": "Benjamin SULLIVAN",
+        "noc": "USA",
+        "rank": 3,
+        "time": "40.279",
+        "qual": "q"
+       },
+       {
+        "name": "Steven DUBOIS",
+        "noc": "CAN",
+        "rank": 3,
+        "time": "40.494",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Jens VAN 'T WOUT (NED)",
+        "Taesung KIM (KOR)",
+        "Michal NIEWINSKI (POL)",
+        "Vladimir BALBEKOV (AIN2)",
+        "Benjamin SULLIVAN (USA)"
+       ],
+       [
+        "William DANDJINOU (CAN)",
+        "Thomas NADALINI (ITA)",
+        "Maxime LAOUN (CAN)",
+        "Kay HUISMAN (NED)",
+        "Steven DUBOIS (CAN)"
+       ]
+      ]
+     }
     },
     {
      "id": 23819,
@@ -6741,7 +6834,7 @@
      ],
      "projection": {
       "next": "Quarterfinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -6920,10 +7013,279 @@
     {
      "id": 23793,
      "name": "Quarterfinals",
-     "status": "Scheduled",
+     "status": "Live",
      "start_utc": "2026-12-05T06:18:00.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of two fastest third place skaters qualify for Semifinals.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Live",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Xandra VELZEBOER",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 3,
+         "lane": 1,
+         "slug": "xandra-velzeboer"
+        },
+        {
+         "rank": null,
+         "name": "Diede VAN OORSCHOT",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 36,
+         "lane": 2,
+         "slug": "diede-van-oorschot"
+        },
+        {
+         "rank": null,
+         "name": "Minji KIM",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 78,
+         "lane": 3,
+         "slug": "minji-kim"
+        },
+        {
+         "rank": null,
+         "name": "Margherita BETTI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 66,
+         "lane": 4,
+         "slug": "margherita-betti"
+        },
+        {
+         "rank": null,
+         "name": "Danae BLAIS",
+         "noc": "CAN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 25,
+         "lane": 5,
+         "slug": "danae-blais"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Scheduled",
+       "official": "Start List",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Chutong ZHANG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 11,
+         "lane": 1,
+         "slug": "chutong-zhang"
+        },
+        {
+         "rank": null,
+         "name": "Gilli KIM",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 5,
+         "lane": 2,
+         "slug": "gilli-kim"
+        },
+        {
+         "rank": null,
+         "name": "Gloria IORIATTI",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 21,
+         "lane": 3,
+         "slug": "gloria-ioriatti"
+        },
+        {
+         "rank": null,
+         "name": "Aurelie LEVEQUE",
+         "noc": "FRA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 31,
+         "lane": 4,
+         "slug": "aurelie-leveque"
+        },
+        {
+         "rank": null,
+         "name": "Alina AZHGALIYEVA",
+         "noc": "KAZ",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 71,
+         "lane": 5,
+         "slug": "alina-azhgaliyeva"
+        }
+       ]
+      },
+      {
+       "name": "Heat 3",
+       "status": "Scheduled",
+       "official": "Start List",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Courtney SARAULT",
+         "noc": "CAN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 1,
+         "lane": 1,
+         "slug": "courtney-sarault"
+        },
+        {
+         "rank": null,
+         "name": "Elisa CONFORTOLA",
+         "noc": "ITA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 8,
+         "lane": 2,
+         "slug": "elisa-confortola"
+        },
+        {
+         "rank": null,
+         "name": "Zoe Florence DELTRAP",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 49,
+         "lane": 3,
+         "slug": "zoe-florence-deltrap"
+        },
+        {
+         "rank": null,
+         "name": "Ann-Sophie BACHAND",
+         "noc": "CAN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 51,
+         "lane": 4,
+         "slug": "ann-sophie-bachand"
+        },
+        {
+         "rank": null,
+         "name": "Nikola MAZUR",
+         "noc": "POL",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 34,
+         "lane": 5,
+         "slug": "nikola-mazur"
+        }
+       ]
+      },
+      {
+       "name": "Heat 4",
+       "status": "Scheduled",
+       "official": "Start List",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Jiarui SONG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 54,
+         "lane": 1,
+         "slug": "jiarui-song"
+        },
+        {
+         "rank": null,
+         "name": "Minjeong CHOI",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 4,
+         "lane": 2,
+         "slug": "minjeong-choi"
+        },
+        {
+         "rank": null,
+         "name": "Florence BRUNELLE",
+         "noc": "CAN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 10,
+         "lane": 3,
+         "slug": "florence-brunelle"
+        },
+        {
+         "rank": null,
+         "name": "Yan ZHANG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 56,
+         "lane": 4,
+         "slug": "yan-zhang-1"
+        },
+        {
+         "rank": null,
+         "name": "Failia AIMALETDINOVA",
+         "noc": "AIN2",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 90,
+         "lane": 5,
+         "slug": "failia-aimaletdinova"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23794,
@@ -13648,11 +14010,11 @@
    "round": "Quarterfinals",
    "heat": "Heat 2",
    "start_utc": "2026-12-05T06:05:36.000Z",
-   "rank": null,
+   "rank": 1,
    "name": "Taesung KIM",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "40.774",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": 97,
@@ -13667,10 +14029,10 @@
    "round": "Quarterfinals",
    "heat": "Heat 3",
    "start_utc": "2026-12-05T06:05:36.000Z",
-   "rank": null,
+   "rank": 4,
    "name": "Seochan BAE",
    "noc": "KOR",
-   "time": "",
+   "time": "40.848",
    "qual": "",
    "status": "",
    "record": "",
@@ -13772,6 +14134,63 @@
    "bib": 79,
    "lane": 4,
    "slug": "sukhee-shim"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Women 1000 m",
+   "round": "Quarterfinals",
+   "heat": "Heat 1",
+   "start_utc": "2026-12-05T06:18:00.000Z",
+   "rank": null,
+   "name": "Minji KIM",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 78,
+   "lane": 3,
+   "slug": "minji-kim"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Women 1000 m",
+   "round": "Quarterfinals",
+   "heat": "Heat 2",
+   "start_utc": "2026-12-05T06:18:00.000Z",
+   "rank": null,
+   "name": "Gilli KIM",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 5,
+   "lane": 2,
+   "slug": "gilli-kim"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Women 1000 m",
+   "round": "Quarterfinals",
+   "heat": "Heat 4",
+   "start_utc": "2026-12-05T06:18:00.000Z",
+   "rank": null,
+   "name": "Minjeong CHOI",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 4,
+   "lane": 2,
+   "slug": "minjeong-choi"
   },
   {
    "event_id": "isu-16202",
