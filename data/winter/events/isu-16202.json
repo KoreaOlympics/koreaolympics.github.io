@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T01:37:38.129970+00:00",
+ "checked_at": "2026-12-05T01:48:48.578026+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -3424,7 +3424,7 @@
     {
      "id": 23814,
      "name": "Rep. Heats",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T01:30:40.000Z",
      "rule": "The first placed skater from each race and up to a maximum of three fastest second place skaters qualify for Rep Quarterfinals.",
      "heats": [
@@ -3450,7 +3450,7 @@
          "name": "Marten TAUBERT",
          "noc": "GER",
          "time": "42.558",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 79,
@@ -3517,7 +3517,7 @@
          "name": "Warre NOIRON",
          "noc": "BEL",
          "time": "41.938",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 54,
@@ -3564,15 +3564,15 @@
       },
       {
        "name": "Heat 3",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Gleb IVCHENKO",
          "noc": "KAZ",
-         "time": "",
-         "qual": "",
+         "time": "41.776",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 47,
@@ -3580,11 +3580,11 @@
          "slug": "gleb-ivchenko"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Muhammed BOZDAG",
          "noc": "TUR",
-         "time": "",
-         "qual": "",
+         "time": "41.876",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 109,
@@ -3592,10 +3592,10 @@
          "slug": "muhammed-bozdag"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Radek FAJKUS",
          "noc": "CZE",
-         "time": "",
+         "time": "42.141",
          "qual": "",
          "status": "",
          "record": "",
@@ -3604,10 +3604,10 @@
          "slug": "radek-fajkus"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Martin PRANTL",
          "noc": "CRO",
-         "time": "",
+         "time": "43.146",
          "qual": "",
          "status": "",
          "record": "",
@@ -3616,10 +3616,10 @@
          "slug": "martin-prantl"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Maxim MAXIMOV",
          "noc": "BUL",
-         "time": "",
+         "time": "1:17.583",
          "qual": "",
          "status": "",
          "record": "",
@@ -3631,15 +3631,15 @@
       },
       {
        "name": "Heat 4",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Yanghun Ben JUNG",
          "noc": "GER",
-         "time": "",
-         "qual": "",
+         "time": "41.471",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 78,
@@ -3647,10 +3647,34 @@
          "slug": "yanghun-ben-jung"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Samuel Oliver SULC",
+         "noc": "CZE",
+         "time": "42.310",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 144,
+         "lane": 3,
+         "slug": "samuel-oliver-sulc"
+        },
+        {
+         "rank": 3,
+         "name": "Yaroslav MOROZOV",
+         "noc": "UKR",
+         "time": "42.741",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 150,
+         "lane": 5,
+         "slug": "yaroslav-morozov"
+        },
+        {
+         "rank": 4,
          "name": "Lucas WAREHAM",
          "noc": "AUS",
-         "time": "",
+         "time": "1:01.108",
          "qual": "",
          "status": "",
          "record": "",
@@ -3660,53 +3684,29 @@
         },
         {
          "rank": null,
-         "name": "Samuel Oliver SULC",
-         "noc": "CZE",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 144,
-         "lane": 3,
-         "slug": "samuel-oliver-sulc"
-        },
-        {
-         "rank": null,
          "name": "Lucas Henry KOO",
          "noc": "BRA",
-         "time": "",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
          "bib": 59,
          "lane": 4,
          "slug": "lucas-henry-koo"
-        },
-        {
-         "rank": null,
-         "name": "Yaroslav MOROZOV",
-         "noc": "UKR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 150,
-         "lane": 5,
-         "slug": "yaroslav-morozov"
         }
        ]
       },
       {
        "name": "Heat 5",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Leon VISSER",
          "noc": "NED",
-         "time": "",
-         "qual": "",
+         "time": "42.032",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 158,
@@ -3714,22 +3714,34 @@
          "slug": "leon-visser"
         },
         {
-         "rank": null,
-         "name": "Borisz Z MOLNAR",
-         "noc": "HUN",
-         "time": "",
+         "rank": 2,
+         "name": "Marek PROCHAZKA",
+         "noc": "CZE",
+         "time": "42.301",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 72,
+         "lane": 4,
+         "slug": "marek-prochazka"
+        },
+        {
+         "rank": 3,
+         "name": "Kritsanapon PHUATRAKUL",
+         "noc": "THA",
+         "time": "42.418",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 151,
-         "lane": 2,
-         "slug": "borisz-z-molnar"
+         "bib": 147,
+         "lane": 5,
+         "slug": "kritsanapon-phuatrakul"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Chun-Chieh LIN",
          "noc": "TPE",
-         "time": "",
+         "time": "42.764",
          "qual": "",
          "status": "",
          "record": "",
@@ -3739,31 +3751,104 @@
         },
         {
          "rank": null,
-         "name": "Marek PROCHAZKA",
-         "noc": "CZE",
-         "time": "",
+         "name": "Borisz Z MOLNAR",
+         "noc": "HUN",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
-         "bib": 72,
-         "lane": 4,
-         "slug": "marek-prochazka"
-        },
-        {
-         "rank": null,
-         "name": "Kritsanapon PHUATRAKUL",
-         "noc": "THA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 147,
-         "lane": 5,
-         "slug": "kritsanapon-phuatrakul"
+         "bib": 151,
+         "lane": 2,
+         "slug": "borisz-z-molnar"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep. Quarterfinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Yanghun Ben JUNG",
+        "noc": "GER",
+        "rank": 1,
+        "time": "41.471",
+        "qual": "Q"
+       },
+       {
+        "name": "Gleb IVCHENKO",
+        "noc": "KAZ",
+        "rank": 1,
+        "time": "41.776",
+        "qual": "Q"
+       },
+       {
+        "name": "Daniel TIBORCZ",
+        "noc": "HUN",
+        "rank": 1,
+        "time": "41.810",
+        "qual": "Q"
+       },
+       {
+        "name": "Leon VISSER",
+        "noc": "NED",
+        "rank": 1,
+        "time": "42.032",
+        "qual": "Q"
+       },
+       {
+        "name": "Tibor KOMERICKI",
+        "noc": "SLO",
+        "rank": 1,
+        "time": "42.184",
+        "qual": "Q"
+       },
+       {
+        "name": "Muhammed BOZDAG",
+        "noc": "TUR",
+        "rank": 2,
+        "time": "41.876",
+        "qual": "q"
+       },
+       {
+        "name": "Warre NOIRON",
+        "noc": "BEL",
+        "rank": 2,
+        "time": "41.938",
+        "qual": "q"
+       },
+       {
+        "name": "Marek PROCHAZKA",
+        "noc": "CZE",
+        "rank": 2,
+        "time": "42.301",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Yanghun Ben JUNG (GER)"
+       ],
+       [
+        "Gleb IVCHENKO (KAZ)"
+       ],
+       [
+        "Daniel TIBORCZ (HUN)"
+       ],
+       [
+        "Leon VISSER (NED)"
+       ],
+       [
+        "Tibor KOMERICKI (SLO)",
+        "Marek PROCHAZKA (CZE)"
+       ],
+       [
+        "Muhammed BOZDAG (TUR)",
+        "Warre NOIRON (BEL)"
+       ]
+      ]
+     }
     },
     {
      "id": 23816,
