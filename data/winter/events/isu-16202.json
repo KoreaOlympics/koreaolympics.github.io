@@ -15,10 +15,10 @@
   "city": "Beijing",
   "country": "CHN",
   "state": "Live",
-  "live": "Women 1000 m",
+  "live": "Men 500 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T03:07:52.319173+00:00",
+ "checked_at": "2026-12-05T03:18:50.059778+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -1903,7 +1903,7 @@
         },
         {
          "rank": null,
-         "name": "Tobias Wolf",
+         "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "PEN",
          "qual": "",
@@ -2403,7 +2403,7 @@
         },
         {
          "rank": 2,
-         "name": "Shuta Matsuzu",
+         "name": "Shuta MATSUZU",
          "noc": "JPN",
          "time": "41.384",
          "qual": "q",
@@ -2637,7 +2637,7 @@
         "qual": "q"
        },
        {
-        "name": "Shuta Matsuzu",
+        "name": "Shuta MATSUZU",
         "noc": "JPN",
         "rank": 2,
         "time": "41.384",
@@ -2669,7 +2669,7 @@
        [
         "William DANDJINOU (CAN)",
         "Peter JASZAPATI (HUN)",
-        "Shuta Matsuzu (JPN)"
+        "Shuta MATSUZU (JPN)"
        ],
        [
         "Niels KINGMA (NED)",
@@ -3035,7 +3035,7 @@
         },
         {
          "rank": 5,
-         "name": "Shuta Matsuzu",
+         "name": "Shuta MATSUZU",
          "noc": "JPN",
          "time": "41.323",
          "qual": "",
@@ -3121,7 +3121,7 @@
        "competitors": [
         {
          "rank": 1,
-         "name": "Thomas Nadalini",
+         "name": "Thomas NADALINI",
          "noc": "ITA",
          "time": "40.216",
          "qual": "Q",
@@ -3257,7 +3257,7 @@
       ],
       "qualified": [
        {
-        "name": "Thomas Nadalini",
+        "name": "Thomas NADALINI",
         "noc": "ITA",
         "rank": 1,
         "time": "40.216",
@@ -3392,7 +3392,7 @@
       ],
       "races": [
        [
-        "Thomas Nadalini (ITA)",
+        "Thomas NADALINI (ITA)",
         "Takumi WADA (JPN)",
         "Kay HUISMAN (NED)",
         "Marcus HOWARD (USA)",
@@ -3998,7 +3998,7 @@
        "competitors": [
         {
          "rank": 1,
-         "name": "Shuta Matsuzu",
+         "name": "Shuta MATSUZU",
          "noc": "JPN",
          "time": "40.900",
          "qual": "Q",
@@ -4250,7 +4250,7 @@
      ],
      "projection": {
       "next": "Rep. Semifinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -4275,7 +4275,7 @@
         "qual": "Q"
        },
        {
-        "name": "Shuta Matsuzu",
+        "name": "Shuta MATSUZU",
         "noc": "JPN",
         "rank": 1,
         "time": "40.900",
@@ -4327,7 +4327,7 @@
       "races": [
        [
         "Steven DUBOIS (CAN)",
-        "Shuta Matsuzu (JPN)",
+        "Shuta MATSUZU (JPN)",
         "Benjamin SULLIVAN (USA)",
         "Daniele ZAMPEDRI (ITA)",
         "Niall TREACY (GBR)"
@@ -4345,10 +4345,145 @@
     {
      "id": 23817,
      "name": "Rep. Semifinals",
-     "status": "Scheduled",
+     "status": "Live",
      "start_utc": "2026-12-05T03:10:00.000Z",
      "rule": "The first placed skater from each race qualify for Quarterfinals.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Steven DUBOIS",
+         "noc": "CAN",
+         "time": "41.550",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 3,
+         "lane": 1,
+         "slug": "steven-dubois"
+        },
+        {
+         "rank": 2,
+         "name": "Niall TREACY",
+         "noc": "GBR",
+         "time": "41.700",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 20,
+         "lane": 5,
+         "slug": "niall-treacy"
+        },
+        {
+         "rank": 3,
+         "name": "Daniele ZAMPEDRI",
+         "noc": "ITA",
+         "time": "41.860",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 116,
+         "lane": 4,
+         "slug": "daniele-zampedri"
+        },
+        {
+         "rank": 4,
+         "name": "Shuta MATSUZU",
+         "noc": "JPN",
+         "time": "42.140",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 89,
+         "lane": 2,
+         "slug": "shuta-matsuzu"
+        },
+        {
+         "rank": 5,
+         "name": "Benjamin SULLIVAN",
+         "noc": "USA",
+         "time": "1:01.140",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 113,
+         "lane": 3,
+         "slug": "benjamin-sullivan"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Scheduled",
+       "official": "Start List",
+       "competitors": [
+        {
+         "rank": null,
+         "name": "Justin LIU",
+         "noc": "USA",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 111,
+         "lane": 1,
+         "slug": "justin-liu"
+        },
+        {
+         "rank": null,
+         "name": "Niels KINGMA",
+         "noc": "NED",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 99,
+         "lane": 2,
+         "slug": "niels-kingma"
+        },
+        {
+         "rank": null,
+         "name": "Yuheng LI",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 152,
+         "lane": 3,
+         "slug": "yuheng-li-1"
+        },
+        {
+         "rank": null,
+         "name": "Yuchen ZHONG",
+         "noc": "CHN",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 159,
+         "lane": 4,
+         "slug": "yuchen-zhong"
+        },
+        {
+         "rank": null,
+         "name": "Denis ORS",
+         "noc": "TUR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 40,
+         "lane": 5,
+         "slug": "denis-ors"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23818,
@@ -5741,7 +5876,7 @@
     {
      "id": 23791,
      "name": "Rep. Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T02:51:38.000Z",
      "rule": "The first placed skater from each race and up to a maximum of four fastest second place skaters qualify for Rep Semifinals.",
      "heats": [
@@ -5767,7 +5902,7 @@
          "name": "Cloe OLLIVIER",
          "noc": "FRA",
          "time": "1:35.309",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 24,
@@ -5834,7 +5969,7 @@
          "name": "Anastasiia ZHEGANOVA",
          "noc": "AIN2",
          "time": "1:32.705",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 95,
@@ -5901,7 +6036,7 @@
          "name": "Katarina BURIC",
          "noc": "CRO",
          "time": "1:32.498",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 96,
@@ -5980,7 +6115,7 @@
          "name": "Mariia METELKINA",
          "noc": "AIN2",
          "time": "1:31.637",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 93,
@@ -6039,15 +6174,15 @@
       },
       {
        "name": "Heat 5",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Chien Hua HUANG",
          "noc": "TPE",
-         "time": "",
-         "qual": "",
+         "time": "1:33.165",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 85,
@@ -6055,10 +6190,10 @@
          "slug": "chien-hua-huang"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Thanutchaya CHATTHAISONG",
          "noc": "THA",
-         "time": "",
+         "time": "1:33.287",
          "qual": "",
          "status": "",
          "record": "",
@@ -6067,22 +6202,10 @@
          "slug": "thanutchaya-chatthaisong"
         },
         {
-         "rank": null,
-         "name": "Betty MOESKE",
-         "noc": "GER",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 63,
-         "lane": 2,
-         "slug": "betty-moeske"
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Rina YAMANA",
          "noc": "JPN",
-         "time": "",
+         "time": "1:33.432",
          "qual": "",
          "status": "",
          "record": "",
@@ -6091,10 +6214,22 @@
          "slug": "rina-yamana"
         },
         {
-         "rank": null,
+         "rank": 4,
+         "name": "Betty MOESKE",
+         "noc": "GER",
+         "time": "1:33.520",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 63,
+         "lane": 2,
+         "slug": "betty-moeske"
+        },
+        {
+         "rank": 5,
          "name": "Diana MYKHALCHUK",
          "noc": "UKR",
-         "time": "",
+         "time": "1:33.825",
          "qual": "",
          "status": "",
          "record": "",
@@ -6118,14 +6253,38 @@
       },
       {
        "name": "Heat 6",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "Nikola MAZUR",
+         "noc": "POL",
+         "time": "1:32.630",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 34,
+         "lane": 2,
+         "slug": "nikola-mazur"
+        },
+        {
+         "rank": 2,
+         "name": "Valentina ASCIC",
+         "noc": "CRO",
+         "time": "1:32.797",
+         "qual": "q",
+         "status": "",
+         "record": "",
+         "bib": 29,
+         "lane": 3,
+         "slug": "valentina-ascic"
+        },
+        {
+         "rank": 3,
          "name": "Kateryna SOLOVIOVA",
          "noc": "GER",
-         "time": "",
+         "time": "1:33.008",
          "qual": "",
          "status": "",
          "record": "",
@@ -6134,46 +6293,10 @@
          "slug": "kateryna-soloviova"
         },
         {
-         "rank": null,
-         "name": "Nikola MAZUR",
-         "noc": "POL",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 34,
-         "lane": 2,
-         "slug": "nikola-mazur"
-        },
-        {
-         "rank": null,
-         "name": "Valentina ASCIC",
-         "noc": "CRO",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 29,
-         "lane": 3,
-         "slug": "valentina-ascic"
-        },
-        {
-         "rank": null,
-         "name": "Diana Laura VEGI",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 46,
-         "lane": 4,
-         "slug": "diana-laura-vegi"
-        },
-        {
-         "rank": null,
+         "rank": 4,
          "name": "Rebeka SZILICZEI-NEMET",
          "noc": "HUN",
-         "time": "",
+         "time": "1:33.041",
          "qual": "",
          "status": "",
          "record": "",
@@ -6182,20 +6305,125 @@
          "slug": "rebeka-sziliczei-nemet"
         },
         {
-         "rank": null,
+         "rank": 5,
          "name": "Paula KUHNT TORZEWSKI",
          "noc": "GER",
-         "time": "",
+         "time": "1:35.307",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 109,
          "lane": 6,
          "slug": "paula-kuhnt-torzewski"
+        },
+        {
+         "rank": 6,
+         "name": "Diana Laura VEGI",
+         "noc": "HUN",
+         "time": "no time",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 46,
+         "lane": 4,
+         "slug": "diana-laura-vegi"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep. Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Michalina WAWER",
+        "noc": "POL",
+        "rank": 1,
+        "time": "1:31.635",
+        "qual": "Q"
+       },
+       {
+        "name": "Failia AIMALETDINOVA",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "1:31.651",
+        "qual": "Q"
+       },
+       {
+        "name": "Alena KRYLOVA",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "1:32.183",
+        "qual": "Q"
+       },
+       {
+        "name": "Nikola MAZUR",
+        "noc": "POL",
+        "rank": 1,
+        "time": "1:32.630",
+        "qual": "Q"
+       },
+       {
+        "name": "Chien Hua HUANG",
+        "noc": "TPE",
+        "rank": 1,
+        "time": "1:33.165",
+        "qual": "Q"
+       },
+       {
+        "name": "Ayano SEKIGUCHI",
+        "noc": "JPN",
+        "rank": 1,
+        "time": "1:35.243",
+        "qual": "Q"
+       },
+       {
+        "name": "Mariia METELKINA",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "1:31.637",
+        "qual": "q"
+       },
+       {
+        "name": "Katarina BURIC",
+        "noc": "CRO",
+        "rank": 2,
+        "time": "1:32.498",
+        "qual": "q"
+       },
+       {
+        "name": "Anastasiia ZHEGANOVA",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "1:32.705",
+        "qual": "q"
+       },
+       {
+        "name": "Valentina ASCIC",
+        "noc": "CRO",
+        "rank": 2,
+        "time": "1:32.797",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Michalina WAWER (POL)",
+        "Nikola MAZUR (POL)",
+        "Chien Hua HUANG (TPE)",
+        "Katarina BURIC (CRO)",
+        "Anastasiia ZHEGANOVA (AIN2)"
+       ],
+       [
+        "Failia AIMALETDINOVA (AIN2)",
+        "Alena KRYLOVA (AIN2)",
+        "Ayano SEKIGUCHI (JPN)",
+        "Mariia METELKINA (AIN2)",
+        "Valentina ASCIC (CRO)"
+       ]
+      ]
+     }
     },
     {
      "id": 23792,
@@ -6595,7 +6823,7 @@
         },
         {
          "rank": 2,
-         "name": "Tobias Wolf",
+         "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "1:27.791",
          "qual": "q",
@@ -7061,7 +7289,7 @@
         "qual": "q"
        },
        {
-        "name": "Tobias Wolf",
+        "name": "Tobias WOLF",
         "noc": "AUT",
         "rank": 2,
         "time": "1:27.791",
@@ -7093,7 +7321,7 @@
        [
         "Niall TREACY (GBR)",
         "Marek PROCHAZKA (CZE)",
-        "Tobias Wolf (AUT)"
+        "Tobias WOLF (AUT)"
        ],
        [
         "Brendan COREY (AUS)",
@@ -7222,7 +7450,7 @@
         },
         {
          "rank": 2,
-         "name": "Thomas Nadalini",
+         "name": "Thomas NADALINI",
          "noc": "ITA",
          "time": "1:26.058",
          "qual": "Q",
@@ -7459,7 +7687,7 @@
         },
         {
          "rank": 5,
-         "name": "Tobias Wolf",
+         "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "1:25.805",
          "qual": "",
@@ -7779,7 +8007,7 @@
         "qual": "Q"
        },
        {
-        "name": "Thomas Nadalini",
+        "name": "Thomas NADALINI",
         "noc": "ITA",
         "rank": 2,
         "time": "1:26.058",
@@ -7819,7 +8047,7 @@
         "Jens VAN 'T WOUT (NED)",
         "Semen ELISTRATOV (AIN2)",
         "Felix ROUSSEL (CAN)",
-        "Thomas Nadalini (ITA)",
+        "Thomas NADALINI (ITA)",
         "Felix PIGEON (POL)"
        ],
        [
@@ -7940,7 +8168,7 @@
         },
         {
          "rank": 4,
-         "name": "Shuta Matsuzu",
+         "name": "Shuta MATSUZU",
          "noc": "JPN",
          "time": "2:25.269",
          "qual": "",
@@ -8043,7 +8271,7 @@
         },
         {
          "rank": 5,
-         "name": "Tobias Wolf",
+         "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "2:35.595",
          "qual": "",
@@ -9278,7 +9506,7 @@
        "competitors": [
         {
          "rank": 1,
-         "name": "Thomas Nadalini",
+         "name": "Thomas NADALINI",
          "noc": "ITA",
          "time": "2:17.843",
          "qual": "Q",
@@ -9373,7 +9601,7 @@
         "qual": "Q"
        },
        {
-        "name": "Thomas Nadalini",
+        "name": "Thomas NADALINI",
         "noc": "ITA",
         "rank": 1,
         "time": "2:17.843",
@@ -9511,7 +9739,7 @@
         "Niall TREACY (GBR)"
        ],
        [
-        "Thomas Nadalini (ITA)",
+        "Thomas NADALINI (ITA)",
         "Dong Min SHIN (KOR)",
         "Semen ELISTRATOV (AIN2)",
         "Lorenzo PREVITALI (ITA)",
@@ -9535,7 +9763,7 @@
        "competitors": [
         {
          "rank": 1,
-         "name": "Shuta Matsuzu",
+         "name": "Shuta MATSUZU",
          "noc": "JPN",
          "time": "2:25.760",
          "qual": "Q",
@@ -9832,7 +10060,7 @@
         },
         {
          "rank": 3,
-         "name": "Tobias Wolf",
+         "name": "Tobias WOLF",
          "noc": "AUT",
          "time": "2:22.764",
          "qual": "q",
@@ -9918,7 +10146,7 @@
         "qual": "Q"
        },
        {
-        "name": "Shuta Matsuzu",
+        "name": "Shuta MATSUZU",
         "noc": "JPN",
         "rank": 1,
         "time": "2:25.760",
@@ -9981,7 +10209,7 @@
         "qual": "ADV"
        },
        {
-        "name": "Tobias Wolf",
+        "name": "Tobias WOLF",
         "noc": "AUT",
         "rank": 3,
         "time": "2:22.764",
@@ -9999,10 +10227,10 @@
        [
         "Nikita NIKOLAEV (AIN2)",
         "Tibor KOMERICKI (SLO)",
-        "Tobias Wolf (AUT)"
+        "Tobias WOLF (AUT)"
        ],
        [
-        "Shuta Matsuzu (JPN)",
+        "Shuta MATSUZU (JPN)",
         "Kritsanapon PHUATRAKUL (THA)",
         "Marten TAUBERT (GER)"
        ],
