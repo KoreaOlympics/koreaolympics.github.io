@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Women 3000 m Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T08:26:29.788373+00:00",
+ "checked_at": "2026-12-05T08:37:36.117111+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -253,7 +253,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-05T07:58:00.000Z",
+   "start_utc": "2026-12-05T07:59:00.000Z",
    "title": "Men 1500 m",
    "round": "Semifinals",
    "event_result_id": 16447,
@@ -271,9 +271,9 @@
   {
    "start_utc": "2026-12-05T08:48:00.000Z",
    "title": "Men 1500 m",
-   "round": "Finals",
+   "round": "Final",
    "event_result_id": 16447,
-   "round_id": null,
+   "round_id": 23829,
    "type": "Singles"
   },
   {
@@ -281,7 +281,7 @@
    "title": "Women 3000 m Relay",
    "round": "Finals",
    "event_result_id": 16444,
-   "round_id": 23798,
+   "round_id": null,
    "type": "Couples"
   },
   {
@@ -14517,7 +14517,7 @@
     {
      "id": 23797,
      "name": "Semifinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T08:17:27.000Z",
      "rule": "The first and second placed teams from each race qualify for Final, the third and fourth placed teams from each race qualify for Final B.",
      "heats": [
@@ -14578,27 +14578,15 @@
       },
       {
        "name": "Heat 2",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Republic of Korea",
-         "noc": "KOR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 2,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Netherlands",
          "noc": "NED",
-         "time": "",
-         "qual": "",
+         "time": "4:09.786",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -14606,11 +14594,23 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Republic of Korea",
+         "noc": "KOR",
+         "time": "4:09.825",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 2,
+         "slug": ""
+        },
+        {
+         "rank": 3,
          "name": "People's Republic of China",
          "noc": "CHN",
-         "time": "",
-         "qual": "",
+         "time": "4:20.088",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": null,
@@ -14618,11 +14618,11 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "France",
          "noc": "FRA",
-         "time": "",
-         "qual": "",
+         "time": "4:21.630",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": null,
@@ -14631,10 +14631,53 @@
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Finals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Netherlands",
+        "noc": "NED",
+        "rank": 1,
+        "time": "4:09.786",
+        "qual": "Q"
+       },
+       {
+        "name": "Canada",
+        "noc": "CAN",
+        "rank": 1,
+        "time": "4:11.604",
+        "qual": "Q"
+       },
+       {
+        "name": "Republic of Korea",
+        "noc": "KOR",
+        "rank": 2,
+        "time": "4:09.825",
+        "qual": "Q"
+       },
+       {
+        "name": "Ain2",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "4:12.978",
+        "qual": "Q"
+       }
+      ],
+      "races": [
+       [
+        "Netherlands (NED)",
+        "Canada (CAN)",
+        "Republic of Korea (KOR)",
+        "Ain2 (AIN2)"
+       ]
+      ]
+     }
     },
     {
-     "id": 23798,
+     "id": 23830,
      "name": "Finals",
      "status": "Scheduled",
      "start_utc": "2026-12-05T09:09:00.000Z",
@@ -15842,11 +15885,11 @@
    "round": "Semifinals",
    "heat": "Heat 2",
    "start_utc": "2026-12-05T08:17:27.000Z",
-   "rank": null,
+   "rank": 2,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "4:09.825",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": null,
