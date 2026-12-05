@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 1500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T09:01:06.913360+00:00",
+ "checked_at": "2026-12-05T09:12:40.628453+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -12908,32 +12908,20 @@
     {
      "id": 23829,
      "name": "Finals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T08:49:27.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Seochan BAE",
-         "noc": "KOR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 96,
-         "lane": 1,
-         "slug": "seochan-bae"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "William DANDJINOU",
          "noc": "CAN",
-         "time": "",
+         "time": "2:10.402",
          "qual": "",
          "status": "",
          "record": "",
@@ -12942,22 +12930,10 @@
          "slug": "william-dandjinou"
         },
         {
-         "rank": null,
-         "name": "Semen ELISTRATOV",
-         "noc": "AIN2",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 123,
-         "lane": 3,
-         "slug": "semen-elistratov"
-        },
-        {
-         "rank": null,
+         "rank": 2,
          "name": "Jens VAN 'T WOUT",
          "noc": "NED",
-         "time": "",
+         "time": "2:10.501",
          "qual": "",
          "status": "",
          "record": "",
@@ -12966,22 +12942,22 @@
          "slug": "jens-van-t-wout"
         },
         {
-         "rank": null,
-         "name": "Bohao ZHANG",
-         "noc": "CHN",
-         "time": "",
+         "rank": 3,
+         "name": "Semen ELISTRATOV",
+         "noc": "AIN2",
+         "time": "2:10.597",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 42,
-         "lane": 5,
-         "slug": "bohao-zhang"
+         "bib": 123,
+         "lane": 3,
+         "slug": "semen-elistratov"
         },
         {
-         "rank": null,
+         "rank": 4,
          "name": "Thomas NADALINI",
          "noc": "ITA",
-         "time": "",
+         "time": "2:10.831",
          "qual": "",
          "status": "",
          "record": "",
@@ -12990,10 +12966,34 @@
          "slug": "thomas-nadalini"
         },
         {
-         "rank": null,
+         "rank": 5,
+         "name": "Jongun RIM",
+         "noc": "KOR",
+         "time": "2:11.313",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 8,
+         "lane": 8,
+         "slug": "jongun-rim"
+        },
+        {
+         "rank": 6,
+         "name": "Bohao ZHANG",
+         "noc": "CHN",
+         "time": "2:11.786",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 42,
+         "lane": 5,
+         "slug": "bohao-zhang"
+        },
+        {
+         "rank": 7,
          "name": "Tianyou WANG",
          "noc": "CHN",
-         "time": "",
+         "time": "2:12.950",
          "qual": "",
          "status": "",
          "record": "",
@@ -13002,16 +13002,16 @@
          "slug": "tianyou-wang"
         },
         {
-         "rank": null,
-         "name": "Jongun RIM",
+         "rank": 8,
+         "name": "Seochan BAE",
          "noc": "KOR",
-         "time": "",
+         "time": "no time",
          "qual": "",
          "status": "",
          "record": "",
-         "bib": 8,
-         "lane": 8,
-         "slug": "jongun-rim"
+         "bib": 96,
+         "lane": 1,
+         "slug": "seochan-bae"
         }
        ]
       },
@@ -15947,16 +15947,16 @@
    "round": "Finals",
    "heat": "Final",
    "start_utc": "2026-12-05T08:49:27.000Z",
-   "rank": null,
-   "name": "Seochan BAE",
+   "rank": 5,
+   "name": "Jongun RIM",
    "noc": "KOR",
-   "time": "",
+   "time": "2:11.313",
    "qual": "",
    "status": "",
    "record": "",
-   "bib": 96,
-   "lane": 1,
-   "slug": "seochan-bae"
+   "bib": 8,
+   "lane": 8,
+   "slug": "jongun-rim"
   },
   {
    "event_id": "isu-16202",
@@ -15966,16 +15966,16 @@
    "round": "Finals",
    "heat": "Final",
    "start_utc": "2026-12-05T08:49:27.000Z",
-   "rank": null,
-   "name": "Jongun RIM",
+   "rank": 8,
+   "name": "Seochan BAE",
    "noc": "KOR",
-   "time": "",
+   "time": "no time",
    "qual": "",
    "status": "",
    "record": "",
-   "bib": 8,
-   "lane": 8,
-   "slug": "jongun-rim"
+   "bib": 96,
+   "lane": 1,
+   "slug": "seochan-bae"
   },
   {
    "event_id": "isu-16202",
