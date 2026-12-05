@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62854&seasoncode=2027",
   "raw": "4xBA"
  },
- "checked_at": "2026-12-05T06:56:08.579073+00:00",
+ "checked_at": "2026-12-05T07:07:08.694456+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-03T03:00:00Z",
@@ -794,295 +794,817 @@
   },
   "19554": {
    "title": "Men's Freeski Big Air",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "9",
-     "code": "2539875",
-     "name": "BALL Lucas",
-     "year": "2008",
-     "noc": "NZL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "24",
-     "code": "2537629",
-     "name": "PEILLEX Sven",
-     "year": "2004",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "8",
-     "code": "2537211",
-     "name": "LANDROE Leo",
-     "year": "2005",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "13",
-     "code": "2535219",
-     "name": "HENDERSON Alexander",
-     "year": "2003",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "21",
-     "code": "2534217",
-     "name": "GOMIS Kaditane",
-     "year": "2002",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "12",
-     "code": "2532212",
-     "name": "GUBSER Kim",
-     "year": "2000",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "19",
-     "code": "2535046",
-     "name": "RHYNER Fadri",
-     "year": "2005",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "14",
-     "code": "2534218",
-     "name": "SIVIGNON Timothe",
-     "year": "2003",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "23",
-     "code": "2534081",
-     "name": "KOIVISTO Kuura",
-     "year": "2000",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "22",
-     "code": "2537800",
-     "name": "MAKSYAGIN Viktor Alexander",
-     "year": "2007",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "7",
-     "code": "2533820",
-     "name": "SAMNOEY Ulrik Max Harstad",
-     "year": "2002",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "3",
-     "code": "2534919",
-     "name": "HARRINGTON Luca",
-     "year": "2004",
-     "noc": "NZL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "2",
-     "code": "2533813",
-     "name": "FROSTAD Tormod",
-     "year": "2002",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
+     "rank": 1,
      "bib": "4",
      "code": "2537178",
      "name": "TABANELLI Miro",
      "year": "2004",
      "noc": "ITA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "189.00",
+      "FIS Points": "1000.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 2,
+     "bib": "23",
+     "code": "2534081",
+     "name": "KOIVISTO Kuura",
+     "year": "2000",
+     "noc": "FIN",
+     "cells": {
+      "Result": "177.25",
+      "FIS Points": "828.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "7",
+     "code": "2533820",
+     "name": "SAMNOEY Ulrik Max Harstad",
+     "year": "2002",
+     "noc": "NOR",
+     "cells": {
+      "Result": "168.00",
+      "FIS Points": "693.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "24",
+     "code": "2537629",
+     "name": "PEILLEX Sven",
+     "year": "2004",
+     "noc": "FRA",
+     "cells": {
+      "Result": "165.00",
+      "FIS Points": "586.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "21",
+     "code": "2534217",
+     "name": "GOMIS Kaditane",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {
+      "Result": "153.75",
+      "FIS Points": "502.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "12",
+     "code": "2532212",
+     "name": "GUBSER Kim",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {
+      "Result": "152.75",
+      "FIS Points": "435.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "14",
+     "code": "2534218",
+     "name": "SIVIGNON Timothe",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "Result": "147.50",
+      "FIS Points": "381.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "9",
+     "code": "2539875",
+     "name": "BALL Lucas",
+     "year": "2008",
+     "noc": "NZL",
+     "cells": {
+      "Result": "130.25",
+      "FIS Points": "338.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "22",
+     "code": "2537800",
+     "name": "MAKSYAGIN Viktor Alexander",
+     "year": "2007",
+     "noc": "SUI",
+     "cells": {
+      "Result": "126.50",
+      "FIS Points": "304.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "8",
+     "code": "2537211",
+     "name": "LANDROE Leo",
+     "year": "2005",
+     "noc": "NOR",
+     "cells": {
+      "Result": "116.50",
+      "FIS Points": "275.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "3",
+     "code": "2534919",
+     "name": "HARRINGTON Luca",
+     "year": "2004",
+     "noc": "NZL",
+     "cells": {
+      "Result": "115.50",
+      "FIS Points": "252.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "2",
+     "code": "2533813",
+     "name": "FROSTAD Tormod",
+     "year": "2002",
+     "noc": "NOR",
+     "cells": {
+      "Result": "109.50",
+      "FIS Points": "232.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "13",
+     "code": "2535219",
+     "name": "HENDERSON Alexander",
+     "year": "2003",
+     "noc": "CAN",
+     "cells": {
+      "Result": "96.50",
+      "FIS Points": "216.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "19",
+     "code": "2535046",
+     "name": "RHYNER Fadri",
+     "year": "2005",
+     "noc": "SUI",
+     "cells": {
+      "Result": "94.00",
+      "FIS Points": "201.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "11",
+     "code": "2535187",
+     "name": "GRAABERG Vebjoern",
+     "year": "2003",
+     "noc": "NOR",
+     "cells": {
+      "Result": "173.50",
+      "FIS Points": "189.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "16",
+     "code": "2535384",
+     "name": "ROCHE Matias",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "Result": "166.00",
+      "FIS Points": "178.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "15",
+     "code": "2534492",
+     "name": "NORDQVIST Martin",
+     "year": "2003",
+     "noc": "SWE",
+     "cells": {
+      "Result": "164.25",
+      "FIS Points": "168.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "37",
+     "code": "2535438",
+     "name": "GAGNE Jeremy",
+     "year": "2004",
+     "noc": "CAN",
+     "cells": {
+      "Result": "162.50",
+      "FIS Points": "159.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "6",
+     "code": "2534790",
+     "name": "DESCHAMPS Dylan",
+     "year": "2002",
+     "noc": "CAN",
+     "cells": {
+      "Result": "159.50",
+      "FIS Points": "151.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "32",
+     "code": "2532453",
+     "name": "VEILE Vincent",
+     "year": "1998",
+     "noc": "GER",
+     "cells": {
+      "Result": "156.75",
+      "FIS Points": "143.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "26",
+     "code": "2537500",
+     "name": "MULLER Petr",
+     "year": "2006",
+     "noc": "CZE",
+     "cells": {
+      "Result": "147.00",
+      "FIS Points": "136.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "35",
+     "code": "2535050",
+     "name": "HIGASHI Kotaro",
+     "year": "2004",
+     "noc": "JPN",
+     "cells": {
+      "Result": "146.50",
+      "FIS Points": "129.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "33",
+     "code": "2538279",
+     "name": "GARROD Tate",
+     "year": "2004",
+     "noc": "CAN",
+     "cells": {
+      "Result": "146.00",
+      "FIS Points": "122.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "28",
+     "code": "2538708",
+     "name": "SILVANDER Severi",
+     "year": "2007",
+     "noc": "FIN",
+     "cells": {
+      "Result": "145.00",
+      "FIS Points": "115.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "25",
+     "code": "2534111",
+     "name": "GREENWAY Thomas",
+     "year": "2001",
+     "noc": "GBR",
+     "cells": {
+      "Result": "143.50",
+      "FIS Points": "109.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "31",
+     "code": "2538704",
+     "name": "MANDELIN Aimo",
+     "year": "2006",
+     "noc": "FIN",
+     "cells": {
+      "Result": "139.00",
+      "FIS Points": "102.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "38",
+     "code": "2538453",
+     "name": "BONDARENKO Lennart",
+     "year": "2008",
+     "noc": "GER",
+     "cells": {
+      "Result": "132.25",
+      "FIS Points": "96.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "10",
+     "code": "2540133",
+     "name": "WAHLSTROEM Frank",
+     "year": "2010",
+     "noc": "NOR",
+     "cells": {
+      "Result": "128.75",
+      "FIS Points": "90.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "5",
+     "code": "2534614",
+     "name": "SVANCER Matej",
+     "year": "2004",
+     "noc": "AUT",
+     "cells": {
+      "Result": "122.75",
+      "FIS Points": "84.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "20",
+     "code": "2533023",
+     "name": "VAUDAUX Adrien",
+     "year": "2001",
+     "noc": "SUI",
+     "cells": {
+      "Result": "112.25",
+      "FIS Points": "78.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "40",
+     "code": "2542607",
+     "name": "JI Enhua",
+     "year": "2007",
+     "noc": "CHN",
+     "cells": {
+      "Result": "111.50",
+      "FIS Points": "72.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "18",
+     "code": "2532451",
+     "name": "RUDIGIER Hannes",
+     "year": "2000",
+     "noc": "AUT",
+     "cells": {
+      "Result": "110.25",
+      "FIS Points": "66.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "17",
+     "code": "2534128",
+     "name": "DONAGGIO Leonardo",
+     "year": "2003",
+     "noc": "ITA",
+     "cells": {
+      "Result": "104.00",
+      "FIS Points": "60.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "30",
+     "code": "2534575",
+     "name": "LOFTAAS Even Alme",
+     "year": "2004",
+     "noc": "NOR",
+     "cells": {
+      "Result": "102.75",
+      "FIS Points": "54.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "39",
+     "code": "2539972",
+     "name": "LIN Hao",
+     "year": "2007",
+     "noc": "CHN",
+     "cells": {
+      "Result": "99.50",
+      "FIS Points": "48.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "36",
+     "code": "2538644",
+     "name": "BEATTY Charlie",
+     "year": "2007",
+     "noc": "CAN",
+     "cells": {
+      "Result": "97.25",
+      "FIS Points": "42.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "42",
+     "code": "2535774",
+     "name": "YAN Weiwen",
+     "year": "2002",
+     "noc": "CHN",
+     "cells": {
+      "Result": "94.00",
+      "FIS Points": "36.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "29",
+     "code": "2537752",
+     "name": "BURROWS Campbell",
+     "year": "2007",
+     "noc": "USA",
+     "cells": {
+      "Result": "91.75",
+      "FIS Points": "30.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "27",
+     "code": "2537785",
+     "name": "NICHOLLS Olly",
+     "year": "2007",
+     "noc": "JPN",
+     "cells": {
+      "Result": "83.25",
+      "FIS Points": "24.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "34",
+     "code": "2535826",
+     "name": "ELLISS Joey",
+     "year": "2006",
+     "noc": "AUS",
+     "cells": {
+      "Result": "65.50",
+      "FIS Points": "18.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "1",
+     "code": "2532704",
+     "name": "RUUD Birk",
+     "year": "2000",
+     "noc": "NOR",
+     "cells": {
+      "Result": "55.75",
+      "FIS Points": "12.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 42,
+     "bib": "41",
+     "code": "2535281",
+     "name": "LIU Xinpeng",
+     "year": "2004",
+     "noc": "CHN",
+     "cells": {
+      "Result": "42.50",
+      "FIS Points": "6.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 43,
+     "bib": "43",
+     "code": "2535700",
+     "name": "HUANG Congsen",
+     "year": "2005",
+     "noc": "CHN",
+     "cells": {
+      "Result": "6.00",
+      "FIS Points": "0.30"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-05T05:30:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "19553": {
    "title": "Women's Freeski Big Air",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "15",
-     "code": "2535823",
-     "name": "CHENG Jiahui",
-     "year": "2006",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "11",
-     "code": "2539061",
-     "name": "TROTTER Sylvia",
-     "year": "2007",
-     "noc": "NZL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "10",
-     "code": "2539335",
-     "name": "GASSLITTER Maria",
-     "year": "2006",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "13",
-     "code": "2540558",
-     "name": "JEONG Yula",
-     "year": "2011",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "6",
-     "code": "2532452",
-     "name": "WOLF Lara",
-     "year": "2000",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "3",
-     "code": "2532733",
-     "name": "KARAVA Anni",
-     "year": "2000",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "17",
-     "code": "2542578",
-     "name": "ZHANG Jiaying",
-     "year": "2007",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
+     "rank": 1,
      "bib": "1",
      "code": "2532209",
      "name": "GREMAUD Mathilde",
      "year": "2000",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "180.50",
+      "FIS Points": "600.00"
+     },
      "status": ""
     },
     {
-     "order": "9",
-     "bib": "16",
-     "code": "2535393",
-     "name": "ORLOVA Ksenia",
-     "year": "2005",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
+     "rank": 2,
      "bib": "4",
      "code": "2534255",
      "name": "LIU Mengting",
      "year": "2004",
      "noc": "CHN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "172.25",
+      "FIS Points": "489.80"
+     },
      "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "16",
+     "code": "2535393",
+     "name": "ORLOVA Ksenia",
+     "year": "2005",
+     "noc": "AIN",
+     "cells": {
+      "Result": "159.25",
+      "FIS Points": "401.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "10",
+     "code": "2539335",
+     "name": "GASSLITTER Maria",
+     "year": "2006",
+     "noc": "ITA",
+     "cells": {
+      "Result": "153.25",
+      "FIS Points": "330.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "11",
+     "code": "2539061",
+     "name": "TROTTER Sylvia",
+     "year": "2007",
+     "noc": "NZL",
+     "cells": {
+      "Result": "144.50",
+      "FIS Points": "272.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "17",
+     "code": "2542578",
+     "name": "ZHANG Jiaying",
+     "year": "2007",
+     "noc": "CHN",
+     "cells": {
+      "Result": "137.25",
+      "FIS Points": "225.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "13",
+     "code": "2540558",
+     "name": "JEONG Yula",
+     "year": "2011",
+     "noc": "KOR",
+     "cells": {
+      "Result": "128.00",
+      "FIS Points": "186.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "6",
+     "code": "2532452",
+     "name": "WOLF Lara",
+     "year": "2000",
+     "noc": "AUT",
+     "cells": {
+      "Result": "101.25",
+      "FIS Points": "153.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "3",
+     "code": "2532733",
+     "name": "KARAVA Anni",
+     "year": "2000",
+     "noc": "FIN",
+     "cells": {
+      "Result": "95.50",
+      "FIS Points": "125.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "15",
+     "code": "2535823",
+     "name": "CHENG Jiahui",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "33.75",
+      "FIS Points": "101.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "7",
+     "code": "2535825",
+     "name": "HAN Linshan",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "153.50",
+      "FIS Points": "80.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "12",
+     "code": "2537064",
+     "name": "ANDRASKA Anouk",
+     "year": "2004",
+     "noc": "SUI",
+     "cells": {
+      "Result": "153.00",
+      "FIS Points": "61.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "8",
+     "code": "2540580",
+     "name": "BROWN Indra",
+     "year": "2010",
+     "noc": "AUS",
+     "cells": {
+      "Result": "152.00",
+      "FIS Points": "44.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "5",
+     "code": "2531561",
+     "name": "TANNO Giulia",
+     "year": "1998",
+     "noc": "SUI",
+     "cells": {
+      "Result": "139.25",
+      "FIS Points": "28.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "14",
+     "code": "2537690",
+     "name": "SUGAWARA Kiho",
+     "year": "2007",
+     "noc": "JPN",
+     "cells": {
+      "Result": "131.25",
+      "FIS Points": "14.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "9",
+     "code": "2535091",
+     "name": "YANG Ruyi",
+     "year": "2005",
+     "noc": "CHN",
+     "cells": {
+      "Result": "80.00",
+      "FIS Points": "0.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
+     "bib": "2",
+     "code": "2534885",
+     "name": "MUIR Kirsty",
+     "year": "2004",
+     "noc": "GBR",
+     "cells": {
+      "Result": "",
+      "FIS Points": ""
+     },
+     "status": "Did not start"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-05T05:30:00Z",
    "gender": "W",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   }
  },
  "korea": [
@@ -1098,6 +1620,21 @@
    "name": "JEONG Yula",
    "noc": "KOR",
    "time": "158.75",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62854",
+   "sport": "freestyle",
+   "event": "live 빅에어",
+   "distance": "Women's Freeski Big Air",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-05T05:30:00Z",
+   "rank": 7,
+   "name": "JEONG Yula",
+   "noc": "KOR",
+   "time": "128.00",
    "qual": "",
    "status": ""
   }
