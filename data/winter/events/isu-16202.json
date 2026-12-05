@@ -18,7 +18,7 @@
   "live": "Men 5000 m Relay",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T09:46:25.890280+00:00",
+ "checked_at": "2026-12-05T09:57:43.408112+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -15298,15 +15298,15 @@
      "heats": [
       {
        "name": "Heat 1",
-       "status": "Live",
-       "official": "Live",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Italy",
          "noc": "ITA",
-         "time": "",
-         "qual": "",
+         "time": "6:55.153",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -15314,23 +15314,11 @@
          "slug": ""
         },
         {
-         "rank": null,
-         "name": "Ain2",
-         "noc": "AIN2",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 4,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 2,
          "name": "Republic of Korea",
          "noc": "KOR",
-         "time": "",
-         "qual": "",
+         "time": "7:01.484",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": null,
@@ -15338,22 +15326,34 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Turkiye",
          "noc": "TUR",
-         "time": "",
-         "qual": "",
+         "time": "7:04.008",
+         "qual": "QB",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 3,
+         "slug": ""
+        },
+        {
+         "rank": null,
+         "name": "Ain2",
+         "noc": "AIN2",
+         "time": "PEN",
+         "qual": "",
+         "status": "Penalty",
+         "record": "",
+         "bib": null,
+         "lane": 4,
          "slug": ""
         }
        ]
       },
       {
        "name": "Heat 2",
-       "status": "Scheduled",
+       "status": "Getting Ready",
        "official": "Start List",
        "competitors": [
         {
@@ -16397,11 +16397,11 @@
    "round": "Semifinals",
    "heat": "Heat 1",
    "start_utc": "2026-12-05T09:36:00.000Z",
-   "rank": null,
+   "rank": 2,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
-   "qual": "",
+   "time": "7:01.484",
+   "qual": "Q",
    "status": "",
    "record": "",
    "bib": null,
