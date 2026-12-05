@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Women 3000 m Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-05T09:23:55.627352+00:00",
+ "checked_at": "2026-12-05T09:35:08.718467+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -277,7 +277,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-05T09:09:00.000Z",
+   "start_utc": "2026-12-05T09:14:00.000Z",
    "title": "Women 3000 m Relay",
    "round": "Final",
    "event_result_id": 16444,
@@ -14874,32 +14874,20 @@
     {
      "id": 23830,
      "name": "Finals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-05T09:14:13.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Netherlands",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 1,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Canada",
          "noc": "CAN",
-         "time": "",
+         "time": "4:06.639",
          "qual": "",
          "status": "",
          "record": "",
@@ -14908,10 +14896,10 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Republic of Korea",
          "noc": "KOR",
-         "time": "",
+         "time": "4:07.193",
          "qual": "",
          "status": "",
          "record": "",
@@ -14920,10 +14908,22 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 3,
+         "name": "Netherlands",
+         "noc": "NED",
+         "time": "4:07.751",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 1,
+         "slug": ""
+        },
+        {
+         "rank": 4,
          "name": "Ain2",
          "noc": "AIN2",
-         "time": "",
+         "time": "4:08.773",
          "qual": "",
          "status": "",
          "record": "",
@@ -16248,10 +16248,10 @@
    "round": "Finals",
    "heat": "Final",
    "start_utc": "2026-12-05T09:14:13.000Z",
-   "rank": null,
+   "rank": 2,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
+   "time": "4:07.193",
    "qual": "",
    "status": "",
    "record": "",
