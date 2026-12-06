@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Women 500 m",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-06T03:13:50.579540+00:00",
+ "checked_at": "2026-12-06T03:25:26.880501+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -2062,7 +2062,7 @@
     {
      "id": 23802,
      "name": "Rep. Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-06T02:50:00.000Z",
      "rule": "The first placed skater from each race and up to a maximum of four fastest second place skaters qualify for Rep Semifinals.",
      "heats": [
@@ -2088,7 +2088,7 @@
          "name": "Polina OMELCHUK",
          "noc": "KAZ",
          "time": "44.230",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 74,
@@ -2222,7 +2222,7 @@
          "name": "Mariia KHOKHELKO",
          "noc": "UKR",
          "time": "44.183",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 103,
@@ -2269,26 +2269,26 @@
       },
       {
        "name": "Heat 4",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Diana Laura VEGI",
-         "noc": "HUN",
-         "time": "",
-         "qual": "",
+         "rank": 1,
+         "name": "Failia AIMALETDINOVA",
+         "noc": "AIN2",
+         "time": "43.686",
+         "qual": "Q",
          "status": "",
          "record": "",
-         "bib": 46,
-         "lane": 1,
-         "slug": "diana-laura-vegi"
+         "bib": 90,
+         "lane": 4,
+         "slug": "failia-aimaletdinova"
         },
         {
-         "rank": null,
+         "rank": 2,
          "name": "Zeinep KUMARKAN",
          "noc": "KAZ",
-         "time": "",
+         "time": "44.256",
          "qual": "",
          "status": "",
          "record": "",
@@ -2297,12 +2297,24 @@
          "slug": "zeinep-kumarkan"
         },
         {
+         "rank": 3,
+         "name": "Bibi ARTS",
+         "noc": "NED",
+         "time": "44.296",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 99,
+         "lane": 5,
+         "slug": "bibi-arts"
+        },
+        {
          "rank": null,
          "name": "Cloe OLLIVIER",
          "noc": "FRA",
-         "time": "",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
          "bib": 24,
          "lane": 3,
@@ -2310,41 +2322,29 @@
         },
         {
          "rank": null,
-         "name": "Failia AIMALETDINOVA",
-         "noc": "AIN2",
-         "time": "",
+         "name": "Diana Laura VEGI",
+         "noc": "HUN",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
-         "bib": 90,
-         "lane": 4,
-         "slug": "failia-aimaletdinova"
-        },
-        {
-         "rank": null,
-         "name": "Bibi ARTS",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 99,
-         "lane": 5,
-         "slug": "bibi-arts"
+         "bib": 46,
+         "lane": 1,
+         "slug": "diana-laura-vegi"
         }
        ]
       },
       {
        "name": "Heat 5",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
          "name": "Natalia MALISZEWSKA",
          "noc": "POL",
-         "time": "",
-         "qual": "",
+         "time": "44.660",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 17,
@@ -2352,22 +2352,10 @@
          "slug": "natalia-maliszewska"
         },
         {
-         "rank": null,
-         "name": "Sukhee SHIM",
-         "noc": "KOR",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 79,
-         "lane": 2,
-         "slug": "sukhee-shim"
-        },
-        {
-         "rank": null,
+         "rank": 2,
          "name": "Betty MOESKE",
          "noc": "GER",
-         "time": "",
+         "time": "44.750",
          "qual": "",
          "status": "",
          "record": "",
@@ -2376,42 +2364,42 @@
          "slug": "betty-moeske"
         },
         {
-         "rank": null,
+         "rank": 3,
          "name": "Margherita BETTI",
          "noc": "ITA",
-         "time": "",
+         "time": "44.771",
          "qual": "",
          "status": "",
          "record": "",
          "bib": 66,
          "lane": 4,
          "slug": "margherita-betti"
+        },
+        {
+         "rank": null,
+         "name": "Sukhee SHIM",
+         "noc": "KOR",
+         "time": "DNS",
+         "qual": "",
+         "status": "Did Not Start",
+         "record": "",
+         "bib": 79,
+         "lane": 2,
+         "slug": "sukhee-shim"
         }
        ]
       },
       {
        "name": "Heat 6",
-       "status": "Scheduled",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
-         "name": "Aurelie LEVEQUE",
-         "noc": "FRA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": 31,
-         "lane": 1,
-         "slug": "aurelie-leveque"
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Kamryn LUTE",
          "noc": "USA",
-         "time": "",
-         "qual": "",
+         "time": "44.881",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 43,
@@ -2419,11 +2407,23 @@
          "slug": "kamryn-lute"
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Ji Hyun CHOI",
+         "noc": "KOR",
+         "time": "45.010",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 76,
+         "lane": 4,
+         "slug": "ji-hyun-choi"
+        },
+        {
+         "rank": 3,
          "name": "Kira Judit AMSCHL",
          "noc": "HUN",
-         "time": "",
-         "qual": "",
+         "time": "1:20.541",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 110,
@@ -2432,19 +2432,112 @@
         },
         {
          "rank": null,
-         "name": "Ji Hyun CHOI",
-         "noc": "KOR",
-         "time": "",
+         "name": "Aurelie LEVEQUE",
+         "noc": "FRA",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
-         "bib": 76,
-         "lane": 4,
-         "slug": "ji-hyun-choi"
+         "bib": 31,
+         "lane": 1,
+         "slug": "aurelie-leveque"
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep. Semifinals",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Failia AIMALETDINOVA",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "43.686",
+        "qual": "Q"
+       },
+       {
+        "name": "Alina AZHGALIYEVA",
+        "noc": "KAZ",
+        "rank": 1,
+        "time": "44.016",
+        "qual": "Q"
+       },
+       {
+        "name": "Gabriela TOPOLSKA",
+        "noc": "POL",
+        "rank": 1,
+        "time": "44.067",
+        "qual": "Q"
+       },
+       {
+        "name": "Natalia MALISZEWSKA",
+        "noc": "POL",
+        "rank": 1,
+        "time": "44.660",
+        "qual": "Q"
+       },
+       {
+        "name": "Kamryn LUTE",
+        "noc": "USA",
+        "rank": 1,
+        "time": "44.881",
+        "qual": "Q"
+       },
+       {
+        "name": "Diede VAN OORSCHOT",
+        "noc": "NED",
+        "rank": 1,
+        "time": "45.754",
+        "qual": "Q"
+       },
+       {
+        "name": "Haruna NAGAMORI",
+        "noc": "JPN",
+        "rank": 3,
+        "time": "59.359",
+        "qual": "ADV"
+       },
+       {
+        "name": "Kira Judit AMSCHL",
+        "noc": "HUN",
+        "rank": 3,
+        "time": "1:20.541",
+        "qual": "ADV"
+       },
+       {
+        "name": "Eva GRENOUILLOUX",
+        "noc": "FRA",
+        "rank": 4,
+        "time": "1:12.347",
+        "qual": "ADV"
+       },
+       {
+        "name": "Mariia KHOKHELKO",
+        "noc": "UKR",
+        "rank": 2,
+        "time": "44.183",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Failia AIMALETDINOVA (AIN2)",
+        "Natalia MALISZEWSKA (POL)",
+        "Kamryn LUTE (USA)",
+        "Kira Judit AMSCHL (HUN)",
+        "Eva GRENOUILLOUX (FRA)"
+       ],
+       [
+        "Alina AZHGALIYEVA (KAZ)",
+        "Gabriela TOPOLSKA (POL)",
+        "Diede VAN OORSCHOT (NED)",
+        "Haruna NAGAMORI (JPN)",
+        "Mariia KHOKHELKO (UKR)"
+       ]
+      ]
+     }
     },
     {
      "id": 23803,
@@ -16709,9 +16802,9 @@
    "rank": null,
    "name": "Sukhee SHIM",
    "noc": "KOR",
-   "time": "",
+   "time": "DNS",
    "qual": "",
-   "status": "",
+   "status": "Did Not Start",
    "record": "",
    "bib": 79,
    "lane": 2,
@@ -16725,10 +16818,10 @@
    "round": "Rep. Quarterfinals",
    "heat": "Heat 6",
    "start_utc": "2026-12-06T02:50:00.000Z",
-   "rank": null,
+   "rank": 2,
    "name": "Ji Hyun CHOI",
    "noc": "KOR",
-   "time": "",
+   "time": "45.010",
    "qual": "",
    "status": "",
    "record": "",
