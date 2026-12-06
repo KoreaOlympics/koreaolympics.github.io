@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Men 5000 m Relay",
+  "state": "Finished",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-06T09:35:56.861304+00:00",
+ "checked_at": "2026-12-06T09:47:36.401331+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -20371,38 +20371,14 @@
      "heats": [
       {
        "name": "Final",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Live",
        "competitors": [
         {
-         "rank": null,
-         "name": "Italy",
-         "noc": "ITA",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 1,
-         "slug": ""
-        },
-        {
-         "rank": null,
-         "name": "Canada",
-         "noc": "CAN",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 2,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 1,
          "name": "Republic of Korea",
          "noc": "KOR",
-         "time": "",
+         "time": "6:47.160",
          "qual": "",
          "status": "",
          "record": "",
@@ -20411,15 +20387,39 @@
          "slug": ""
         },
         {
-         "rank": null,
+         "rank": 2,
+         "name": "Canada",
+         "noc": "CAN",
+         "time": "6:47.250",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 2,
+         "slug": ""
+        },
+        {
+         "rank": 3,
          "name": "People's Republic of China",
          "noc": "CHN",
-         "time": "",
+         "time": "6:47.850",
          "qual": "",
          "status": "",
          "record": "",
          "bib": null,
          "lane": 4,
+         "slug": ""
+        },
+        {
+         "rank": 4,
+         "name": "Italy",
+         "noc": "ITA",
+         "time": "6:54.460",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 1,
          "slug": ""
         }
        ]
@@ -21811,10 +21811,10 @@
    "round": "Finals",
    "heat": "Final",
    "start_utc": "2026-12-06T09:24:02.000Z",
-   "rank": null,
+   "rank": 1,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
+   "time": "6:47.160",
    "qual": "",
    "status": "",
    "record": "",
