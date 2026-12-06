@@ -15,10 +15,10 @@
   "city": "Beijing",
   "country": "CHN",
   "state": "Live",
-  "live": "Women 1500 m",
+  "live": "Men 1000 m",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-06T04:38:04.432240+00:00",
+ "checked_at": "2026-12-06T04:49:55.625139+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -11495,7 +11495,7 @@
      ],
      "projection": {
       "next": "Rep. Semifinals",
-      "official_draw_published": false,
+      "official_draw_published": true,
       "pending": [],
       "qualified": [
        {
@@ -11590,10 +11590,145 @@
     {
      "id": 23780,
      "name": "Rep. Semifinals",
-     "status": "Scheduled",
-     "start_utc": "2026-12-06T04:27:00.000Z",
+     "status": "Live",
+     "start_utc": "2026-12-06T04:30:00.000Z",
      "rule": "The first placed skater from each race qualify for Quarterfinals.",
-     "heats": []
+     "heats": [
+      {
+       "name": "Heat 1",
+       "status": "Finished",
+       "official": "Official",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Bohao ZHANG",
+         "noc": "CHN",
+         "time": "1:27.757",
+         "qual": "Q",
+         "status": "",
+         "record": "",
+         "bib": 42,
+         "lane": 4,
+         "slug": "bohao-zhang"
+        },
+        {
+         "rank": 2,
+         "name": "Clayton DE CLEMENTE",
+         "noc": "USA",
+         "time": "1:27.844",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 25,
+         "lane": 3,
+         "slug": "clayton-de-clemente"
+        },
+        {
+         "rank": 3,
+         "name": "Adil GALIAKHMETOV",
+         "noc": "KAZ",
+         "time": "1:27.911",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 43,
+         "lane": 2,
+         "slug": "adil-galiakhmetov"
+        },
+        {
+         "rank": 4,
+         "name": "Niels KINGMA",
+         "noc": "NED",
+         "time": "1:28.278",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 99,
+         "lane": 5,
+         "slug": "niels-kingma"
+        },
+        {
+         "rank": 5,
+         "name": "Seochan BAE",
+         "noc": "KOR",
+         "time": "1:28.500",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 96,
+         "lane": 1,
+         "slug": "seochan-bae"
+        }
+       ]
+      },
+      {
+       "name": "Heat 2",
+       "status": "Finished",
+       "official": "Live",
+       "competitors": [
+        {
+         "rank": 1,
+         "name": "Daniil NIKOLAEV",
+         "noc": "AIN2",
+         "time": "1:26.020",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 126,
+         "lane": 4,
+         "slug": "daniil-nikolaev"
+        },
+        {
+         "rank": 2,
+         "name": "Zixia ZHANG",
+         "noc": "CHN",
+         "time": "1:26.200",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 69,
+         "lane": 1,
+         "slug": "zixia-zhang"
+        },
+        {
+         "rank": 5,
+         "name": "Niall TREACY",
+         "noc": "GBR",
+         "time": "1:30.000",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 20,
+         "lane": 3,
+         "slug": "niall-treacy"
+        },
+        {
+         "rank": null,
+         "name": "Nicolas ANDERMANN",
+         "noc": "AUT",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 51,
+         "lane": 5,
+         "slug": "nicolas-andermann"
+        },
+        {
+         "rank": null,
+         "name": "Taesung KIM",
+         "noc": "KOR",
+         "time": "",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": 97,
+         "lane": 2,
+         "slug": "taesung-kim"
+        }
+       ]
+      }
+     ]
     },
     {
      "id": 23781,
@@ -15951,7 +16086,7 @@
     {
      "id": 23822,
      "name": "Rep. Quarterfinals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-06T04:12:37.000Z",
      "rule": "The first and second placed skaters from each race and up to a maximum of four fastest third place skaters qualify for Rep. Semifinals.",
      "heats": [
@@ -15989,7 +16124,7 @@
          "name": "Thanutchaya CHATTHAISONG",
          "noc": "THA",
          "time": "2:33.319",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 102,
@@ -16080,7 +16215,7 @@
          "name": "Michalina WAWER",
          "noc": "POL",
          "time": "2:32.010",
-         "qual": "p",
+         "qual": "",
          "status": "",
          "record": "",
          "bib": 83,
@@ -16262,7 +16397,7 @@
          "name": "Ching Yan LAM",
          "noc": "HKG",
          "time": "2:29.438",
-         "qual": "p",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 97,
@@ -16322,14 +16457,14 @@
       {
        "name": "Heat 5",
        "status": "Finished",
-       "official": "Live",
+       "official": "Official",
        "competitors": [
         {
          "rank": 1,
          "name": "Kateryna SOLOVIOVA",
          "noc": "GER",
-         "time": "2:28.200",
-         "qual": "",
+         "time": "2:28.179",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 64,
@@ -16340,8 +16475,8 @@
          "rank": 2,
          "name": "Paula KUHNT TORZEWSKI",
          "noc": "GER",
-         "time": "2:28.290",
-         "qual": "",
+         "time": "2:28.270",
+         "qual": "Q",
          "status": "",
          "record": "",
          "bib": 109,
@@ -16352,8 +16487,8 @@
          "rank": 3,
          "name": "Diana MYKHALCHUK",
          "noc": "UKR",
-         "time": "2:28.750",
-         "qual": "",
+         "time": "2:28.721",
+         "qual": "q",
          "status": "",
          "record": "",
          "bib": 104,
@@ -16364,7 +16499,7 @@
          "rank": 4,
          "name": "Kiek STRAATHOF",
          "noc": "NED",
-         "time": "3:00.420",
+         "time": "3:00.394",
          "qual": "",
          "status": "",
          "record": "",
@@ -16376,8 +16511,8 @@
          "rank": 5,
          "name": "Rebeka SZILICZEI-NEMET",
          "noc": "HUN",
-         "time": "3:13.920",
-         "qual": "",
+         "time": "3:13.898",
+         "qual": "ADV",
          "status": "",
          "record": "",
          "bib": 45,
@@ -16385,12 +16520,12 @@
          "slug": "rebeka-sziliczei-nemet"
         },
         {
-         "rank": 6,
+         "rank": null,
          "name": "Betty MOESKE",
          "noc": "GER",
-         "time": "3:28.750",
+         "time": "PEN",
          "qual": "",
-         "status": "",
+         "status": "Penalty",
          "record": "",
          "bib": 63,
          "lane": 1,
@@ -16398,7 +16533,134 @@
         }
        ]
       }
-     ]
+     ],
+     "projection": {
+      "next": "Rep",
+      "official_draw_published": false,
+      "pending": [],
+      "qualified": [
+       {
+        "name": "Kateryna SOLOVIOVA",
+        "noc": "GER",
+        "rank": 1,
+        "time": "2:28.179",
+        "qual": "Q"
+       },
+       {
+        "name": "Cloe OLLIVIER",
+        "noc": "FRA",
+        "rank": 1,
+        "time": "2:28.777",
+        "qual": "Q"
+       },
+       {
+        "name": "Chien Hua HUANG",
+        "noc": "TPE",
+        "rank": 1,
+        "time": "2:31.997",
+        "qual": "Q"
+       },
+       {
+        "name": "Anna FALKOWSKA",
+        "noc": "POL",
+        "rank": 1,
+        "time": "2:33.150",
+        "qual": "Q"
+       },
+       {
+        "name": "Anastasiia ZHEGANOVA",
+        "noc": "AIN2",
+        "rank": 1,
+        "time": "2:34.670",
+        "qual": "Q"
+       },
+       {
+        "name": "Paula KUHNT TORZEWSKI",
+        "noc": "GER",
+        "rank": 2,
+        "time": "2:28.270",
+        "qual": "Q"
+       },
+       {
+        "name": "Katia FILIPPI",
+        "noc": "ITA",
+        "rank": 2,
+        "time": "2:28.877",
+        "qual": "Q"
+       },
+       {
+        "name": "Anastasiia KONSTANTINOVA",
+        "noc": "AIN2",
+        "rank": 2,
+        "time": "2:31.999",
+        "qual": "Q"
+       },
+       {
+        "name": "Katarina BURIC",
+        "noc": "CRO",
+        "rank": 2,
+        "time": "2:33.223",
+        "qual": "Q"
+       },
+       {
+        "name": "Victoria JEAN-BAPTISTE",
+        "noc": "CAN",
+        "rank": 2,
+        "time": "2:34.820",
+        "qual": "Q"
+       },
+       {
+        "name": "Rebeka SZILICZEI-NEMET",
+        "noc": "HUN",
+        "rank": 5,
+        "time": "3:13.898",
+        "qual": "ADV"
+       },
+       {
+        "name": "Diana Laura VEGI",
+        "noc": "HUN",
+        "rank": 6,
+        "time": "3:41.962",
+        "qual": "ADV"
+       },
+       {
+        "name": "Diana MYKHALCHUK",
+        "noc": "UKR",
+        "rank": 3,
+        "time": "2:28.721",
+        "qual": "q"
+       },
+       {
+        "name": "Ching Yan LAM",
+        "noc": "HKG",
+        "rank": 3,
+        "time": "2:29.438",
+        "qual": "q"
+       }
+      ],
+      "races": [
+       [
+        "Kateryna SOLOVIOVA (GER)",
+        "Paula KUHNT TORZEWSKI (GER)",
+        "Katia FILIPPI (ITA)",
+        "Diana Laura VEGI (HUN)",
+        "Diana MYKHALCHUK (UKR)"
+       ],
+       [
+        "Cloe OLLIVIER (FRA)",
+        "Anastasiia ZHEGANOVA (AIN2)",
+        "Anastasiia KONSTANTINOVA (AIN2)",
+        "Rebeka SZILICZEI-NEMET (HUN)",
+        "Ching Yan LAM (HKG)"
+       ],
+       [
+        "Chien Hua HUANG (TPE)",
+        "Anna FALKOWSKA (POL)",
+        "Katarina BURIC (CRO)",
+        "Victoria JEAN-BAPTISTE (CAN)"
+       ]
+      ]
+     }
     },
     {
      "id": 23823,
@@ -18524,6 +18786,44 @@
    "bib": 32,
    "lane": 4,
    "slug": "jeongmin-lee"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Men 1000 m",
+   "round": "Rep. Semifinals",
+   "heat": "Heat 1",
+   "start_utc": "2026-12-06T04:30:00.000Z",
+   "rank": 5,
+   "name": "Seochan BAE",
+   "noc": "KOR",
+   "time": "1:28.500",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 96,
+   "lane": 1,
+   "slug": "seochan-bae"
+  },
+  {
+   "event_id": "isu-16202",
+   "sport": "short-track",
+   "event": "ISU Short Track World Tour #5",
+   "distance": "Men 1000 m",
+   "round": "Rep. Semifinals",
+   "heat": "Heat 2",
+   "start_utc": "2026-12-06T04:30:00.000Z",
+   "rank": null,
+   "name": "Taesung KIM",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": "",
+   "record": "",
+   "bib": 97,
+   "lane": 2,
+   "slug": "taesung-kim"
   },
   {
    "event_id": "isu-16202",
