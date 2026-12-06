@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Beijing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Mixed Team Relay",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/short-track/events/eventdetail/isu-short-track-world-tour-5-beijing/"
  },
- "checked_at": "2026-12-06T06:12:50.000122+00:00",
+ "checked_at": "2026-12-06T06:24:16.209426+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T01:00:00.000Z",
@@ -17326,20 +17326,32 @@
     {
      "id": 23826,
      "name": "Finals",
-     "status": "Live",
+     "status": "Finished",
      "start_utc": "2026-12-06T06:05:29.000Z",
      "rule": "",
      "heats": [
       {
        "name": "Final",
-       "status": "Getting Ready",
-       "official": "Start List",
+       "status": "Finished",
+       "official": "Official",
        "competitors": [
         {
-         "rank": null,
+         "rank": 1,
+         "name": "Republic of Korea",
+         "noc": "KOR",
+         "time": "2:35.705",
+         "qual": "",
+         "status": "",
+         "record": "",
+         "bib": null,
+         "lane": 4,
+         "slug": ""
+        },
+        {
+         "rank": 2,
          "name": "Canada",
          "noc": "CAN",
-         "time": "",
+         "time": "2:35.744",
          "qual": "",
          "status": "",
          "record": "",
@@ -17348,22 +17360,10 @@
          "slug": ""
         },
         {
-         "rank": null,
-         "name": "Netherlands",
-         "noc": "NED",
-         "time": "",
-         "qual": "",
-         "status": "",
-         "record": "",
-         "bib": null,
-         "lane": 2,
-         "slug": ""
-        },
-        {
-         "rank": null,
+         "rank": 3,
          "name": "Italy",
          "noc": "ITA",
-         "time": "",
+         "time": "2:35.827",
          "qual": "",
          "status": "",
          "record": "",
@@ -17372,15 +17372,15 @@
          "slug": ""
         },
         {
-         "rank": null,
-         "name": "Republic of Korea",
-         "noc": "KOR",
-         "time": "",
+         "rank": 4,
+         "name": "Netherlands",
+         "noc": "NED",
+         "time": "2:59.391",
          "qual": "",
          "status": "",
          "record": "",
          "bib": null,
-         "lane": 4,
+         "lane": 2,
          "slug": ""
         }
        ]
@@ -19486,10 +19486,10 @@
    "round": "Finals",
    "heat": "Final",
    "start_utc": "2026-12-06T06:05:29.000Z",
-   "rank": null,
+   "rank": 1,
    "name": "Republic of Korea",
    "noc": "KOR",
-   "time": "",
+   "time": "2:35.705",
    "qual": "",
    "status": "",
    "record": "",
