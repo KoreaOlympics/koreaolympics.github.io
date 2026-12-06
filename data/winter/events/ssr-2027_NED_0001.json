@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NED_0001/schedule"
  },
- "checked_at": "2026-12-06T14:36:59.737885+00:00",
+ "checked_at": "2026-12-06T14:49:06.909017+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-04T13:50:00Z",
@@ -5076,8 +5076,8 @@
   "18": {
    "title": "500m Men",
    "start_utc": "2026-12-06T14:13:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "500 Meter",
    "division": "A",
    "start_list": false,
@@ -5347,11 +5347,11 @@
   "21": {
    "title": "Mixed Relay Semi-Final",
    "start_utc": "2026-12-06T14:56:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Relay (7 Laps)",
    "division": "",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -5418,7 +5418,7 @@
      "official": true,
      "members": [
       "Dantong Wang",
-      "Baoshuo Pan"
+      "Xuanyu Zhou"
      ]
     },
     {
@@ -6475,6 +6475,31 @@
    "status": "",
    "points": null,
    "official": true,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NED_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #3",
+   "distance": "Mixed Relay Semi-Final",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-06T14:56:00Z",
+   "rank": null,
+   "name": "Republic of Korea",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": 4,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "members": [
+    "Minsun Kim",
+    "Hojun Yang"
+   ],
    "qual": ""
   }
  ]
