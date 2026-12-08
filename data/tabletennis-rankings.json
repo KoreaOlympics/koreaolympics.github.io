@@ -1,13 +1,13 @@
 {
   "sport": "tabletennis",
-  "fetchedAt": "2026-12-06T01:40:57.661Z",
+  "fetchedAt": "2026-12-08T06:45:03.932Z",
   "events": {
     "ms": {
       "label": "남자 단식",
-      "date": "11/30/2026 00:00:00",
+      "date": "12/07/2026 00:00:00",
       "year": "2026",
-      "week": "49",
-      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingIndividuals?TopN=20&CategoryCode=SEN&SubEventCode=MS&RankingYear=2026&RankingMonth=11&RankingWeek=49",
+      "week": "50",
+      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingIndividuals?TopN=20&CategoryCode=SEN&SubEventCode=MS&RankingYear=2026&RankingMonth=12&RankingWeek=50",
       "rows": [
         {
           "rank": 1,
@@ -28,18 +28,18 @@
         {
           "rank": 3,
           "names": [
-            "Felix LEBRUN"
+            "WANG Chuqin"
           ],
-          "noc": "FRA",
-          "points": 6559
+          "noc": "CHN",
+          "points": 6583
         },
         {
           "rank": 4,
           "names": [
-            "WANG Chuqin"
+            "Felix LEBRUN"
           ],
-          "noc": "CHN",
-          "points": 6297
+          "noc": "FRA",
+          "points": 6559
         },
         {
           "rank": 5,
@@ -71,7 +71,7 @@
             "JANG Woojin"
           ],
           "noc": "KOR",
-          "points": 4236
+          "points": 4258
         },
         {
           "rank": 9,
@@ -92,18 +92,18 @@
         {
           "rank": 11,
           "names": [
-            "Shunsuke TOGAMI"
+            "Patrick FRANZISKA"
           ],
-          "noc": "JPN",
-          "points": 3273
+          "noc": "GER",
+          "points": 3275
         },
         {
           "rank": 12,
           "names": [
-            "Patrick FRANZISKA"
+            "Shunsuke TOGAMI"
           ],
-          "noc": "GER",
-          "points": 3260
+          "noc": "JPN",
+          "points": 3273
         },
         {
           "rank": 13,
@@ -159,7 +159,7 @@
             "Vladimir SIDORENKO"
           ],
           "noc": "RUS",
-          "points": 2235
+          "points": 2255
         },
         {
           "rank": 20,
@@ -173,10 +173,10 @@
     },
     "ws": {
       "label": "여자 단식",
-      "date": "11/30/2026 00:00:00",
+      "date": "12/07/2026 00:00:00",
       "year": "2026",
-      "week": "49",
-      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingIndividuals?TopN=20&CategoryCode=SEN&SubEventCode=WS&RankingYear=2026&RankingMonth=11&RankingWeek=49",
+      "week": "50",
+      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingIndividuals?TopN=20&CategoryCode=SEN&SubEventCode=WS&RankingYear=2026&RankingMonth=12&RankingWeek=50",
       "rows": [
         {
           "rank": 1,
@@ -184,7 +184,7 @@
             "WANG Manyu"
           ],
           "noc": "CHN",
-          "points": 9265
+          "points": 9167
         },
         {
           "rank": 2,
@@ -192,7 +192,7 @@
             "SUN Yingsha"
           ],
           "noc": "CHN",
-          "points": 8575
+          "points": 8786
         },
         {
           "rank": 3,
@@ -264,7 +264,7 @@
             "Sabine WINTER"
           ],
           "noc": "GER",
-          "points": 3565
+          "points": 3528
         },
         {
           "rank": 12,
@@ -342,10 +342,10 @@
     },
     "md": {
       "label": "남자 복식",
-      "date": "11/30/2026 00:00:00",
+      "date": "12/07/2026 00:00:00",
       "year": "2026",
-      "week": "49",
-      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=MD&RankingYear=2026&RankingMonth=11&RankingWeek=49",
+      "week": "50",
+      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=MD&RankingYear=2026&RankingMonth=12&RankingWeek=50",
       "rows": [
         {
           "rank": 1,
@@ -354,7 +354,7 @@
             "Felix LEBRUN"
           ],
           "noc": "FRA",
-          "points": 5998
+          "points": 5915
         },
         {
           "rank": 2,
@@ -399,25 +399,25 @@
             "CHAN Baldwin"
           ],
           "noc": "HKG",
-          "points": 3028
+          "points": 2985
         },
         {
           "rank": 7,
-          "names": [
-            "Dang QIU",
-            "Benedikt DUDA"
-          ],
-          "noc": "GER",
-          "points": 2360
-        },
-        {
-          "rank": 8,
           "names": [
             "Florian BOURRASSAUD",
             "Esteban DORR"
           ],
           "noc": "FRA",
           "points": 2285
+        },
+        {
+          "rank": 8,
+          "names": [
+            "Dang QIU",
+            "Benedikt DUDA"
+          ],
+          "noc": "GER",
+          "points": 2230
         },
         {
           "rank": 9,
@@ -435,7 +435,7 @@
             "Anton KALLBERG"
           ],
           "noc": "SWE",
-          "points": 1707
+          "points": 1660
         },
         {
           "rank": 11,
@@ -471,25 +471,25 @@
             "Youssef ABDELAZIZ"
           ],
           "noc": "EGY",
-          "points": 1090
+          "points": 1084
         },
         {
           "rank": 15,
+          "names": [
+            "Darius MOVILEANU",
+            "Eduard IONESCU"
+          ],
+          "noc": "ROU",
+          "points": 941
+        },
+        {
+          "rank": 16,
           "names": [
             "HUANG Youzheng",
             "WEN Ruibo"
           ],
           "noc": "CHN",
           "points": 930
-        },
-        {
-          "rank": 16,
-          "names": [
-            "Darius MOVILEANU",
-            "Eduard IONESCU"
-          ],
-          "noc": "ROU",
-          "points": 921
         },
         {
           "rank": 17,
@@ -531,10 +531,10 @@
     },
     "wd": {
       "label": "여자 복식",
-      "date": "11/30/2026 00:00:00",
+      "date": "12/07/2026 00:00:00",
       "year": "2026",
-      "week": "49",
-      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=WD&RankingYear=2026&RankingMonth=11&RankingWeek=49",
+      "week": "50",
+      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=WD&RankingYear=2026&RankingMonth=12&RankingWeek=50",
       "rows": [
         {
           "rank": 1,
@@ -606,7 +606,7 @@
             "Bernadette SZOCS"
           ],
           "noc": "ROU",
-          "points": 1880
+          "points": 1893
         },
         {
           "rank": 9,
@@ -720,10 +720,10 @@
     },
     "xd": {
       "label": "혼합복식",
-      "date": "11/30/2026 00:00:00",
+      "date": "12/07/2026 00:00:00",
       "year": "2026",
-      "week": "49",
-      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=XD&RankingYear=2026&RankingMonth=11&RankingWeek=49",
+      "week": "50",
+      "source": "https://wtt-mobile-app-services-api.azurewebsites.net/api/cms/GetRankingPairs?TopN=20&CategoryCode=SEN&SubEventCode=XD&RankingYear=2026&RankingMonth=12&RankingWeek=50",
       "rows": [
         {
           "rank": 1,
@@ -759,19 +759,10 @@
             "LIN Shidong"
           ],
           "noc": "CHN",
-          "points": 3423
+          "points": 3536
         },
         {
           "rank": 5,
-          "names": [
-            "WANG Chuqin",
-            "SUN Yingsha"
-          ],
-          "noc": "CHN",
-          "points": 3311
-        },
-        {
-          "rank": 6,
           "names": [
             "Diya CHITALE",
             "Manush SHAH"
@@ -780,13 +771,22 @@
           "points": 3075
         },
         {
-          "rank": 7,
+          "rank": 6,
           "names": [
             "Alvaro ROBLES",
             "Maria XIAO"
           ],
           "noc": "ESP",
           "points": 2815
+        },
+        {
+          "rank": 7,
+          "names": [
+            "WANG Chuqin",
+            "SUN Yingsha"
+          ],
+          "noc": "CHN",
+          "points": 2800
         },
         {
           "rank": 8,
@@ -804,7 +804,7 @@
             "LIN Yun-Ju"
           ],
           "noc": "TPE",
-          "points": 2418
+          "points": 2405
         },
         {
           "rank": 10,
@@ -813,7 +813,7 @@
             "Dang QIU"
           ],
           "noc": "GER",
-          "points": 2170
+          "points": 2298
         },
         {
           "rank": 11,
@@ -831,7 +831,7 @@
             "Eduard IONESCU"
           ],
           "noc": "ROU",
-          "points": 1840
+          "points": 1848
         },
         {
           "rank": 13,
@@ -840,7 +840,7 @@
             "Shunsuke TOGAMI"
           ],
           "noc": "JPN",
-          "points": 1550
+          "points": 1744
         },
         {
           "rank": 14,
@@ -881,29 +881,29 @@
         {
           "rank": 18,
           "names": [
+            "Alexis LEBRUN",
+            "Charlotte LUTZ"
+          ],
+          "noc": "FRA",
+          "points": 1025
+        },
+        {
+          "rank": 19,
+          "names": [
             "Jishan LIANG",
             "Sally MOYLAND"
           ],
           "noc": "USA",
-          "points": 989
+          "points": 1005
         },
         {
-          "rank": 19,
+          "rank": 20,
           "names": [
             "KUAI Man",
             "WEN Ruibo"
           ],
           "noc": "CHN",
           "points": 970
-        },
-        {
-          "rank": 20,
-          "names": [
-            "Mo ZHANG",
-            "Edward LY"
-          ],
-          "noc": "CAN",
-          "points": 955
         }
       ]
     }
