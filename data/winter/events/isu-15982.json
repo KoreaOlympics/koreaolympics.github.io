@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "In Progress",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-10T08:48:20.178907+00:00",
+ "checked_at": "2026-12-10T08:59:32.184491+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:53:00.000Z",
@@ -476,6 +476,23 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Hana BATH",
+     "noc": "AUS",
+     "points": "75.40",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "75.40",
+       "tes": "45.00",
+       "pcs": "30.40",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Mei OKADA",
      "noc": "JPN",
      "points": "74.73",
@@ -483,16 +500,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 1,
+       "rank": 2,
        "total": "74.73",
        "tes": "43.47",
        "pcs": "31.26",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Sumika KANAZAWA",
      "noc": "JPN",
      "points": "70.24",
@@ -500,16 +517,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 2,
+       "rank": 3,
        "total": "70.24",
        "tes": "40.70",
        "pcs": "29.54",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Yuxuan LIU",
      "noc": "CHN",
      "points": "67.77",
@@ -517,16 +534,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 3,
+       "rank": 4,
        "total": "67.77",
        "tes": "39.78",
        "pcs": "27.99",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Yihan WANG",
      "noc": "CHN",
      "points": "66.66",
@@ -534,28 +551,11 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 4,
+       "rank": 5,
        "total": "66.66",
        "tes": "37.78",
        "pcs": "28.88",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Hana BATH",
-     "noc": "AUS",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
@@ -572,7 +572,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     }

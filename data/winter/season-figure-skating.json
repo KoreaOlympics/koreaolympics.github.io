@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -737,7 +737,26 @@
     },
     {
      "title": "Junior Women",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Hana BATH",
+       "noc": "AUS",
+       "time": "75.40"
+      },
+      {
+       "rank": 2,
+       "name": "Mei OKADA",
+       "noc": "JPN",
+       "time": "74.73"
+      },
+      {
+       "rank": 3,
+       "name": "Sumika KANAZAWA",
+       "noc": "JPN",
+       "time": "70.24"
+      }
+     ]
     },
     {
      "title": "Men",
@@ -826,9 +845,9 @@
   [
    "JPN",
    6,
+   5,
    4,
-   3,
-   13
+   15
   ],
   [
    "USA",
@@ -892,6 +911,13 @@
    0,
    3,
    4
+  ],
+  [
+   "AUS",
+   1,
+   0,
+   0,
+   1
   ],
   [
    "ITA",
@@ -1328,6 +1354,13 @@
    }
   ],
   "Junior Women": [
+   {
+    "name": "Hana BATH",
+    "noc": "AUS",
+    "points": 75.4,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
    {
     "name": "Mei OKADA",
     "noc": "JPN",
