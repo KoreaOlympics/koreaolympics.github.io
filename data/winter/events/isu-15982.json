@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "In Progress",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-10T10:43:32.902843+00:00",
+ "checked_at": "2026-12-10T10:54:30.491518+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:53:00.000Z",
@@ -635,6 +635,23 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Ilia MALININ",
+     "noc": "USA",
+     "points": "102.90",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "102.90",
+       "tes": "57.32",
+       "pcs": "45.58",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Daniel GRASSL",
      "noc": "ITA",
      "points": "102.41",
@@ -642,16 +659,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 1,
+       "rank": 2,
        "total": "102.41",
        "tes": "61.38",
        "pcs": "41.03",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Kevin AYMOZ",
      "noc": "FRA",
      "points": "92.96",
@@ -659,16 +676,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 2,
+       "rank": 3,
        "total": "92.96",
        "tes": "47.52",
        "pcs": "45.44",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Adam SIAO HIM FA",
      "noc": "FRA",
      "points": "83.94",
@@ -676,16 +693,33 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 3,
+       "rank": 4,
        "total": "83.94",
        "tes": "41.96",
        "pcs": "41.98",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
+     "name": "Kao MIURA",
+     "noc": "JPN",
+     "points": "82.50",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 5,
+       "total": "82.50",
+       "tes": "41.15",
+       "pcs": "42.35",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 6,
      "name": "Mihhail SELEVKO",
      "noc": "EST",
      "points": "75.54",
@@ -693,45 +727,11 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 4,
+       "rank": 6,
        "total": "75.54",
        "tes": "39.42",
        "pcs": "38.12",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Kao MIURA",
-     "noc": "JPN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Ilia MALININ",
-     "noc": "USA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     }
