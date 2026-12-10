@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "GRIMM Darya / RODIN Grigorii",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-10T12:47:57.907278+00:00",
+ "checked_at": "2026-12-10T12:58:50.930873+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:53:00.000Z",
@@ -964,12 +964,29 @@
        "total": "65.96",
        "tes": "36.24",
        "pcs": "30.72",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
     {
      "rank": 2,
+     "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
+     "noc": "FRA",
+     "points": "65.38",
+     "status": "Active",
+     "segments": {
+      "RD": {
+       "name": "Rhythm Dance",
+       "rank": 2,
+       "total": "65.38",
+       "tes": "35.12",
+       "pcs": "30.26",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 3,
      "name": "Zoe BIANCHI / Daniel BASILE",
      "noc": "ITA",
      "points": "63.18",
@@ -977,16 +994,16 @@
      "segments": {
       "RD": {
        "name": "Rhythm Dance",
-       "rank": 2,
+       "rank": 3,
        "total": "63.18",
        "tes": "35.15",
        "pcs": "28.03",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Arianna SOLDATI / Nicholas TAGLIABUE",
      "noc": "ITA",
      "points": "57.95",
@@ -994,28 +1011,11 @@
      "segments": {
       "RD": {
        "name": "Rhythm Dance",
-       "rank": 3,
+       "rank": 4,
        "total": "57.95",
        "tes": "31.21",
        "pcs": "26.74",
-       "status": "Scheduled Break"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
-     "noc": "FRA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "RD": {
-       "name": "Rhythm Dance",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
@@ -1032,7 +1032,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
@@ -1049,7 +1049,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     }
