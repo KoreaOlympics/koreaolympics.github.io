@@ -3,7 +3,7 @@
   "id": "fis-63004",
   "sport": "cross-country",
   "source": "FIS",
-  "name": "Davos 하프 매스스타트 / 스프린트 / 팀 스프린트",
+  "name": "live 하프 매스스타트 / 스프린트 / 팀 스프린트",
   "category": "WC",
   "disciplines": [
    "HMS",
@@ -14,22 +14,22 @@
   ],
   "start": "2026-12-11",
   "end": "2026-12-13",
-  "city": "Davos",
+  "city": "live",
   "country": "SUI",
   "state": "",
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63004&seasoncode=2027",
   "raw": "2xHMS 2xSPQ 2xSPF 2xTSPQ 2xTSP"
  },
- "checked_at": "2026-12-10T15:47:51.063126+00:00",
+ "checked_at": "2026-12-10T21:21:25.955127+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T15:00:00Z",
-   "title": "1.4km Team Sprint Qualification Free",
+   "title": "Women's 1.4km Team Sprint Qualification Free",
    "round": ""
   },
   {
-   "start_utc": "2026-12-11T15:00:00Z",
-   "title": "1.4km Team Sprint Qualification Free",
+   "start_utc": "2026-12-11T15:30:00Z",
+   "title": "Men's 1.4km Team Sprint Qualification Free",
    "round": ""
   },
   {
@@ -38,7 +38,7 @@
    "round": ""
   },
   {
-   "start_utc": "2026-12-11T17:00:00Z",
+   "start_utc": "2026-12-11T17:30:00Z",
    "title": "1.4km Team Sprint Free",
    "round": ""
   },
@@ -74,34 +74,30 @@
   }
  ],
  "results": {
-  "52107": {
-   "columns": [],
-   "rows": [],
-   "title": "1.4km Team Sprint Qualification Free",
-   "start_utc": "2026-12-11T15:00:00Z",
-   "gender": "M",
-   "live": false,
-   "runs": [],
-   "status": ""
-  },
   "52106": {
+   "title": "Women's 1.4km Team Sprint Qualification Free",
    "columns": [],
    "rows": [],
-   "title": "1.4km Team Sprint Qualification Free",
+   "start_list": false,
    "start_utc": "2026-12-11T15:00:00Z",
    "gender": "W",
    "live": false,
-   "runs": [],
+   "runs": [
+    "Scheduled"
+   ],
    "status": ""
   },
-  "52109": {
+  "52107": {
+   "title": "Men's 1.4km Team Sprint Qualification Free",
    "columns": [],
    "rows": [],
-   "title": "1.4km Team Sprint Free",
-   "start_utc": "2026-12-11T17:00:00Z",
+   "start_list": false,
+   "start_utc": "2026-12-11T15:30:00Z",
    "gender": "M",
    "live": false,
-   "runs": [],
+   "runs": [
+    "Scheduled"
+   ],
    "status": ""
   },
   "52108": {
@@ -112,6 +108,18 @@
    "gender": "W",
    "live": false,
    "runs": [],
+   "status": ""
+  },
+  "52109": {
+   "columns": [],
+   "rows": [],
+   "title": "1.4km Team Sprint Free",
+   "start_utc": "2026-12-11T17:30:00Z",
+   "gender": "M",
+   "live": false,
+   "runs": [
+    "Scheduled"
+   ],
    "status": ""
   },
   "52103": {
