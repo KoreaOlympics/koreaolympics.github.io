@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "GRIMM Darya / RODIN Grigorii",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-10T12:58:50.930873+00:00",
+ "checked_at": "2026-12-10T13:09:44.649251+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:53:00.000Z",
@@ -1004,6 +1004,23 @@
     },
     {
      "rank": 4,
+     "name": "Darya GRIMM / Grigorii RODIN",
+     "noc": "GER",
+     "points": "61.24",
+     "status": "Active",
+     "segments": {
+      "RD": {
+       "name": "Rhythm Dance",
+       "rank": 4,
+       "total": "61.24",
+       "tes": "31.40",
+       "pcs": "29.84",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 5,
      "name": "Arianna SOLDATI / Nicholas TAGLIABUE",
      "noc": "ITA",
      "points": "57.95",
@@ -1011,27 +1028,10 @@
      "segments": {
       "RD": {
        "name": "Rhythm Dance",
-       "rank": 4,
+       "rank": 5,
        "total": "57.95",
        "tes": "31.21",
        "pcs": "26.74",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Darya GRIMM / Grigorii RODIN",
-     "noc": "GER",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "RD": {
-       "name": "Rhythm Dance",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
        "status": "Running"
       }
      }
