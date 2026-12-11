@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -768,7 +768,26 @@
     },
     {
      "title": "Junior Ice Dance",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
+       "noc": "USA",
+       "time": "167.47"
+      },
+      {
+       "rank": 2,
+       "name": "Mariia FEFELOVA / Artem VALOV",
+       "noc": "AIN2",
+       "time": "165.83"
+      },
+      {
+       "rank": 3,
+       "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
+       "noc": "FRA",
+       "time": "157.35"
+      }
+     ]
     },
     {
      "title": "Ice Dance",
@@ -851,17 +870,17 @@
   ],
   [
    "USA",
-   4,
+   5,
    3,
    7,
-   14
+   15
   ],
   [
    "FRA",
    4,
    3,
-   0,
-   7
+   1,
+   8
   ],
   [
    "GER",
@@ -873,9 +892,9 @@
   [
    "AIN2",
    2,
-   5,
+   6,
    1,
-   8
+   9
   ],
   [
    "GBR",
@@ -1391,6 +1410,13 @@
    }
   ],
   "Junior Ice Dance": [
+   {
+    "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
+    "noc": "USA",
+    "points": 167.47,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
    {
     "name": "Mariia FEFELOVA / Artem VALOV",
     "noc": "AIN2",

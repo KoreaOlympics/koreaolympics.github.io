@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "ABOIAN Hana Maria / VESELUKHIN Daniil",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T09:03:24.599967+00:00",
+ "checked_at": "2026-12-11T09:14:57.684603+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -954,6 +954,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
+     "noc": "USA",
+     "points": "167.47",
+     "status": "Active",
+     "segments": {
+      "RD": {
+       "name": "Rhythm Dance",
+       "rank": 1,
+       "total": "65.96",
+       "tes": "36.24",
+       "pcs": "30.72",
+       "status": "Finished"
+      },
+      "FD": {
+       "name": "Free Dance",
+       "rank": 1,
+       "total": "101.51",
+       "tes": "54.49",
+       "pcs": "47.02",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Mariia FEFELOVA / Artem VALOV",
      "noc": "AIN2",
      "points": "165.83",
@@ -969,16 +994,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 1,
+       "rank": 2,
        "total": "100.34",
        "tes": "54.12",
        "pcs": "46.22",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Ambre PERRIER GIANESINI / Samuel BLANC KLAPERMAN",
      "noc": "FRA",
      "points": "157.35",
@@ -994,16 +1019,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 4,
+       "rank": 5,
        "total": "91.97",
        "tes": "47.09",
        "pcs": "44.88",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Darya GRIMM / Grigorii RODIN",
      "noc": "GER",
      "points": "156.96",
@@ -1019,16 +1044,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 2,
+       "rank": 3,
        "total": "95.72",
        "tes": "50.52",
        "pcs": "45.20",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Zoe BIANCHI / Daniel BASILE",
      "noc": "ITA",
      "points": "155.20",
@@ -1044,16 +1069,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 3,
+       "rank": 4,
        "total": "92.02",
        "tes": "48.30",
        "pcs": "43.72",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Arianna SOLDATI / Nicholas TAGLIABUE",
      "noc": "ITA",
      "points": "145.69",
@@ -1069,36 +1094,11 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 5,
+       "rank": 6,
        "total": "87.74",
        "tes": "46.18",
        "pcs": "41.56",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Hana Maria ABOIAN / Daniil VESELUKHIN",
-     "noc": "USA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "RD": {
-       "name": "Rhythm Dance",
-       "rank": 1,
-       "total": "65.96",
-       "tes": "36.24",
-       "pcs": "30.72",
        "status": "Finished"
-      },
-      "FD": {
-       "name": "Free Dance",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
