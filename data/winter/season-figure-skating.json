@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -829,7 +829,26 @@
     },
     {
      "title": "Ice Dance",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
+       "noc": "FRA",
+       "time": "215.69"
+      },
+      {
+       "rank": 2,
+       "name": "Emilea ZINGAS / Vadym KOLESNIK",
+       "noc": "USA",
+       "time": "205.77"
+      },
+      {
+       "rank": 3,
+       "name": "Christina CARREIRA / Anthony PONOMARENKO",
+       "noc": "USA",
+       "time": "197.18"
+      }
+     ]
     },
     {
      "title": "Pairs",
@@ -909,16 +928,16 @@
   [
    "USA",
    6,
-   3,
-   7,
-   16
+   4,
+   8,
+   18
   ],
   [
    "FRA",
-   4,
+   5,
    3,
    2,
-   9
+   10
   ],
   [
    "GER",
@@ -1038,6 +1057,13 @@
    {
     "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
     "noc": "FRA",
+    "points": 215.69,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
+    "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
+    "noc": "FRA",
     "points": 212.91,
     "event": "ISU Figure Skating Grand Prix Finlandia Trophy 2026",
     "event_id": "isu-15999"
@@ -1097,13 +1123,6 @@
     "points": 196.72,
     "event": "ISU Figure Skating Grand Prix Final 2026",
     "event_id": "isu-15982"
-   },
-   {
-    "name": "Evgeniia LOPAREVA / Geoffrey BRISSAUD",
-    "noc": "FRA",
-    "points": 195.28,
-    "event": "ISU Figure Skating Grand Prix Skate America 2026",
-    "event_id": "isu-16006"
    }
   ],
   "Women": [

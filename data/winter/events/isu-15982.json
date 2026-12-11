@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "In Progress",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T14:11:27.381436+00:00",
+ "checked_at": "2026-12-11T14:22:48.010135+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -1113,6 +1113,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
+     "noc": "FRA",
+     "points": "215.69",
+     "status": "Active",
+     "segments": {
+      "RD": {
+       "name": "Rhythm Dance",
+       "rank": 1,
+       "total": "85.46",
+       "tes": "47.45",
+       "pcs": "38.01",
+       "status": "Finished"
+      },
+      "FD": {
+       "name": "Free Dance",
+       "rank": 1,
+       "total": "130.23",
+       "tes": "71.65",
+       "pcs": "58.58",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Emilea ZINGAS / Vadym KOLESNIK",
      "noc": "USA",
      "points": "205.77",
@@ -1128,16 +1153,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 1,
+       "rank": 2,
        "total": "121.25",
        "tes": "65.75",
        "pcs": "55.50",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Christina CARREIRA / Anthony PONOMARENKO",
      "noc": "USA",
      "points": "197.18",
@@ -1153,16 +1178,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 3,
+       "rank": 4,
        "total": "116.68",
        "tes": "63.32",
        "pcs": "53.36",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Lilah FEAR / Lewis GIBSON",
      "noc": "GBR",
      "points": "196.72",
@@ -1178,16 +1203,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 2,
+       "rank": 3,
        "total": "116.87",
        "tes": "63.51",
        "pcs": "53.36",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Diana DAVIS / Gleb SMOLKIN",
      "noc": "GEO",
      "points": "194.82",
@@ -1203,16 +1228,16 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 4,
+       "rank": 5,
        "total": "116.31",
        "tes": "63.89",
        "pcs": "52.42",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Evgeniia LOPAREVA / Geoffrey BRISSAUD",
      "noc": "FRA",
      "points": "176.01",
@@ -1228,36 +1253,11 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 5,
+       "rank": 6,
        "total": "110.83",
        "tes": "60.11",
        "pcs": "50.72",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Laurence FOURNIER BEAUDRY / Guillaume CIZERON",
-     "noc": "FRA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "RD": {
-       "name": "Rhythm Dance",
-       "rank": 1,
-       "total": "85.46",
-       "tes": "47.45",
-       "pcs": "38.01",
        "status": "Finished"
-      },
-      "FD": {
-       "name": "Free Dance",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
