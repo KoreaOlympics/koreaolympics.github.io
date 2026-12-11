@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "GUSEVA Taisiia / OVCHINNIKOV Daniil",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T07:40:52.930158+00:00",
+ "checked_at": "2026-12-11T07:52:11.826502+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -178,12 +178,37 @@
        "total": "123.83",
        "tes": "63.46",
        "pcs": "60.37",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
      "rank": 2,
+     "name": "Taisiia GUSEVA / Daniil OVCHINNIKOV",
+     "noc": "AIN2",
+     "points": "192.75",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "71.91",
+       "tes": "42.21",
+       "pcs": "29.70",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 2,
+       "total": "120.84",
+       "tes": "59.80",
+       "pcs": "61.04",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 3,
      "name": "Anita MAPELLI / Noah QUESADA GRAU",
      "noc": "ESP",
      "points": "165.74",
@@ -199,16 +224,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 3,
        "total": "103.42",
        "tes": "49.91",
        "pcs": "53.51",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Reagan MOSS / Jakub GALBAVY",
      "noc": "USA",
      "points": "144.05",
@@ -224,16 +249,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 4,
        "total": "88.71",
        "tes": "38.27",
        "pcs": "50.44",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Debora Anna COHEN / Lukas VOCHOZKA",
      "noc": "CZE",
      "points": "141.18",
@@ -249,16 +274,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 5,
        "total": "88.56",
        "tes": "40.58",
        "pcs": "47.98",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Sofia JARMOC / Luke WITKOWSKI",
      "noc": "USA",
      "points": "138.00",
@@ -274,36 +299,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 5,
+       "rank": 6,
        "total": "86.94",
        "tes": "41.73",
        "pcs": "45.21",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Taisiia GUSEVA / Daniil OVCHINNIKOV",
-     "noc": "AIN2",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "71.91",
-       "tes": "42.21",
-       "pcs": "29.70",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }

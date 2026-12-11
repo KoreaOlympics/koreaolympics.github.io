@@ -724,12 +724,31 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
      "title": "Junior Pairs",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Polina SHESHELEVA / Egor KARNAUKHOV",
+       "noc": "AIN2",
+       "time": "195.14"
+      },
+      {
+       "rank": 2,
+       "name": "Taisiia GUSEVA / Daniil OVCHINNIKOV",
+       "noc": "AIN2",
+       "time": "192.75"
+      },
+      {
+       "rank": 3,
+       "name": "Anita MAPELLI / Noah QUESADA GRAU",
+       "noc": "ESP",
+       "time": "165.74"
+      }
+     ]
     },
     {
      "title": "Junior Men",
@@ -852,18 +871,18 @@
    4
   ],
   [
+   "AIN2",
+   2,
+   5,
+   1,
+   8
+  ],
+  [
    "GBR",
    2,
    0,
    0,
    2
-  ],
-  [
-   "AIN2",
-   1,
-   4,
-   1,
-   6
   ],
   [
    "GEO",
@@ -918,8 +937,8 @@
    "ESP",
    0,
    0,
-   2,
-   2
+   3,
+   3
   ],
   [
    "SUI",
@@ -1244,6 +1263,13 @@
     "name": "Polina SHESHELEVA / Egor KARNAUKHOV",
     "noc": "AIN2",
     "points": 195.14,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
+    "name": "Taisiia GUSEVA / Daniil OVCHINNIKOV",
+    "noc": "AIN2",
+    "points": 192.75,
     "event": "ISU Figure Skating Grand Prix Final 2026",
     "event_id": "isu-15982"
    },
