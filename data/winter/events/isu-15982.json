@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "In Progress",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T11:01:37.537992+00:00",
+ "checked_at": "2026-12-11T11:13:15.547621+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -1271,6 +1271,23 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Annika HOCKE / Robert KUNKEL",
+     "noc": "GER",
+     "points": "69.55",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "69.55",
+       "tes": "37.96",
+       "pcs": "31.59",
+       "status": "Scheduled Break"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
      "noc": "JPN",
      "points": "69.32",
@@ -1278,16 +1295,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 1,
+       "rank": 2,
        "total": "69.32",
        "tes": "37.83",
        "pcs": "31.49",
-       "status": "Running"
+       "status": "Scheduled Break"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Alisa EFIMOVA / Misha MITROFANOV",
      "noc": "USA",
      "points": "68.71",
@@ -1295,28 +1312,11 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 2,
+       "rank": 3,
        "total": "68.71",
        "tes": "36.41",
        "pcs": "32.30",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Annika HOCKE / Robert KUNKEL",
-     "noc": "GER",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
+       "status": "Scheduled Break"
       }
      }
     },
@@ -1333,7 +1333,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Running"
+       "status": "Scheduled Break"
       }
      }
     },
@@ -1350,7 +1350,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Running"
+       "status": "Scheduled Break"
       }
      }
     },
@@ -1367,7 +1367,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Running"
+       "status": "Scheduled Break"
       }
      }
     }
