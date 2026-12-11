@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -779,7 +779,26 @@
     },
     {
      "title": "Men",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Ilia MALININ",
+       "noc": "USA",
+       "time": "298.23"
+      },
+      {
+       "rank": 2,
+       "name": "Daniel GRASSL",
+       "noc": "ITA",
+       "time": "287.01"
+      },
+      {
+       "rank": 3,
+       "name": "Kevin AYMOZ",
+       "noc": "FRA",
+       "time": "267.79"
+      }
+     ]
     },
     {
      "title": "Women",
@@ -889,17 +908,17 @@
   ],
   [
    "USA",
-   5,
+   6,
    3,
    7,
-   15
+   16
   ],
   [
    "FRA",
    4,
    3,
-   1,
-   8
+   2,
+   9
   ],
   [
    "GER",
@@ -960,9 +979,9 @@
   [
    "ITA",
    0,
+   2,
    1,
-   1,
-   2
+   3
   ],
   [
    "FIN",
@@ -1168,6 +1187,13 @@
     "event_id": "isu-15989"
    },
    {
+    "name": "Ilia MALININ",
+    "noc": "USA",
+    "points": 298.23,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
     "name": "Kao MIURA",
     "noc": "JPN",
     "points": 293.25,
@@ -1222,13 +1248,6 @@
     "points": 274.73,
     "event": "ISU Figure Skating Grand Prix Skate America 2026",
     "event_id": "isu-16006"
-   },
-   {
-    "name": "Kevin AYMOZ",
-    "noc": "FRA",
-    "points": 270.49,
-    "event": "ISU Figure Skating Grand Prix NHK Trophy 2026",
-    "event_id": "isu-15989"
    }
   ],
   "Pairs": [

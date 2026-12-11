@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Ilia MALININ",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T12:47:02.602026+00:00",
+ "checked_at": "2026-12-11T12:58:32.616632+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -636,6 +636,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Ilia MALININ",
+     "noc": "USA",
+     "points": "298.23",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "102.90",
+       "tes": "57.32",
+       "pcs": "45.58",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "195.33",
+       "tes": "111.28",
+       "pcs": "85.05",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Daniel GRASSL",
      "noc": "ITA",
      "points": "287.01",
@@ -651,16 +676,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "184.60",
        "tes": "100.25",
        "pcs": "84.35",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Kevin AYMOZ",
      "noc": "FRA",
      "points": "267.79",
@@ -676,16 +701,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 4,
        "total": "174.83",
        "tes": "85.41",
        "pcs": "90.42",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Adam SIAO HIM FA",
      "noc": "FRA",
      "points": "260.36",
@@ -701,16 +726,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 3,
        "total": "176.42",
        "tes": "87.47",
        "pcs": "88.95",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Kao MIURA",
      "noc": "JPN",
      "points": "239.16",
@@ -726,16 +751,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 5,
        "total": "156.66",
        "tes": "75.44",
        "pcs": "81.22",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Mihhail SELEVKO",
      "noc": "EST",
      "points": "230.75",
@@ -751,36 +776,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 5,
+       "rank": 6,
        "total": "155.21",
        "tes": "76.46",
        "pcs": "78.75",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Ilia MALININ",
-     "noc": "USA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "102.90",
-       "tes": "57.32",
-       "pcs": "45.58",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
