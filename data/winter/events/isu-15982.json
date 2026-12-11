@@ -15,10 +15,10 @@
   "city": "Chongqing",
   "country": "CHN",
   "state": "Live",
-  "live": "GRIMM Darya / RODIN Grigorii",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T08:27:50.258475+00:00",
+ "checked_at": "2026-12-11T08:39:10.847732+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -85,7 +85,7 @@
    "type": "Couples"
   },
   {
-   "start_utc": "2026-12-11T08:10:00.000Z",
+   "start_utc": "2026-12-11T08:17:00.000Z",
    "title": "Junior Ice Dance",
    "round": "Free Dance",
    "event_result_id": 15749,
@@ -954,6 +954,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Darya GRIMM / Grigorii RODIN",
+     "noc": "GER",
+     "points": "156.96",
+     "status": "Active",
+     "segments": {
+      "RD": {
+       "name": "Rhythm Dance",
+       "rank": 5,
+       "total": "61.24",
+       "tes": "31.40",
+       "pcs": "29.84",
+       "status": "Finished"
+      },
+      "FD": {
+       "name": "Free Dance",
+       "rank": 1,
+       "total": "95.72",
+       "tes": "50.52",
+       "pcs": "45.20",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Arianna SOLDATI / Nicholas TAGLIABUE",
      "noc": "ITA",
      "points": "145.69",
@@ -969,7 +994,7 @@
       },
       "FD": {
        "name": "Free Dance",
-       "rank": 1,
+       "rank": 2,
        "total": "87.74",
        "tes": "46.18",
        "pcs": "41.56",
@@ -1065,31 +1090,6 @@
        "total": "63.18",
        "tes": "35.15",
        "pcs": "28.03",
-       "status": "Finished"
-      },
-      "FD": {
-       "name": "Free Dance",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Darya GRIMM / Grigorii RODIN",
-     "noc": "GER",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "RD": {
-       "name": "Rhythm Dance",
-       "rank": 5,
-       "total": "61.24",
-       "tes": "31.40",
-       "pcs": "29.84",
        "status": "Finished"
       },
       "FD": {
