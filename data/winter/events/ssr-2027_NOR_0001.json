@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-11T13:12:24.627727+00:00",
+ "checked_at": "2026-12-11T13:23:56.404055+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -406,8 +406,8 @@
   "2": {
    "title": "1st 500m Men Division B",
    "start_utc": "2026-12-11T12:43:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "500 Meter",
    "division": "B",
    "start_list": false,
@@ -742,11 +742,11 @@
   "3": {
    "title": "1500m Women Division B",
    "start_utc": "2026-12-11T13:25:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "1,500 Meter",
    "division": "B",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
