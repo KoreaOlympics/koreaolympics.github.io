@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "In Progress",
+  "state": "Live",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T12:00:55.262376+00:00",
+ "checked_at": "2026-12-11T12:12:34.022709+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -635,6 +635,31 @@
    ],
    "rows": [
     {
+     "rank": 1,
+     "name": "Mihhail SELEVKO",
+     "noc": "EST",
+     "points": "230.75",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 6,
+       "total": "75.54",
+       "tes": "39.42",
+       "pcs": "38.12",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "155.21",
+       "tes": "76.46",
+       "pcs": "78.75",
+       "status": "Running"
+      }
+     }
+    },
+    {
      "rank": null,
      "name": "Ilia MALININ",
      "noc": "USA",
@@ -655,7 +680,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Getting Ready"
+       "status": "Running"
       }
      }
     },
@@ -680,7 +705,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Getting Ready"
+       "status": "Running"
       }
      }
     },
@@ -705,7 +730,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Getting Ready"
+       "status": "Running"
       }
      }
     },
@@ -730,7 +755,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Getting Ready"
+       "status": "Running"
       }
      }
     },
@@ -755,32 +780,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Getting Ready"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Mihhail SELEVKO",
-     "noc": "EST",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 6,
-       "total": "75.54",
-       "tes": "39.42",
-       "pcs": "38.12",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Getting Ready"
+       "status": "Running"
       }
      }
     }

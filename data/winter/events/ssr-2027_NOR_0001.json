@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-11T12:01:19.571515+00:00",
+ "checked_at": "2026-12-11T12:12:57.043498+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -161,11 +161,11 @@
   "1": {
    "title": "1st 500m Women Division B",
    "start_utc": "2026-12-11T12:20:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "500 Meter",
    "division": "B",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -995,19 +995,6 @@
    "rows": [
     {
      "rank": null,
-     "name": "Mats Siemons",
-     "noc": "NED",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 1,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
      "name": "Allan Dahl Johansson",
      "noc": "NOR",
      "time": "",
@@ -1021,8 +1008,8 @@
     },
     {
      "rank": null,
-     "name": "Alvar Muhonen",
-     "noc": "FIN",
+     "name": "Mats Siemons",
+     "noc": "NED",
      "time": "",
      "behind": "",
      "lane": "I",
@@ -1047,8 +1034,8 @@
     },
     {
      "rank": null,
-     "name": "Lukas Stekly",
-     "noc": "SVK",
+     "name": "Alvar Muhonen",
+     "noc": "FIN",
      "time": "",
      "behind": "",
      "lane": "I",
@@ -1073,8 +1060,8 @@
     },
     {
      "rank": null,
-     "name": "Max Weber",
-     "noc": "USA",
+     "name": "Lukas Stekly",
+     "noc": "SVK",
      "time": "",
      "behind": "",
      "lane": "I",
@@ -1099,8 +1086,8 @@
     },
     {
      "rank": null,
-     "name": "Thibault Metraux",
-     "noc": "SUI",
+     "name": "Max Weber",
+     "noc": "USA",
      "time": "",
      "behind": "",
      "lane": "I",
@@ -1125,8 +1112,8 @@
     },
     {
      "rank": null,
-     "name": "Indra Medard",
-     "noc": "BEL",
+     "name": "Thibault Metraux",
+     "noc": "SUI",
      "time": "",
      "behind": "",
      "lane": "I",
@@ -2418,5 +2405,48 @@
    ]
   }
  },
- "korea": []
+ "korea": [
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "1st 500m Women Division B",
+   "round": "Division B",
+   "heat": "",
+   "start_utc": "2026-12-11T12:20:00Z",
+   "rank": null,
+   "name": "Chaeeun Park",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": "O",
+   "pair": 4,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "1st 500m Women Division B",
+   "round": "Division B",
+   "heat": "",
+   "start_utc": "2026-12-11T12:20:00Z",
+   "rank": null,
+   "name": "Huidan Jung",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": "O",
+   "pair": 7,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "qual": ""
+  }
+ ]
 }
