@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "In Progress",
+  "state": "Live",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-11T11:13:15.547621+00:00",
+ "checked_at": "2026-12-11T11:24:47.227187+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -1271,6 +1271,23 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Lia PEREIRA / Trennt MICHAUD",
+     "noc": "CAN",
+     "points": "74.65",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "74.65",
+       "tes": "40.86",
+       "pcs": "33.79",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Annika HOCKE / Robert KUNKEL",
      "noc": "GER",
      "points": "69.55",
@@ -1278,16 +1295,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 1,
+       "rank": 2,
        "total": "69.55",
        "tes": "37.96",
        "pcs": "31.59",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
      "noc": "JPN",
      "points": "69.32",
@@ -1295,16 +1312,16 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 2,
+       "rank": 3,
        "total": "69.32",
        "tes": "37.83",
        "pcs": "31.49",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Alisa EFIMOVA / Misha MITROFANOV",
      "noc": "USA",
      "points": "68.71",
@@ -1312,28 +1329,11 @@
      "segments": {
       "SP": {
        "name": "Short Program",
-       "rank": 3,
+       "rank": 4,
        "total": "68.71",
        "tes": "36.41",
        "pcs": "32.30",
-       "status": "Scheduled Break"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Lia PEREIRA / Trennt MICHAUD",
-     "noc": "CAN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
@@ -1350,7 +1350,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     },
@@ -1367,7 +1367,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled Break"
+       "status": "Running"
       }
      }
     }
