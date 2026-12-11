@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62866&seasoncode=2027",
   "raw": "4xHP"
  },
- "checked_at": "2026-12-11T04:46:47.195907+00:00",
+ "checked_at": "2026-12-11T04:58:07.770421+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-09T01:10:00Z",
@@ -710,149 +710,397 @@
   },
   "25541": {
    "title": "Men's Halfpipe",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "27",
-     "code": "9120187",
-     "name": "LI Jingzhe",
-     "year": "2010",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "14",
-     "code": "9301117",
-     "name": "MURAKAMI Konosuke",
-     "year": "2009",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "16",
-     "code": "9531604",
-     "name": "FEDOROWYCZ Levko",
-     "year": "2004",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "18",
-     "code": "9531585",
-     "name": "MARTIN Kade",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "12",
-     "code": "9510324",
-     "name": "HABLUETZEL David",
-     "year": "1996",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "7",
-     "code": "9531125",
-     "name": "BLACKWELL Chase",
-     "year": "1999",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "6",
-     "code": "9300976",
-     "name": "SHIGENO Shuichiro",
-     "year": "2005",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "5",
-     "code": "9410071",
-     "name": "MELVILLE IVES Campbell",
-     "year": "2006",
-     "noc": "NZL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "8",
-     "code": "9320213",
-     "name": "LEE Chaeun",
-     "year": "2006",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
+     "rank": 1,
      "bib": "2",
      "code": "9301010",
      "name": "YAMADA Ryusei",
      "year": "2006",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "90.00",
+      "FIS Points": "1000.00"
+     },
      "status": ""
     },
     {
-     "order": "11",
-     "bib": "1",
-     "code": "9300752",
-     "name": "TOTSUKA Yuto",
-     "year": "2001",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
+     "rank": 2,
      "bib": "4",
      "code": "9300799",
      "name": "HIRANO Ruka",
      "year": "2002",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "88.50",
+      "FIS Points": "825.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "12",
+     "code": "9510324",
+     "name": "HABLUETZEL David",
+     "year": "1996",
+     "noc": "SUI",
+     "cells": {
+      "Result": "69.25",
+      "FIS Points": "687.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "14",
+     "code": "9301117",
+     "name": "MURAKAMI Konosuke",
+     "year": "2009",
+     "noc": "JPN",
+     "cells": {
+      "Result": "66.50",
+      "FIS Points": "577.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "6",
+     "code": "9300976",
+     "name": "SHIGENO Shuichiro",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "59.00",
+      "FIS Points": "490.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "27",
+     "code": "9120187",
+     "name": "LI Jingzhe",
+     "year": "2010",
+     "noc": "CHN",
+     "cells": {
+      "Result": "56.25",
+      "FIS Points": "420.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "18",
+     "code": "9531585",
+     "name": "MARTIN Kade",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "Result": "52.00",
+      "FIS Points": "363.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "7",
+     "code": "9531125",
+     "name": "BLACKWELL Chase",
+     "year": "1999",
+     "noc": "USA",
+     "cells": {
+      "Result": "47.00",
+      "FIS Points": "317.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "5",
+     "code": "9410071",
+     "name": "MELVILLE IVES Campbell",
+     "year": "2006",
+     "noc": "NZL",
+     "cells": {
+      "Result": "36.25",
+      "FIS Points": "280.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "8",
+     "code": "9320213",
+     "name": "LEE Chaeun",
+     "year": "2006",
+     "noc": "KOR",
+     "cells": {
+      "Result": "25.75",
+      "FIS Points": "248.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "16",
+     "code": "9531604",
+     "name": "FEDOROWYCZ Levko",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "17.25",
+      "FIS Points": "222.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "1",
+     "code": "9300752",
+     "name": "TOTSUKA Yuto",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {
+      "Result": "",
+      "FIS Points": "199.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "20",
+     "code": "9120150",
+     "name": "REN Chongshuo",
+     "year": "2008",
+     "noc": "CHN",
+     "cells": {
+      "Result": "62.00",
+      "FIS Points": "180.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "9",
+     "code": "9320235",
+     "name": "LEE Jio",
+     "year": "2008",
+     "noc": "KOR",
+     "cells": {
+      "Result": "61.00",
+      "FIS Points": "162.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "22",
+     "code": "9120162",
+     "name": "DAI Yuyang",
+     "year": "2011",
+     "noc": "CHN",
+     "cells": {
+      "Result": "59.25",
+      "FIS Points": "147.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "19",
+     "code": "9200133",
+     "name": "LECHNER Christoph",
+     "year": "2000",
+     "noc": "GER",
+     "cells": {
+      "Result": "57.00",
+      "FIS Points": "133.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "10",
+     "code": "1124985",
+     "name": "WANG Ziyang",
+     "year": "2003",
+     "noc": "CHN",
+     "cells": {
+      "Result": "56.50",
+      "FIS Points": "120.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "15",
+     "code": "9510542",
+     "name": "ZUERCHER Mischa",
+     "year": "2008",
+     "noc": "SUI",
+     "cells": {
+      "Result": "53.25",
+      "FIS Points": "108.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "29",
+     "code": "9120152",
+     "name": "MENG Ze",
+     "year": "2008",
+     "noc": "CHN",
+     "cells": {
+      "Result": "53.00",
+      "FIS Points": "97.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "21",
+     "code": "9101051",
+     "name": "GILL Liam",
+     "year": "2003",
+     "noc": "CAN",
+     "cells": {
+      "Result": "52.75",
+      "FIS Points": "86.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "13",
+     "code": "9320241",
+     "name": "KIM Geonhui",
+     "year": "2008",
+     "noc": "KOR",
+     "cells": {
+      "Result": "45.75",
+      "FIS Points": "76.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "28",
+     "code": "9120206",
+     "name": "ZHU Yichi",
+     "year": "2011",
+     "noc": "CHN",
+     "cells": {
+      "Result": "43.75",
+      "FIS Points": "66.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "25",
+     "code": "9101134",
+     "name": "VO Ryan",
+     "year": "2004",
+     "noc": "CAN",
+     "cells": {
+      "Result": "43.00",
+      "FIS Points": "56.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "24",
+     "code": "1084977",
+     "name": "TEIXEIRA Augustinho",
+     "year": "2005",
+     "noc": "BRA",
+     "cells": {
+      "Result": "42.50",
+      "FIS Points": "46.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "17",
+     "code": "9510228",
+     "name": "SCHERRER Jan",
+     "year": "1994",
+     "noc": "SUI",
+     "cells": {
+      "Result": "39.75",
+      "FIS Points": "37.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "11",
+     "code": "9530811",
+     "name": "WACHENDORFER Ryan",
+     "year": "1996",
+     "noc": "USA",
+     "cells": {
+      "Result": "30.25",
+      "FIS Points": "28.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "26",
+     "code": "1084984",
+     "name": "TEIXEIRA Joao",
+     "year": "2007",
+     "noc": "BRA",
+     "cells": {
+      "Result": "16.50",
+      "FIS Points": "18.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "3",
+     "code": "9040117",
+     "name": "JAMES Scotty",
+     "year": "1994",
+     "noc": "AUS",
+     "cells": {
+      "Result": "10.00",
+      "FIS Points": "9.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "23",
+     "code": "9510559",
+     "name": "SARAIVA Leonardo",
+     "year": "2009",
+     "noc": "SUI",
+     "cells": {
+      "Result": "4.75",
+      "FIS Points": "0.40"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-11T03:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "25540": {
    "title": "Women's Halfpipe",
@@ -1238,6 +1486,51 @@
    "round": "",
    "heat": "",
    "start_utc": "2026-12-09T03:10:00Z",
+   "rank": 21,
+   "name": "KIM Geonhui",
+   "noc": "KOR",
+   "time": "45.75",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62866",
+   "sport": "snowboard",
+   "event": "live 하프파이프",
+   "distance": "Men's Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-11T03:00:00Z",
+   "rank": 10,
+   "name": "LEE Chaeun",
+   "noc": "KOR",
+   "time": "25.75",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62866",
+   "sport": "snowboard",
+   "event": "live 하프파이프",
+   "distance": "Men's Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-11T03:00:00Z",
+   "rank": 14,
+   "name": "LEE Jio",
+   "noc": "KOR",
+   "time": "61.00",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62866",
+   "sport": "snowboard",
+   "event": "live 하프파이프",
+   "distance": "Men's Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-11T03:00:00Z",
    "rank": 21,
    "name": "KIM Geonhui",
    "noc": "KOR",
