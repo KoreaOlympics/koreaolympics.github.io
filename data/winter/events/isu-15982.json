@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "Yanhao LI",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T08:40:03.923400+00:00",
+ "checked_at": "2026-12-12T08:51:54.367530+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -318,6 +318,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Lev LAZAREV",
+     "noc": "AIN2",
+     "points": "259.64",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "87.60",
+       "tes": "48.23",
+       "pcs": "39.37",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "172.04",
+       "tes": "94.29",
+       "pcs": "77.75",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Hiro KAEWTATHIP",
      "noc": "THA",
      "points": "227.20",
@@ -333,16 +358,41 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "146.68",
        "tes": "71.99",
        "pcs": "74.69",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
+     "name": "Yanhao LI",
+     "noc": "NZL",
+     "points": "217.35",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 2,
+       "total": "85.64",
+       "tes": "47.34",
+       "pcs": "38.30",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 4,
+       "total": "131.71",
+       "tes": "59.21",
+       "pcs": "73.50",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 4,
      "name": "Habin CHOI",
      "noc": "KOR",
      "points": "209.75",
@@ -358,16 +408,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 3,
        "total": "137.03",
        "tes": "71.39",
        "pcs": "66.64",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 5,
      "name": "Daiya EBIHARA",
      "noc": "JPN",
      "points": "198.33",
@@ -383,16 +433,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 5,
        "total": "122.75",
        "tes": "55.85",
        "pcs": "67.90",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 6,
      "name": "Ean WEILER",
      "noc": "SUI",
      "points": "181.65",
@@ -408,61 +458,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 6,
        "total": "112.44",
        "tes": "47.20",
        "pcs": "66.24",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Lev LAZAREV",
-     "noc": "AIN2",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "87.60",
-       "tes": "48.23",
-       "pcs": "39.37",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Yanhao LI",
-     "noc": "NZL",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 2,
-       "total": "85.64",
-       "tes": "47.34",
-       "pcs": "38.30",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
@@ -1432,7 +1432,7 @@
    "round": "Free Skating",
    "heat": "",
    "start_utc": "2026-12-12T08:08:00.000Z",
-   "rank": 2,
+   "rank": 4,
    "name": "Habin CHOI",
    "noc": "KOR",
    "time": "209.75",

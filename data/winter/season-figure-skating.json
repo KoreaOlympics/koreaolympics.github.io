@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -752,7 +752,26 @@
     },
     {
      "title": "Junior Men",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Lev LAZAREV",
+       "noc": "AIN2",
+       "time": "259.64"
+      },
+      {
+       "rank": 2,
+       "name": "Hiro KAEWTATHIP",
+       "noc": "THA",
+       "time": "227.20"
+      },
+      {
+       "rank": 3,
+       "name": "Yanhao LI",
+       "noc": "NZL",
+       "time": "217.35"
+      }
+     ]
     },
     {
      "title": "Junior Women",
@@ -940,18 +959,18 @@
    10
   ],
   [
+   "AIN2",
+   3,
+   6,
+   1,
+   10
+  ],
+  [
    "GER",
    3,
    0,
    1,
    4
-  ],
-  [
-   "AIN2",
-   2,
-   6,
-   1,
-   9
   ],
   [
    "GBR",
@@ -1017,6 +1036,13 @@
    1
   ],
   [
+   "THA",
+   0,
+   1,
+   0,
+   1
+  ],
+  [
    "ESP",
    0,
    0,
@@ -1046,6 +1072,13 @@
   ],
   [
    "ISR",
+   0,
+   0,
+   1,
+   1
+  ],
+  [
+   "NZL",
    0,
    0,
    1,
@@ -1387,9 +1420,23 @@
   ],
   "Junior Men": [
    {
+    "name": "Lev LAZAREV",
+    "noc": "AIN2",
+    "points": 259.64,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
     "name": "Hiro KAEWTATHIP",
     "noc": "THA",
     "points": 227.2,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
+    "name": "Yanhao LI",
+    "noc": "NZL",
+    "points": 217.35,
     "event": "ISU Figure Skating Grand Prix Final 2026",
     "event_id": "isu-15982"
    },
