@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62855&seasoncode=2027",
   "raw": "4xHP"
  },
- "checked_at": "2026-12-12T04:11:32.387819+00:00",
+ "checked_at": "2026-12-12T04:23:16.129697+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-09T05:30:00Z",
@@ -729,149 +729,228 @@
   },
   "19557": {
    "title": "Women's Freeski Halfpipe",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "14",
-     "code": "2538061",
-     "name": "REITAL Kaitlyn",
-     "year": "2007",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "9",
-     "code": "2534469",
-     "name": "JACOBS Riley",
-     "year": "2003",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "10",
-     "code": "2530150",
-     "name": "CAKMAKLI Sabrina",
-     "year": "1994",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "8",
-     "code": "2537068",
-     "name": "GLAZKOVA ALEKSANDRA",
-     "year": "2006",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "16",
-     "code": "2540396",
-     "name": "LIU Qinyuan",
-     "year": "2005",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "7",
-     "code": "2540033",
-     "name": "WINTERBERGER Abby",
-     "year": "2010",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "11",
-     "code": "2535298",
-     "name": "FAULHABER Hanna",
-     "year": "2004",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "3",
-     "code": "2534659",
-     "name": "FRASER Amy",
-     "year": "1995",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "4",
-     "code": "2539314",
-     "name": "LIU Yishan",
-     "year": "2007",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "5",
-     "code": "2537238",
-     "name": "GRAY Kate",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "2",
-     "code": "2533467",
-     "name": "ZHANG Kexin",
-     "year": "2002",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
+     "rank": 1,
      "bib": "1",
      "code": "2540580",
      "name": "BROWN Indra",
      "year": "2010",
      "noc": "AUS",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "91.00",
+      "FIS Points": "800.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 2,
+     "bib": "4",
+     "code": "2539314",
+     "name": "LIU Yishan",
+     "year": "2007",
+     "noc": "CHN",
+     "cells": {
+      "Result": "86.25",
+      "FIS Points": "653.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "3",
+     "code": "2534659",
+     "name": "FRASER Amy",
+     "year": "1995",
+     "noc": "CAN",
+     "cells": {
+      "Result": "83.75",
+      "FIS Points": "535.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "2",
+     "code": "2533467",
+     "name": "ZHANG Kexin",
+     "year": "2002",
+     "noc": "CHN",
+     "cells": {
+      "Result": "82.00",
+      "FIS Points": "440.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "9",
+     "code": "2534469",
+     "name": "JACOBS Riley",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {
+      "Result": "78.25",
+      "FIS Points": "363.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "5",
+     "code": "2537238",
+     "name": "GRAY Kate",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "Result": "77.75",
+      "FIS Points": "300.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "11",
+     "code": "2535298",
+     "name": "FAULHABER Hanna",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "77.25",
+      "FIS Points": "248.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "16",
+     "code": "2540396",
+     "name": "LIU Qinyuan",
+     "year": "2005",
+     "noc": "CHN",
+     "cells": {
+      "Result": "75.25",
+      "FIS Points": "204.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "14",
+     "code": "2538061",
+     "name": "REITAL Kaitlyn",
+     "year": "2007",
+     "noc": "USA",
+     "cells": {
+      "Result": "70.00",
+      "FIS Points": "167.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "8",
+     "code": "2537068",
+     "name": "GLAZKOVA ALEKSANDRA",
+     "year": "2006",
+     "noc": "AIN",
+     "cells": {
+      "Result": "65.25",
+      "FIS Points": "135.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "10",
+     "code": "2530150",
+     "name": "CAKMAKLI Sabrina",
+     "year": "1994",
+     "noc": "GER",
+     "cells": {
+      "Result": "50.50",
+      "FIS Points": "106.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "7",
+     "code": "2540033",
+     "name": "WINTERBERGER Abby",
+     "year": "2010",
+     "noc": "USA",
+     "cells": {
+      "Result": "22.25",
+      "FIS Points": "81.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "15",
+     "code": "2539315",
+     "name": "CHEN Zihan",
+     "year": "2009",
+     "noc": "CHN",
+     "cells": {
+      "Result": "56.75",
+      "FIS Points": "59.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "17",
+     "code": "2541961",
+     "name": "LUO Youxuan",
+     "year": "2010",
+     "noc": "CHN",
+     "cells": {
+      "Result": "49.75",
+      "FIS Points": "38.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "12",
+     "code": "2535364",
+     "name": "KIM Daeun",
+     "year": "2005",
+     "noc": "KOR",
+     "cells": {
+      "Result": "42.25",
+      "FIS Points": "18.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "13",
+     "code": "2540558",
+     "name": "JEONG Yula",
+     "year": "2011",
+     "noc": "KOR",
+     "cells": {
+      "Result": "28.75",
+      "FIS Points": "0.60"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-12T03:00:00Z",
    "gender": "W",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   }
  },
  "korea": [
@@ -898,6 +977,36 @@
    "round": "",
    "heat": "",
    "start_utc": "2026-12-10T03:00:00Z",
+   "rank": 16,
+   "name": "JEONG Yula",
+   "noc": "KOR",
+   "time": "28.75",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62855",
+   "sport": "freestyle",
+   "event": "live 하프파이프",
+   "distance": "Women's Freeski Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-12T03:00:00Z",
+   "rank": 15,
+   "name": "KIM Daeun",
+   "noc": "KOR",
+   "time": "42.25",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62855",
+   "sport": "freestyle",
+   "event": "live 하프파이프",
+   "distance": "Women's Freeski Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-12T03:00:00Z",
    "rank": 16,
    "name": "JEONG Yula",
    "noc": "KOR",
