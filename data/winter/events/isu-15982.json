@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
-  "live": "HASE Minerva Fabienne / VOLODIN Nikita",
+  "state": "In Progress",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T10:32:05.069101+00:00",
+ "checked_at": "2026-12-12T10:43:52.942906+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -1272,6 +1272,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Minerva Fabienne HASE / Nikita VOLODIN",
+     "noc": "GER",
+     "points": "214.76",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "79.33",
+       "tes": "43.51",
+       "pcs": "35.82",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "135.43",
+       "tes": "64.00",
+       "pcs": "71.43",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Anastasiia METELKINA / Luka BERULAVA",
      "noc": "GEO",
      "points": "210.59",
@@ -1287,16 +1312,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "133.62",
        "tes": "64.10",
        "pcs": "69.52",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Lia PEREIRA / Trennt MICHAUD",
      "noc": "CAN",
      "points": "205.24",
@@ -1312,16 +1337,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 3,
        "total": "130.59",
        "tes": "62.77",
        "pcs": "67.82",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Annika HOCKE / Robert KUNKEL",
      "noc": "GER",
      "points": "193.34",
@@ -1337,16 +1362,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 5,
        "total": "123.79",
        "tes": "60.30",
        "pcs": "63.49",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
      "noc": "JPN",
      "points": "193.28",
@@ -1362,16 +1387,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 4,
        "total": "123.96",
        "tes": "59.03",
        "pcs": "64.93",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Alisa EFIMOVA / Misha MITROFANOV",
      "noc": "USA",
      "points": "187.45",
@@ -1387,36 +1412,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 5,
+       "rank": 6,
        "total": "118.74",
        "tes": "54.85",
        "pcs": "63.89",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Minerva Fabienne HASE / Nikita VOLODIN",
-     "noc": "GER",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "79.33",
-       "tes": "43.51",
-       "pcs": "35.82",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }

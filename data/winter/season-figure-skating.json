@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "In Progress",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -871,7 +871,26 @@
     },
     {
      "title": "Pairs",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Minerva Fabienne HASE / Nikita VOLODIN",
+       "noc": "GER",
+       "time": "214.76"
+      },
+      {
+       "rank": 2,
+       "name": "Anastasiia METELKINA / Luka BERULAVA",
+       "noc": "GEO",
+       "time": "210.59"
+      },
+      {
+       "rank": 3,
+       "name": "Lia PEREIRA / Trennt MICHAUD",
+       "noc": "CAN",
+       "time": "205.24"
+      }
+     ]
     }
    ]
   },
@@ -959,18 +978,18 @@
    10
   ],
   [
+   "GER",
+   4,
+   0,
+   1,
+   5
+  ],
+  [
    "AIN2",
    3,
    6,
    1,
    10
-  ],
-  [
-   "GER",
-   3,
-   0,
-   1,
-   4
   ],
   [
    "GBR",
@@ -982,9 +1001,9 @@
   [
    "GEO",
    1,
-   4,
+   5,
    0,
-   5
+   6
   ],
   [
    "EST",
@@ -997,8 +1016,8 @@
    "CAN",
    1,
    1,
-   0,
-   2
+   1,
+   3
   ],
   [
    "KOR",
@@ -1306,6 +1325,13 @@
    {
     "name": "Minerva Fabienne HASE / Nikita VOLODIN",
     "noc": "GER",
+    "points": 214.76,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
+    "name": "Minerva Fabienne HASE / Nikita VOLODIN",
+    "noc": "GER",
     "points": 213.08,
     "event": "ISU Figure Skating Grand Prix NHK Trophy 2026",
     "event_id": "isu-15989"
@@ -1365,13 +1391,6 @@
     "points": 197.66,
     "event": "ISU Figure Skating Grand Prix de France 2026",
     "event_id": "isu-16027"
-   },
-   {
-    "name": "Annika HOCKE / Robert KUNKEL",
-    "noc": "GER",
-    "points": 196.4,
-    "event": "ISU Figure Skating Grand Prix Finlandia Trophy 2026",
-    "event_id": "isu-15999"
    }
   ],
   "Junior Pairs": [
