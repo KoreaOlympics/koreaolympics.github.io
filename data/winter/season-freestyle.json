@@ -294,7 +294,54 @@
    "country": "USA",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62856&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Men's Freeski Slopestyle",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "FOREHAND Mac",
+       "noc": "USA",
+       "time": "80.25"
+      },
+      {
+       "rank": 2,
+       "name": "SCHJERVE Sebastian",
+       "noc": "NOR",
+       "time": "71.19"
+      },
+      {
+       "rank": 3,
+       "name": "HENDERSON Alexander",
+       "noc": "CAN",
+       "time": "70.55"
+      }
+     ]
+    },
+    {
+     "title": "Women's Freeski Slopestyle",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "WOLF Lara",
+       "noc": "AUT",
+       "time": "68.44"
+      },
+      {
+       "rank": 2,
+       "name": "STEEN Lainey Belle",
+       "noc": "USA",
+       "time": "66.77"
+      },
+      {
+       "rank": 3,
+       "name": "HAMILL Marin",
+       "noc": "USA",
+       "time": "66.00"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62792",
@@ -658,18 +705,18 @@
  ],
  "medals": [
   [
+   "USA",
+   3,
+   2,
+   3,
+   8
+  ],
+  [
    "SWE",
    3,
    0,
    1,
    4
-  ],
-  [
-   "USA",
-   2,
-   1,
-   2,
-   5
   ],
   [
    "SUI",
@@ -690,6 +737,13 @@
    1,
    1,
    1,
+   3
+  ],
+  [
+   "AUT",
+   1,
+   0,
+   2,
    3
   ],
   [
@@ -724,11 +778,18 @@
    "CAN",
    0,
    1,
-   2,
-   3
+   3,
+   4
   ],
   [
    "AIN",
+   0,
+   1,
+   1,
+   2
+  ],
+  [
+   "NOR",
    0,
    1,
    1,
@@ -746,20 +807,6 @@
    0,
    1,
    0,
-   1
-  ],
-  [
-   "AUT",
-   0,
-   0,
-   2,
-   2
-  ],
-  [
-   "NOR",
-   0,
-   0,
-   1,
    1
   ]
  ]
