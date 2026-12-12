@@ -260,7 +260,31 @@
    "country": "FIN",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62792&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Women's Moguls",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "KAUF Jaelin",
+       "noc": "USA",
+       "time": "78.42"
+      },
+      {
+       "rank": 2,
+       "name": "YANAGIMOTO Rino",
+       "noc": "JPN",
+       "time": "78.30"
+      },
+      {
+       "rank": 3,
+       "name": "MACUGA Alli",
+       "noc": "USA",
+       "time": "74.59"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62831",
@@ -565,16 +589,16 @@
  ],
  "medals": [
   [
+   "USA",
+   2,
+   1,
+   2,
+   5
+  ],
+  [
    "SUI",
    2,
    0,
-   1,
-   3
-  ],
-  [
-   "USA",
-   1,
-   1,
    1,
    3
   ],
@@ -643,6 +667,13 @@
   ],
   [
    "GER",
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   "JPN",
    0,
    1,
    0,

@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62792&seasoncode=2027",
   "raw": "2xMO"
  },
- "checked_at": "2026-12-12T11:11:03.091317+00:00",
+ "checked_at": "2026-12-12T11:22:54.006031+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-12T08:45:00Z",
@@ -32,402 +32,477 @@
  "results": {
   "19477": {
    "title": "Women's Moguls",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "20",
-     "code": "2535767",
-     "name": "GUSTAFSON Moa",
-     "year": "2003",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
+     "rank": 1,
      "bib": "3",
      "code": "2529064",
      "name": "KAUF Jaelin",
      "year": "1996",
      "noc": "USA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "78.42",
+      "FIS Points": "1000.00"
+     },
      "status": ""
     },
     {
-     "order": "3",
-     "bib": "22",
-     "code": "2537443",
-     "name": "DUAUX Marie",
-     "year": "2004",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "17",
-     "code": "2530274",
-     "name": "CABROL Camille",
-     "year": "1997",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "23",
-     "code": "2530097",
-     "name": "RAMSAUER Katharina",
-     "year": "1995",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "34",
-     "code": "2532759",
-     "name": "BERGHUIS Janneke",
-     "year": "2001",
-     "noc": "NED",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "14",
-     "code": "2534866",
-     "name": "KARIOTIS Kylie",
-     "year": "2004",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "2",
-     "code": "2534251",
-     "name": "HOGG Kasey",
-     "year": "2003",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "11",
-     "code": "2533613",
-     "name": "LINTON Jessica",
-     "year": "2001",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "15",
-     "code": "2534235",
-     "name": "MIKKELSEN Maya",
-     "year": "2003",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "19",
-     "code": "2532927",
-     "name": "BOSCO Emma",
-     "year": "2002",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "1",
-     "code": "2532270",
-     "name": "JOHNSON Tess",
-     "year": "2000",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "9",
-     "code": "2534186",
-     "name": "MACUGA Alli",
-     "year": "2003",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
-     "bib": "32",
-     "code": "2539124",
-     "name": "BOYCHUK Citrine",
-     "year": "2008",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "15",
-     "bib": "7",
-     "code": "2531156",
-     "name": "LAFFONT Perrine",
-     "year": "1998",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "16",
-     "bib": "25",
-     "code": "2539209",
-     "name": "FEKLISTOVA Yuliya",
-     "year": "2008",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "17",
-     "bib": "10",
-     "code": "2537043",
-     "name": "TAGUCHI Yuma",
-     "year": "2005",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
-     "bib": "27",
-     "code": "2538248",
-     "name": "LAROCHE Florence",
-     "year": "2005",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "19",
-     "bib": "33",
-     "code": "2540042",
-     "name": "NILSSON Nova",
-     "year": "2008",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "20",
-     "bib": "24",
-     "code": "2535327",
-     "name": "MERZ Annika",
-     "year": "2004",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "21",
-     "bib": "13",
-     "code": "2533488",
-     "name": "NAKAO Haruka",
-     "year": "2001",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "22",
-     "bib": "4",
-     "code": "2535385",
-     "name": "GORODKO Anastassiya",
-     "year": "2005",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "5",
-     "code": "2533204",
-     "name": "SCHWINGHAMMER Maia",
-     "year": "2001",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "24",
-     "bib": "28",
-     "code": "2538200",
-     "name": "CLEGG Sina",
-     "year": "2005",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "25",
-     "bib": "21",
-     "code": "2537041",
-     "name": "KAJIWARA Hisako",
-     "year": "2005",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "26",
-     "bib": "16",
-     "code": "2534864",
-     "name": "LUNDHOLM Elis",
-     "year": "2002",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "27",
-     "bib": "12",
-     "code": "2535796",
-     "name": "WILSON Charlotte",
-     "year": "2005",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
+     "rank": 2,
      "bib": "18",
      "code": "2532040",
      "name": "YANAGIMOTO Rino",
      "year": "2000",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "78.30",
+      "FIS Points": "800.00"
+     },
      "status": ""
     },
     {
-     "order": "29",
+     "rank": 3,
+     "bib": "9",
+     "code": "2534186",
+     "name": "MACUGA Alli",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {
+      "Result": "74.59",
+      "FIS Points": "600.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "7",
+     "code": "2531156",
+     "name": "LAFFONT Perrine",
+     "year": "1998",
+     "noc": "FRA",
+     "cells": {
+      "Result": "72.79",
+      "FIS Points": "500.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "4",
+     "code": "2535385",
+     "name": "GORODKO Anastassiya",
+     "year": "2005",
+     "noc": "KAZ",
+     "cells": {
+      "Result": "71.38",
+      "FIS Points": "450.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "22",
+     "code": "2537443",
+     "name": "DUAUX Marie",
+     "year": "2004",
+     "noc": "FRA",
+     "cells": {
+      "Result": "67.52",
+      "FIS Points": "400.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "1",
+     "code": "2532270",
+     "name": "JOHNSON Tess",
+     "year": "2000",
+     "noc": "USA",
+     "cells": {
+      "Result": "73.56",
+      "FIS Points": "360.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "2",
+     "code": "2534251",
+     "name": "HOGG Kasey",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {
+      "Result": "72.38",
+      "FIS Points": "320.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "12",
+     "code": "2535796",
+     "name": "WILSON Charlotte",
+     "year": "2005",
+     "noc": "AUS",
+     "cells": {
+      "Result": "72.13",
+      "FIS Points": "290.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "28",
+     "code": "2538200",
+     "name": "CLEGG Sina",
+     "year": "2005",
+     "noc": "CAN",
+     "cells": {
+      "Result": "71.83",
+      "FIS Points": "260.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "21",
+     "code": "2537041",
+     "name": "KAJIWARA Hisako",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "71.25",
+      "FIS Points": "240.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
      "bib": "8",
      "code": "2533039",
      "name": "FUJIKI Hina",
      "year": "2001",
      "noc": "JPN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "70.96",
+      "FIS Points": "220.00"
+     },
      "status": ""
     },
     {
-     "order": "30",
+     "rank": 13,
+     "bib": "10",
+     "code": "2537043",
+     "name": "TAGUCHI Yuma",
+     "year": "2005",
+     "noc": "JPN",
+     "cells": {
+      "Result": "69.61",
+      "FIS Points": "200.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
      "bib": "6",
      "code": "2529074",
      "name": "CARROLL Avital",
      "year": "1996",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "69.42",
+      "FIS Points": "180.00"
+     },
      "status": ""
     },
     {
-     "order": "31",
+     "rank": 15,
+     "bib": "5",
+     "code": "2533204",
+     "name": "SCHWINGHAMMER Maia",
+     "year": "2001",
+     "noc": "CAN",
+     "cells": {
+      "Result": "66.84",
+      "FIS Points": "160.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "17",
+     "code": "2530274",
+     "name": "CABROL Camille",
+     "year": "1997",
+     "noc": "FRA",
+     "cells": {
+      "Result": "66.41",
+      "FIS Points": "150.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "11",
+     "code": "2533613",
+     "name": "LINTON Jessica",
+     "year": "2001",
+     "noc": "CAN",
+     "cells": {
+      "Result": "63.74",
+      "FIS Points": "140.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "13",
+     "code": "2533488",
+     "name": "NAKAO Haruka",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {
+      "Result": "62.70",
+      "FIS Points": "130.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "20",
+     "code": "2535767",
+     "name": "GUSTAFSON Moa",
+     "year": "2003",
+     "noc": "SWE",
+     "cells": {
+      "Result": "60.62",
+      "FIS Points": "120.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "27",
+     "code": "2538248",
+     "name": "LAROCHE Florence",
+     "year": "2005",
+     "noc": "CAN",
+     "cells": {
+      "Result": "60.62",
+      "FIS Points": "110.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "24",
+     "code": "2535327",
+     "name": "MERZ Annika",
+     "year": "2004",
+     "noc": "GER",
+     "cells": {
+      "Result": "58.23",
+      "FIS Points": "100.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
      "bib": "26",
      "code": "2540039",
      "name": "HEDBERG Olivia",
      "year": "2009",
      "noc": "SWE",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "56.98",
+      "FIS Points": "90.00"
+     },
      "status": ""
     },
     {
-     "order": "32",
-     "bib": "31",
-     "code": "2535376",
-     "name": "BERGHUIS Laura",
+     "rank": 23,
+     "bib": "32",
+     "code": "2539124",
+     "name": "BOYCHUK Citrine",
+     "year": "2008",
+     "noc": "CAN",
+     "cells": {
+      "Result": "56.24",
+      "FIS Points": "80.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "19",
+     "code": "2532927",
+     "name": "BOSCO Emma",
+     "year": "2002",
+     "noc": "AUS",
+     "cells": {
+      "Result": "55.96",
+      "FIS Points": "70.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "33",
+     "code": "2540042",
+     "name": "NILSSON Nova",
+     "year": "2008",
+     "noc": "SWE",
+     "cells": {
+      "Result": "55.14",
+      "FIS Points": "60.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "14",
+     "code": "2534866",
+     "name": "KARIOTIS Kylie",
      "year": "2004",
-     "noc": "NED",
-     "cells": {},
-     "rank": null,
+     "noc": "USA",
+     "cells": {
+      "Result": "53.75",
+      "FIS Points": "50.00"
+     },
      "status": ""
     },
     {
-     "order": "33",
-     "bib": "30",
-     "code": "2537198",
-     "name": "LI Ruilin",
-     "year": "2006",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
+     "rank": 27,
+     "bib": "23",
+     "code": "2530097",
+     "name": "RAMSAUER Katharina",
+     "year": "1995",
+     "noc": "AUT",
+     "cells": {
+      "Result": "53.45",
+      "FIS Points": "45.00"
+     },
      "status": ""
     },
     {
-     "order": "34",
+     "rank": 28,
+     "bib": "16",
+     "code": "2534864",
+     "name": "LUNDHOLM Elis",
+     "year": "2002",
+     "noc": "SWE",
+     "cells": {
+      "Result": "53.17",
+      "FIS Points": "40.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
      "bib": "29",
      "code": "2537929",
      "name": "YUN Shin-Ee",
      "year": "2007",
      "noc": "KOR",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "51.00",
+      "FIS Points": "36.00"
+     },
      "status": ""
     },
     {
-     "order": "35",
+     "rank": 30,
+     "bib": "30",
+     "code": "2537198",
+     "name": "LI Ruilin",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "50.92",
+      "FIS Points": "32.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
      "bib": "35",
      "code": "2537261",
      "name": "HAO Liyun",
      "year": "2005",
      "noc": "CHN",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "47.79",
+      "FIS Points": "28.00"
+     },
      "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "25",
+     "code": "2539209",
+     "name": "FEKLISTOVA Yuliya",
+     "year": "2008",
+     "noc": "KAZ",
+     "cells": {
+      "Result": "47.58",
+      "FIS Points": "26.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "31",
+     "code": "2535376",
+     "name": "BERGHUIS Laura",
+     "year": "2004",
+     "noc": "NED",
+     "cells": {
+      "Result": "46.31",
+      "FIS Points": "24.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "15",
+     "code": "2534235",
+     "name": "MIKKELSEN Maya",
+     "year": "2003",
+     "noc": "CAN",
+     "cells": {
+      "Result": "12.73",
+      "FIS Points": "22.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
+     "bib": "34",
+     "code": "2532759",
+     "name": "BERGHUIS Janneke",
+     "year": "2001",
+     "noc": "NED",
+     "cells": {
+      "Result": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-12T08:45:00Z",
    "gender": "W",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results",
+    "Official results",
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "19478": {
    "title": "Men's Moguls",
@@ -1036,5 +1111,21 @@
    "status": ""
   }
  },
- "korea": []
+ "korea": [
+  {
+   "event_id": "fis-62792",
+   "sport": "freestyle",
+   "event": "live 모굴",
+   "distance": "Women's Moguls",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-12T08:45:00Z",
+   "rank": 29,
+   "name": "YUN Shin-Ee",
+   "noc": "KOR",
+   "time": "51.00",
+   "qual": "",
+   "status": ""
+  }
+ ]
 }
