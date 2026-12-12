@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "In Progress",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T09:56:25.872955+00:00",
+ "checked_at": "2026-12-12T10:08:25.908124+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -133,7 +133,7 @@
    "type": "Singles"
   },
   {
-   "start_utc": "2026-12-12T09:35:00.000Z",
+   "start_utc": "2026-12-12T09:43:00.000Z",
    "title": "Pairs",
    "round": "Free Skating",
    "event_result_id": 15746,
@@ -1272,6 +1272,56 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Annika HOCKE / Robert KUNKEL",
+     "noc": "GER",
+     "points": "193.34",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 4,
+       "total": "69.55",
+       "tes": "37.96",
+       "pcs": "31.59",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 2,
+       "total": "123.79",
+       "tes": "60.30",
+       "pcs": "63.49",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 2,
+     "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
+     "noc": "JPN",
+     "points": "193.28",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 5,
+       "total": "69.32",
+       "tes": "37.83",
+       "pcs": "31.49",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "123.96",
+       "tes": "59.03",
+       "pcs": "64.93",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 3,
      "name": "Alisa EFIMOVA / Misha MITROFANOV",
      "noc": "USA",
      "points": "187.45",
@@ -1287,7 +1337,7 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 3,
        "total": "118.74",
        "tes": "54.85",
        "pcs": "63.89",
@@ -1358,56 +1408,6 @@
        "total": "74.65",
        "tes": "40.86",
        "pcs": "33.79",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Annika HOCKE / Robert KUNKEL",
-     "noc": "GER",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 4,
-       "total": "69.55",
-       "tes": "37.96",
-       "pcs": "31.59",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Yuna NAGAOKA / Sumitada MORIGUCHI",
-     "noc": "JPN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 5,
-       "total": "69.32",
-       "tes": "37.83",
-       "pcs": "31.49",
        "status": "Finished"
       },
       "FS": {
