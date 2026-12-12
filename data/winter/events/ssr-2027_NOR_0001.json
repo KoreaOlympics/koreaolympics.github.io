@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-12T13:38:09.156892+00:00",
+ "checked_at": "2026-12-12T13:50:17.021429+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -3699,8 +3699,8 @@
   "13": {
    "title": "1000m Women",
    "start_utc": "2026-12-12T13:15:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "1,000 Meter",
    "division": "A",
    "start_list": false,
@@ -3720,6 +3720,19 @@
     },
     {
      "rank": 2,
+     "name": "Angel Daleman",
+     "noc": "NED",
+     "time": "1:14.898",
+     "behind": "0.100",
+     "lane": "I",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 3,
      "name": "Femke Kok",
      "noc": "NED",
      "time": "1:14.932",
@@ -3732,7 +3745,20 @@
      "official": true
     },
     {
-     "rank": 3,
+     "rank": 4,
+     "name": "Sofia Thorup",
+     "noc": "DEN",
+     "time": "1:16.766",
+     "behind": "1.968",
+     "lane": "I",
+     "pair": 9,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 5,
      "name": "Isabel Grevelt",
      "noc": "NED",
      "time": "1:16.835",
@@ -3745,7 +3771,7 @@
      "official": true
     },
     {
-     "rank": 4,
+     "rank": 6,
      "name": "Mei Han",
      "noc": "CHN",
      "time": "1:16.993",
@@ -3758,7 +3784,7 @@
      "official": true
     },
     {
-     "rank": 5,
+     "rank": 7,
      "name": "Vanessa Herzog",
      "noc": "AUT",
      "time": "1:17.155",
@@ -3771,7 +3797,7 @@
      "official": true
     },
     {
-     "rank": 6,
+     "rank": 8,
      "name": "Nahyun Lee",
      "noc": "KOR",
      "time": "1:17.336",
@@ -3784,7 +3810,7 @@
      "official": true
     },
     {
-     "rank": 7,
+     "rank": 9,
      "name": "Marrit Fledderus",
      "noc": "NED",
      "time": "1:17.352",
@@ -3797,7 +3823,7 @@
      "official": true
     },
     {
-     "rank": 8,
+     "rank": 10,
      "name": "Rio Yamada",
      "noc": "JPN",
      "time": "1:17.402",
@@ -3810,7 +3836,7 @@
      "official": true
     },
     {
-     "rank": 9,
+     "rank": 11,
      "name": "Karolina Bosiek",
      "noc": "POL",
      "time": "1:17.427",
@@ -3823,7 +3849,33 @@
      "official": true
     },
     {
-     "rank": 10,
+     "rank": 12,
+     "name": "Kristina Shumekova",
+     "noc": "KAZ",
+     "time": "1:17.695",
+     "behind": "2.897",
+     "lane": "O",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 13,
+     "name": "Wiktoria Dabrowska",
+     "noc": "POL",
+     "time": "1:17.888",
+     "behind": "3.090",
+     "lane": "O",
+     "pair": 9,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 14,
      "name": "Anna Ostlender",
      "noc": "GER",
      "time": "1:17.908",
@@ -3836,7 +3888,7 @@
      "official": true
     },
     {
-     "rank": 11,
+     "rank": 15,
      "name": "Chloe Hoogendoorn",
      "noc": "NED",
      "time": "1:17.948",
@@ -3849,7 +3901,7 @@
      "official": true
     },
     {
-     "rank": 12,
+     "rank": 16,
      "name": "Anna Kubo",
      "noc": "JPN",
      "time": "1:18.249",
@@ -3862,7 +3914,7 @@
      "official": true
     },
     {
-     "rank": 13,
+     "rank": 17,
      "name": "Iga Wojtasik",
      "noc": "POL",
      "time": "1:18.570",
@@ -3875,7 +3927,7 @@
      "official": true
     },
     {
-     "rank": 14,
+     "rank": 18,
      "name": "Fran Vanhoutte",
      "noc": "BEL",
      "time": "1:18.845",
@@ -3888,7 +3940,7 @@
      "official": true
     },
     {
-     "rank": 15,
+     "rank": 19,
      "name": "Chaeeun Park",
      "noc": "KOR",
      "time": "1:19.247",
@@ -3901,7 +3953,7 @@
      "official": true
     },
     {
-     "rank": 16,
+     "rank": 20,
      "name": "Meng Xu",
      "noc": "CHN",
      "time": "1:19.646",
@@ -3912,93 +3964,41 @@
      "status": 0,
      "points": null,
      "official": true
-    },
-    {
-     "rank": null,
-     "name": "Sofia Thorup",
-     "noc": "DEN",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 9,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Wiktoria Dabrowska",
-     "noc": "POL",
-     "time": "",
-     "behind": "",
-     "lane": "O",
-     "pair": 9,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Angel Daleman",
-     "noc": "NED",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Kristina Shumekova",
-     "noc": "KAZ",
-     "time": "",
-     "behind": "",
-     "lane": "O",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
     }
    ]
   },
   "14": {
    "title": "1000m Men",
    "start_utc": "2026-12-12T13:48:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "1,000 Meter",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
-     "rank": null,
+     "rank": 1,
      "name": "Zach Stoppelmoor",
      "noc": "USA",
-     "time": "",
-     "behind": "",
+     "time": "1:10.162",
+     "behind": "0.000",
      "lane": "I",
      "pair": 1,
      "medal": null,
-     "status": null,
+     "status": 0,
      "points": null,
      "official": true
     },
     {
-     "rank": null,
+     "rank": 2,
      "name": "Arthur Lebeaupin",
      "noc": "FRA",
-     "time": "",
-     "behind": "",
+     "time": "1:10.798",
+     "behind": "0.636",
      "lane": "O",
      "pair": 1,
      "medal": null,
-     "status": null,
+     "status": 0,
      "points": null,
      "official": true
     },
@@ -5001,7 +5001,7 @@
    "round": "Division A",
    "heat": "",
    "start_utc": "2026-12-12T13:15:00Z",
-   "rank": 6,
+   "rank": 8,
    "name": "Nahyun Lee",
    "noc": "KOR",
    "time": "1:17.336",
@@ -5022,7 +5022,7 @@
    "round": "Division A",
    "heat": "",
    "start_utc": "2026-12-12T13:15:00Z",
-   "rank": 15,
+   "rank": 19,
    "name": "Chaeeun Park",
    "noc": "KOR",
    "time": "1:19.247",
