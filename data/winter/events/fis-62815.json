@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62815&seasoncode=2027",
   "raw": "8xSBX"
  },
- "checked_at": "2026-12-12T10:45:16.878998+00:00",
+ "checked_at": "2026-12-12T10:57:09.622876+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10",
@@ -814,190 +814,444 @@
    "columns": [],
    "rows": [
     {
-     "order": "1",
-     "bib": "1",
-     "code": "9195128",
-     "name": "BANKES Charlotte",
-     "year": "1995",
-     "noc": "GBR",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 1"
-    },
-    {
-     "order": "1",
-     "bib": "8",
-     "code": "1159964",
-     "name": "ADAMCZYKOVA Eva",
-     "year": "1993",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 1"
-    },
-    {
-     "order": "1",
-     "bib": "9",
-     "code": "9045138",
-     "name": "CLIFT Mia",
-     "year": "2004",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 1"
-    },
-    {
-     "order": "1",
-     "bib": "16",
-     "code": "9045148",
-     "name": "WILSON Abbey",
-     "year": "2006",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 1"
-    },
-    {
-     "order": "2",
-     "bib": "4",
-     "code": "9195292",
-     "name": "CASTA Lea",
-     "year": "2006",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 2"
-    },
-    {
-     "order": "2",
-     "bib": "5",
-     "code": "9195214",
-     "name": "NIRANI-PEREIRA Julia",
-     "year": "2001",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 2"
-    },
-    {
-     "order": "2",
-     "bib": "20",
-     "code": "9295223",
-     "name": "FRANCESIA-BOIRAI Lisa",
-     "year": "2008",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 2"
-    },
-    {
-     "order": "2",
-     "bib": "21",
-     "code": "9155130",
-     "name": "HRUSOVA Karolina",
-     "year": "2007",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 2"
-    },
-    {
-     "order": "3",
-     "bib": "3",
-     "code": "9195073",
-     "name": "TRESPEUCH Chloe",
-     "year": "1994",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 3"
-    },
-    {
-     "order": "3",
-     "bib": "6",
-     "code": "9515180",
-     "name": "SIEGENTHALER Sina",
-     "year": "2000",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 3"
-    },
-    {
-     "order": "3",
-     "bib": "19",
-     "code": "9295181",
-     "name": "GROBLECHNER Sofia",
-     "year": "2003",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 3"
-    },
-    {
-     "order": "3",
-     "bib": "28",
-     "code": "9195298",
-     "name": "CAIOLO SERRA Fiona",
-     "year": "2008",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 3"
-    },
-    {
-     "order": "4",
+     "rank": 1,
      "bib": "2",
      "code": "9045131",
      "name": "BAFF Josie",
      "year": "2003",
      "noc": "AUS",
      "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 4"
+     "status": ""
     },
     {
-     "order": "4",
-     "bib": "7",
-     "code": "9295086",
-     "name": "MOIOLI Michela",
-     "year": "1995",
-     "noc": "ITA",
+     "rank": 2,
+     "bib": "4",
+     "code": "9195292",
+     "name": "CASTA Lea",
+     "year": "2006",
+     "noc": "FRA",
      "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 4"
+     "status": ""
     },
     {
-     "order": "4",
+     "rank": 3,
+     "bib": "28",
+     "code": "9195298",
+     "name": "CAIOLO SERRA Fiona",
+     "year": "2008",
+     "noc": "FRA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "5",
+     "code": "9195214",
+     "name": "NIRANI-PEREIRA Julia",
+     "year": "2001",
+     "noc": "FRA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "1",
+     "code": "9195128",
+     "name": "BANKES Charlotte",
+     "year": "1995",
+     "noc": "GBR",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "8",
+     "code": "1159964",
+     "name": "ADAMCZYKOVA Eva",
+     "year": "1993",
+     "noc": "CZE",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 7,
      "bib": "10",
      "code": "9195195",
      "name": "PETIT LENOIR Manon",
      "year": "1998",
      "noc": "FRA",
      "cells": {},
-     "rank": null,
-     "status": "1/4 Final - Heat 4"
+     "status": ""
     },
     {
-     "order": "4",
+     "rank": 8,
+     "bib": "19",
+     "code": "9295181",
+     "name": "GROBLECHNER Sofia",
+     "year": "2003",
+     "noc": "ITA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "3",
+     "code": "9195073",
+     "name": "TRESPEUCH Chloe",
+     "year": "1994",
+     "noc": "FRA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "7",
+     "code": "9295086",
+     "name": "MOIOLI Michela",
+     "year": "1995",
+     "noc": "ITA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "9",
+     "code": "9045138",
+     "name": "CLIFT Mia",
+     "year": "2004",
+     "noc": "AUS",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "20",
+     "code": "9295223",
+     "name": "FRANCESIA-BOIRAI Lisa",
+     "year": "2008",
+     "noc": "ITA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 13,
      "bib": "15",
      "code": "9195291",
      "name": "IAFRATE DANIELSSON Maja-Li",
      "year": "2006",
      "noc": "FRA",
      "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "16",
+     "code": "9045148",
+     "name": "WILSON Abbey",
+     "year": "2006",
+     "noc": "AUS",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "21",
+     "code": "9155130",
+     "name": "HRUSOVA Karolina",
+     "year": "2007",
+     "noc": "CZE",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "6",
+     "code": "9515180",
+     "name": "SIEGENTHALER Sina",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "11",
+     "code": "9515240",
+     "name": "WIEDMER Noemie",
+     "year": "2007",
+     "noc": "SUI",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "13",
+     "code": "9205070",
+     "name": "FISCHER Jana",
+     "year": "1999",
+     "noc": "GER",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "14",
+     "code": "9535660",
+     "name": "SCHNORRBUSCH Brianna",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "17",
+     "code": "9105226",
+     "name": "MCMANIMAN Audrey",
+     "year": "1995",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "18",
+     "code": "9515203",
+     "name": "DOERIG Anouk",
+     "year": "2002",
+     "noc": "SUI",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "23",
+     "code": "9105295",
+     "name": "ODINE Meryeta",
+     "year": "1997",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "25",
+     "code": "7310636",
+     "name": "JACOBELLIS Lindsey",
+     "year": "1985",
+     "noc": "USA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "29",
+     "code": "9485208",
+     "name": "PAUL Kristina",
+     "year": "1998",
+     "noc": "AIN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "12",
+     "code": "9535475",
+     "name": "GASKILL Stacy",
+     "year": "2000",
+     "noc": "USA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "22",
+     "code": "9195257",
+     "name": "COLOMBIER Zoe",
+     "year": "2004",
+     "noc": "FRA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "24",
+     "code": "9535108",
+     "name": "THELEN Faye",
+     "year": "1992",
+     "noc": "USA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "27",
+     "code": "9105444",
+     "name": "JUSTINEN Kennedy",
+     "year": "1996",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "30",
+     "code": "9105519",
+     "name": "TURKINGTON Hannah",
+     "year": "2007",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "33",
+     "code": "9485181",
+     "name": "PARSHINA Alexandra",
+     "year": "1995",
+     "noc": "AIN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "39",
+     "code": "9305560",
+     "name": "ITO Renka",
+     "year": "2009",
+     "noc": "JPN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "43",
+     "code": "1399920",
+     "name": "TEDER Mai Brit",
+     "year": "2007",
+     "noc": "EST",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "32",
+     "code": "1469965",
+     "name": "MANDEL Kata",
+     "year": "2006",
+     "noc": "ROU",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "34",
+     "code": "9515241",
+     "name": "GUBSER Nuria",
+     "year": "2007",
+     "noc": "SUI",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "36",
+     "code": "9195334",
+     "name": "BENETON Candice",
+     "year": "2009",
+     "noc": "FRA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "38",
+     "code": "1469964",
+     "name": "BARTALIS Henrietta",
+     "year": "2004",
+     "noc": "ROU",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "40",
+     "code": "9105563",
+     "name": "SCHONBECK Anne-Sophie",
+     "year": "2007",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "42",
+     "code": "9295232",
+     "name": "BOSIA Chiara",
+     "year": "2007",
+     "noc": "ITA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "26",
+     "code": "9125114",
+     "name": "Yongqinglamu",
+     "year": "2004",
+     "noc": "CHN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "31",
+     "code": "9535526",
+     "name": "LOCHTE-BONO Madeline",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "37",
+     "code": "9105552",
+     "name": "SAVARD-FERGUSON Rose",
+     "year": "2006",
+     "noc": "CAN",
+     "cells": {},
+     "status": ""
+    },
+    {
+     "rank": 42,
+     "bib": "41",
+     "code": "1709951",
+     "name": "PITONAKOVA Katarina",
+     "year": "2003",
+     "noc": "SVK",
+     "cells": {},
+     "status": ""
+    },
+    {
      "rank": null,
-     "status": "1/4 Final - Heat 4"
+     "bib": "35",
+     "code": "9195325",
+     "name": "BIERMANS Emmy",
+     "year": "2008",
+     "noc": "FRA",
+     "cells": {},
+     "status": "Did not start"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-12T08:30:00Z",
    "gender": "W",
    "live": false,
    "runs": [
-    "In progress"
+    "Unofficial result"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "25489": {
    "title": "Women's Snowboard Cross Qualification",
