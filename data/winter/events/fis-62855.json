@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62855&seasoncode=2027",
   "raw": "4xHP"
  },
- "checked_at": "2026-12-12T04:46:41.138736+00:00",
+ "checked_at": "2026-12-12T04:58:27.002150+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-09T05:30:00Z",
@@ -583,149 +583,397 @@
   },
   "19702": {
    "title": "Men's Freeski Halfpipe",
-   "columns": [],
+   "columns": [
+    "Result",
+    "FIS Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "10",
-     "code": "2534513",
-     "name": "FEINBERG Tristan",
-     "year": "2003",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "12",
-     "code": "2535431",
-     "name": "MCCARTHY Cael",
-     "year": "2005",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "6",
-     "code": "2529721",
-     "name": "MACKAY Brendan",
-     "year": "1997",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "14",
-     "code": "2539003",
-     "name": "SWEDENBORG Alexander",
-     "year": "2009",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "2",
-     "code": "2538195",
-     "name": "HARROLD Luke",
-     "year": "2008",
-     "noc": "NZL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "11",
-     "code": "2529024",
-     "name": "BLUNCK Aaron",
-     "year": "1996",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "9",
-     "code": "2535485",
-     "name": "GEISER Nick",
-     "year": "2004",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "5",
-     "code": "2533122",
-     "name": "SALLINEN Jon",
-     "year": "2000",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "3",
-     "code": "2529040",
-     "name": "GOEPPER Nick",
-     "year": "1994",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "4",
-     "code": "2531269",
-     "name": "HESS Hunter",
-     "year": "1998",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "7",
-     "code": "2535183",
-     "name": "LABAUGH Matthew",
-     "year": "2004",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
+     "rank": 1,
      "bib": "1",
      "code": "2535838",
      "name": "MELVILLE IVES Finley",
      "year": "2006",
      "noc": "NZL",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "92.75",
+      "FIS Points": "1000.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 2,
+     "bib": "7",
+     "code": "2535183",
+     "name": "LABAUGH Matthew",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "89.75",
+      "FIS Points": "825.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "4",
+     "code": "2531269",
+     "name": "HESS Hunter",
+     "year": "1998",
+     "noc": "USA",
+     "cells": {
+      "Result": "88.00",
+      "FIS Points": "687.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "11",
+     "code": "2529024",
+     "name": "BLUNCK Aaron",
+     "year": "1996",
+     "noc": "USA",
+     "cells": {
+      "Result": "86.75",
+      "FIS Points": "577.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "2",
+     "code": "2538195",
+     "name": "HARROLD Luke",
+     "year": "2008",
+     "noc": "NZL",
+     "cells": {
+      "Result": "85.25",
+      "FIS Points": "490.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "3",
+     "code": "2529040",
+     "name": "GOEPPER Nick",
+     "year": "1994",
+     "noc": "USA",
+     "cells": {
+      "Result": "83.75",
+      "FIS Points": "420.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "9",
+     "code": "2535485",
+     "name": "GEISER Nick",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "82.00",
+      "FIS Points": "363.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "14",
+     "code": "2539003",
+     "name": "SWEDENBORG Alexander",
+     "year": "2009",
+     "noc": "USA",
+     "cells": {
+      "Result": "80.00",
+      "FIS Points": "317.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "10",
+     "code": "2534513",
+     "name": "FEINBERG Tristan",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {
+      "Result": "72.25",
+      "FIS Points": "280.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "12",
+     "code": "2535431",
+     "name": "MCCARTHY Cael",
+     "year": "2005",
+     "noc": "USA",
+     "cells": {
+      "Result": "59.50",
+      "FIS Points": "248.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "6",
+     "code": "2529721",
+     "name": "MACKAY Brendan",
+     "year": "1997",
+     "noc": "CAN",
+     "cells": {
+      "Result": "55.00",
+      "FIS Points": "222.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "5",
+     "code": "2533122",
+     "name": "SALLINEN Jon",
+     "year": "2000",
+     "noc": "FIN",
+     "cells": {
+      "Result": "31.00",
+      "FIS Points": "199.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "16",
+     "code": "2534929",
+     "name": "LEGNAVSKY Gustav",
+     "year": "2005",
+     "noc": "NZL",
+     "cells": {
+      "Result": "67.25",
+      "FIS Points": "180.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "19",
+     "code": "2539047",
+     "name": "BREEN Cooper",
+     "year": "2009",
+     "noc": "NZL",
+     "cells": {
+      "Result": "66.25",
+      "FIS Points": "162.90"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "18",
+     "code": "2535014",
+     "name": "MORRIS Kai",
+     "year": "2004",
+     "noc": "USA",
+     "cells": {
+      "Result": "59.50",
+      "FIS Points": "147.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "24",
+     "code": "2532425",
+     "name": "BAUMGARTNER Sam",
+     "year": "1997",
+     "noc": "AUT",
+     "cells": {
+      "Result": "57.00",
+      "FIS Points": "133.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "13",
+     "code": "2538454",
+     "name": "MAYTIN Hunter",
+     "year": "2008",
+     "noc": "USA",
+     "cells": {
+      "Result": "55.00",
+      "FIS Points": "120.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "27",
+     "code": "2537724",
+     "name": "IVANOV Vladimir",
+     "year": "2007",
+     "noc": "AIN",
+     "cells": {
+      "Result": "53.50",
+      "FIS Points": "108.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "17",
+     "code": "2538311",
+     "name": "RICHARDS Liam",
+     "year": "2008",
+     "noc": "GBR",
+     "cells": {
+      "Result": "52.00",
+      "FIS Points": "97.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "26",
+     "code": "2539415",
+     "name": "SAKA Kazuma",
+     "year": "2008",
+     "noc": "JPN",
+     "cells": {
+      "Result": "46.75",
+      "FIS Points": "86.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "28",
+     "code": "2538931",
+     "name": "SHIN Dongho",
+     "year": "2009",
+     "noc": "KOR",
+     "cells": {
+      "Result": "46.25",
+      "FIS Points": "76.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "15",
+     "code": "2538110",
+     "name": "WISCHMEYER Evan",
+     "year": "2007",
+     "noc": "USA",
+     "cells": {
+      "Result": "45.00",
+      "FIS Points": "66.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "21",
+     "code": "2539126",
+     "name": "BARR Quincy",
+     "year": "2006",
+     "noc": "CAN",
+     "cells": {
+      "Result": "43.75",
+      "FIS Points": "56.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "25",
+     "code": "2535523",
+     "name": "YANG Kaiyue",
+     "year": "2004",
+     "noc": "CHN",
+     "cells": {
+      "Result": "40.50",
+      "FIS Points": "46.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "23",
+     "code": "2534976",
+     "name": "KAHNERT Steven",
+     "year": "2003",
+     "noc": "CAN",
+     "cells": {
+      "Result": "38.00",
+      "FIS Points": "37.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "22",
+     "code": "2538418",
+     "name": "SU Shuaibing",
+     "year": "2006",
+     "noc": "CHN",
+     "cells": {
+      "Result": "36.75",
+      "FIS Points": "28.00"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "30",
+     "code": "2535105",
+     "name": "HE Wei",
+     "year": "2004",
+     "noc": "CHN",
+     "cells": {
+      "Result": "34.25",
+      "FIS Points": "18.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "20",
+     "code": "2538296",
+     "name": "WINTERBERGER Mack",
+     "year": "2008",
+     "noc": "USA",
+     "cells": {
+      "Result": "31.25",
+      "FIS Points": "9.50"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "8",
+     "code": "2531470",
+     "name": "MARINEAU Dylan",
+     "year": "1998",
+     "noc": "CAN",
+     "cells": {
+      "Result": "14.50",
+      "FIS Points": "0.40"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-12T03:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Completed"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "19557": {
    "title": "Women's Freeski Halfpipe",
@@ -981,6 +1229,21 @@
    "name": "JEONG Yula",
    "noc": "KOR",
    "time": "28.75",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62855",
+   "sport": "freestyle",
+   "event": "live 하프파이프",
+   "distance": "Men's Freeski Halfpipe",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-12T03:00:00Z",
+   "rank": 21,
+   "name": "SHIN Dongho",
+   "noc": "KOR",
+   "time": "46.25",
    "qual": "",
    "status": ""
   },
