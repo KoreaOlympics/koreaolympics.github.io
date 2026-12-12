@@ -15,10 +15,10 @@
   "city": "Chongqing",
   "country": "CHN",
   "state": "Live",
-  "live": "",
+  "live": "Yanhao LI",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T08:28:12.655436+00:00",
+ "checked_at": "2026-12-12T08:40:03.923400+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -125,7 +125,7 @@
    "type": "Couples"
   },
   {
-   "start_utc": "2026-12-12T08:00:00.000Z",
+   "start_utc": "2026-12-12T08:08:00.000Z",
    "title": "Junior Men",
    "round": "Free Skating",
    "event_result_id": 15750,
@@ -318,6 +318,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Hiro KAEWTATHIP",
+     "noc": "THA",
+     "points": "227.20",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 3,
+       "total": "80.52",
+       "tes": "44.38",
+       "pcs": "36.14",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "146.68",
+       "tes": "71.99",
+       "pcs": "74.69",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Habin CHOI",
      "noc": "KOR",
      "points": "209.75",
@@ -333,7 +358,7 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "137.03",
        "tes": "71.39",
        "pcs": "66.64",
@@ -342,7 +367,32 @@
      }
     },
     {
-     "rank": 2,
+     "rank": 3,
+     "name": "Daiya EBIHARA",
+     "noc": "JPN",
+     "points": "198.33",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 4,
+       "total": "75.58",
+       "tes": "40.39",
+       "pcs": "35.19",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 3,
+       "total": "122.75",
+       "tes": "55.85",
+       "pcs": "67.90",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 4,
      "name": "Ean WEILER",
      "noc": "SUI",
      "points": "181.65",
@@ -358,7 +408,7 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 4,
        "total": "112.44",
        "tes": "47.20",
        "pcs": "66.24",
@@ -404,56 +454,6 @@
        "total": "85.64",
        "tes": "47.34",
        "pcs": "38.30",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Hiro KAEWTATHIP",
-     "noc": "THA",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 3,
-       "total": "80.52",
-       "tes": "44.38",
-       "pcs": "36.14",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Daiya EBIHARA",
-     "noc": "JPN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 4,
-       "total": "75.58",
-       "tes": "40.39",
-       "pcs": "35.19",
        "status": "Finished"
       },
       "FS": {
@@ -1431,8 +1431,8 @@
    "distance": "Junior Men",
    "round": "Free Skating",
    "heat": "",
-   "start_utc": "2026-12-12T08:00:00.000Z",
-   "rank": 1,
+   "start_utc": "2026-12-12T08:08:00.000Z",
+   "rank": 2,
    "name": "Habin CHOI",
    "noc": "KOR",
    "time": "209.75",
