@@ -15,10 +15,10 @@
   "city": "Chongqing",
   "country": "CHN",
   "state": "Live",
-  "live": "Habin CHOI",
+  "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T08:16:22.266760+00:00",
+ "checked_at": "2026-12-12T08:28:12.655436+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -318,6 +318,31 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Habin CHOI",
+     "noc": "KOR",
+     "points": "209.75",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 5,
+       "total": "72.72",
+       "tes": "39.25",
+       "pcs": "34.47",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "137.03",
+       "tes": "71.39",
+       "pcs": "66.64",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": 2,
      "name": "Ean WEILER",
      "noc": "SUI",
      "points": "181.65",
@@ -333,7 +358,7 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 2,
        "total": "112.44",
        "tes": "47.20",
        "pcs": "66.24",
@@ -429,31 +454,6 @@
        "total": "75.58",
        "tes": "40.39",
        "pcs": "35.19",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Habin CHOI",
-     "noc": "KOR",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 5,
-       "total": "72.72",
-       "tes": "39.25",
-       "pcs": "34.47",
        "status": "Finished"
       },
       "FS": {
@@ -1429,18 +1429,18 @@
    "sport": "figure-skating",
    "event": "ISU Figure Skating Grand Prix Final 2026",
    "distance": "Junior Men",
-   "round": "Short Program",
+   "round": "Free Skating",
    "heat": "",
    "start_utc": "2026-12-12T08:00:00.000Z",
-   "rank": 5,
+   "rank": 1,
    "name": "Habin CHOI",
    "noc": "KOR",
-   "time": "72.72",
+   "time": "209.75",
    "qual": "",
    "status": "",
    "segments": {
     "SP": "72.72",
-    "FS": ""
+    "FS": "137.03"
    }
   }
  ]
