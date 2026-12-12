@@ -724,7 +724,7 @@
    "end": "2026-12-12",
    "city": "Chongqing",
    "country": "CHN",
-   "state": "Live",
+   "state": "Finished",
    "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/",
    "podiums": [
     {
@@ -821,7 +821,26 @@
     },
     {
      "title": "Women",
-     "podium": null
+     "podium": [
+      {
+       "rank": 1,
+       "name": "Mao SHIMADA",
+       "noc": "JPN",
+       "time": "247.42"
+      },
+      {
+       "rank": 2,
+       "name": "Ami NAKAI",
+       "noc": "JPN",
+       "time": "234.41"
+      },
+      {
+       "rank": 3,
+       "name": "Mone CHIBA",
+       "noc": "JPN",
+       "time": "224.40"
+      }
+     ]
     },
     {
      "title": "Junior Ice Dance",
@@ -958,10 +977,10 @@
  "medals": [
   [
    "JPN",
+   7,
    6,
    5,
-   4,
-   15
+   18
   ],
   [
    "USA",
@@ -1179,6 +1198,13 @@
   ],
   "Women": [
    {
+    "name": "Mao SHIMADA",
+    "noc": "JPN",
+    "points": 247.42,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
+   },
+   {
     "name": "Ami NAKAI",
     "noc": "JPN",
     "points": 236.81,
@@ -1191,6 +1217,13 @@
     "points": 235.44,
     "event": "ISU Figure Skating Grand Prix Skate Canada International 2026",
     "event_id": "isu-16020"
+   },
+   {
+    "name": "Ami NAKAI",
+    "noc": "JPN",
+    "points": 234.41,
+    "event": "ISU Figure Skating Grand Prix Final 2026",
+    "event_id": "isu-15982"
    },
    {
     "name": "Mao SHIMADA",
@@ -1233,20 +1266,6 @@
     "points": 220.84,
     "event": "ISU Figure Skating Grand Prix NHK Trophy 2026",
     "event_id": "isu-15989"
-   },
-   {
-    "name": "Ami NAKAI",
-    "noc": "JPN",
-    "points": 219.74,
-    "event": "ISU Figure Skating Grand Prix de France 2026",
-    "event_id": "isu-16027"
-   },
-   {
-    "name": "Niina PETROKINA",
-    "noc": "EST",
-    "points": 214.84,
-    "event": "ISU Figure Skating Grand Prix Final 2026",
-    "event_id": "isu-15982"
    }
   ],
   "Men": [

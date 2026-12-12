@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "Live",
+  "state": "Finished",
   "live": "",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T12:11:38.288990+00:00",
+ "checked_at": "2026-12-12T12:23:29.030455+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -795,6 +795,56 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Mao SHIMADA",
+     "noc": "JPN",
+     "points": "247.42",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 1,
+       "total": "85.11",
+       "tes": "50.87",
+       "pcs": "34.24",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "162.31",
+       "tes": "91.71",
+       "pcs": "70.60",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 2,
+     "name": "Ami NAKAI",
+     "noc": "JPN",
+     "points": "234.41",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 2,
+       "total": "82.02",
+       "tes": "47.63",
+       "pcs": "34.39",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 2,
+       "total": "152.39",
+       "tes": "82.38",
+       "pcs": "70.01",
+       "status": "Finished"
+      }
+     }
+    },
+    {
+     "rank": 3,
      "name": "Mone CHIBA",
      "noc": "JPN",
      "points": "224.40",
@@ -810,16 +860,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 1,
+       "rank": 3,
        "total": "147.91",
        "tes": "76.56",
        "pcs": "71.35",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": 4,
      "name": "Niina PETROKINA",
      "noc": "EST",
      "points": "214.84",
@@ -835,16 +885,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 2,
+       "rank": 4,
        "total": "140.10",
        "tes": "71.23",
        "pcs": "68.87",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": 5,
      "name": "Alexandra IGNATOVA",
      "noc": "AIN2",
      "points": "211.84",
@@ -860,16 +910,16 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 3,
+       "rank": 5,
        "total": "136.46",
        "tes": "73.11",
        "pcs": "64.35",
-       "status": "Running"
+       "status": "Finished"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": 6,
      "name": "Anastasiia GUBANOVA",
      "noc": "GEO",
      "points": "192.62",
@@ -885,61 +935,11 @@
       },
       "FS": {
        "name": "Free Skating",
-       "rank": 4,
+       "rank": 6,
        "total": "130.33",
        "tes": "65.40",
        "pcs": "64.93",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Mao SHIMADA",
-     "noc": "JPN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 1,
-       "total": "85.11",
-       "tes": "50.87",
-       "pcs": "34.24",
        "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
-      }
-     }
-    },
-    {
-     "rank": null,
-     "name": "Ami NAKAI",
-     "noc": "JPN",
-     "points": "",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 2,
-       "total": "82.02",
-       "tes": "47.63",
-       "pcs": "34.39",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Running"
       }
      }
     }
