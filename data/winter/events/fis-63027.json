@@ -17,7 +17,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027",
   "raw": "6xIND TE"
  },
- "checked_at": "2026-12-12T10:08:57.511161+00:00",
+ "checked_at": "2026-12-12T10:20:49.169372+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T10:45:00Z",
@@ -41,7 +41,7 @@
   },
   {
    "start_utc": "2026-12-12T14:40:00Z",
-   "title": "Individual Large Hill",
+   "title": "Men's Individual Large Hill",
    "round": ""
   },
   {
@@ -908,721 +908,1111 @@
   },
   "7809": {
    "title": "Men's Individual Large Hill Qualification",
-   "columns": [],
+   "columns": [
+    "1R Distance",
+    "1R Points",
+    "1R Round Rank",
+    "Tot. Points",
+    "Diff. Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "64",
-     "code": "8014",
-     "name": "",
-     "year": "2003",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "63",
-     "code": "2025",
-     "name": "CHOI Heung Chul",
-     "year": "1981",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "62",
-     "code": "8572",
-     "name": "GARTNER Maximilian",
-     "year": "2007",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "61",
-     "code": "219683",
-     "name": "NAZARENKO Svyatoslav",
-     "year": "2004",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "60",
-     "code": "220307",
-     "name": "",
-     "year": "2008",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "59",
-     "code": "7155",
-     "name": "ROTH Luca",
-     "year": "2000",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "58",
-     "code": "7524",
-     "name": "",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "57",
-     "code": "7586",
-     "name": "TURSUNZHANOV Nurshat",
-     "year": "2003",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "56",
-     "code": "8252",
-     "name": "",
-     "year": "2004",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "55",
-     "code": "6758",
-     "name": "INSAM Alex",
-     "year": "1997",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "54",
-     "code": "8289",
-     "name": "JONIAK Klemens",
-     "year": "2005",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "53",
-     "code": "6552",
-     "name": "HOFFMANN Felix",
-     "year": "1997",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "52",
-     "code": "8612",
-     "name": "",
-     "year": "2007",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
-     "bib": "51",
-     "code": "220096",
-     "name": "",
-     "year": "2006",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "15",
-     "bib": "50",
-     "code": "7333",
-     "name": "BRESADOLA Giovanni",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "16",
-     "bib": "49",
-     "code": "7873",
-     "name": "VALTO Kasperi",
-     "year": "2003",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "17",
-     "bib": "48",
-     "code": "8013",
-     "name": "MILESI Enzo",
-     "year": "2003",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
-     "bib": "47",
-     "code": "7230",
-     "name": "MARUSIAK Yevhen",
-     "year": "2000",
-     "noc": "UKR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "19",
-     "bib": "46",
-     "code": "220199",
-     "name": "VANWIEREN Tarik",
-     "year": "2007",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "20",
-     "bib": "45",
-     "code": "5567",
-     "name": "GEIGER Karl",
-     "year": "1993",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "21",
-     "bib": "44",
-     "code": "7354",
-     "name": "NOUSIAINEN Eetu",
-     "year": "1997",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "22",
-     "bib": "43",
-     "code": "8309",
-     "name": "KESSELI Juri",
-     "year": "2005",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "42",
-     "code": "8533",
-     "name": "NAKAMURA Yuto",
-     "year": "1997",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "24",
-     "bib": "41",
-     "code": "5494",
-     "name": "ZNISZCZOL Aleksander",
-     "year": "1994",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "25",
-     "bib": "40",
-     "code": "6912",
-     "name": "",
-     "year": "1999",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "26",
-     "bib": "39",
-     "code": "8546",
-     "name": "VAGUL Kaimar",
-     "year": "2007",
-     "noc": "EST",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "27",
-     "bib": "38",
-     "code": "6235",
-     "name": "PEIER Killian",
-     "year": "1995",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
-     "bib": "37",
-     "code": "6151",
-     "name": "SATO Yukiya",
-     "year": "1995",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "36",
-     "code": "7537",
-     "name": "OBLAK Rok",
-     "year": "2001",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "30",
-     "bib": "35",
-     "code": "6100",
-     "name": "",
-     "year": "1995",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "31",
-     "bib": "34",
-     "code": "219795",
-     "name": "COLBY Jason",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "32",
-     "bib": "33",
-     "code": "6671",
-     "name": "BICKNER Kevin",
-     "year": "1996",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "33",
-     "bib": "32",
-     "code": "7888",
-     "name": "",
-     "year": "2004",
-     "noc": "KAZ",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "34",
-     "bib": "31",
-     "code": "5168",
-     "name": "",
-     "year": "1993",
-     "noc": "BUL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "35",
-     "bib": "30",
-     "code": "6987",
-     "name": "WASEK Pawel",
-     "year": "1999",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "36",
-     "bib": "29",
-     "code": "4801",
-     "name": "KOUDELKA Roman",
-     "year": "1989",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "37",
-     "bib": "28",
-     "code": "220183",
-     "name": "FRANTZ Tate",
-     "year": "2005",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "38",
-     "bib": "27",
-     "code": "7349",
-     "name": "RAIMUND Philipp",
-     "year": "2000",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "39",
-     "bib": "26",
-     "code": "7147",
-     "name": "ZAJC Timi",
-     "year": "2000",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "40",
-     "bib": "25",
-     "code": "6696",
-     "name": "WELLINGER Andreas",
-     "year": "1995",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "41",
-     "bib": "24",
-     "code": "220341",
-     "name": "",
-     "year": "2008",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "42",
-     "bib": "23",
-     "code": "5497",
-     "name": "KRAFT Stefan",
-     "year": "1993",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "43",
-     "bib": "22",
-     "code": "7856",
-     "name": "FOUBERT Valentin",
-     "year": "2002",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "44",
-     "bib": "21",
-     "code": "6996",
-     "name": "",
-     "year": "1995",
-     "noc": "FIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "45",
-     "bib": "20",
-     "code": "7657",
-     "name": "IMHOF Remo",
-     "year": "2003",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "46",
-     "bib": "19",
-     "code": "2171",
-     "name": "PASCHKE Pius",
-     "year": "1990",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "47",
-     "bib": "18",
-     "code": "6918",
-     "name": "AIGRO Artti",
-     "year": "1999",
-     "noc": "EST",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "48",
-     "bib": "17",
-     "code": "6392",
-     "name": "NAKAMURA Naoki",
-     "year": "1996",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "49",
-     "bib": "16",
-     "code": "8585",
-     "name": "TOMASIAK Kacper",
-     "year": "2007",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "50",
-     "bib": "15",
-     "code": "5435",
-     "name": "DESCHWANDEN Gregor",
-     "year": "1991",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "51",
-     "bib": "14",
-     "code": "6288",
-     "name": "",
-     "year": "1996",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "52",
-     "bib": "13",
-     "code": "5518",
-     "name": "AIGNER Clemens",
-     "year": "1993",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "53",
-     "bib": "12",
-     "code": "7395",
-     "name": "TSCHOFENIG Daniel",
-     "year": "2002",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "54",
-     "bib": "11",
-     "code": "6999",
-     "name": "HAUSWIRTH Sandro",
-     "year": "2000",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "55",
-     "bib": "10",
-     "code": "6880",
-     "name": "GRANERUD Halvor Egner",
-     "year": "1996",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "56",
-     "bib": "9",
-     "code": "7305",
-     "name": "NIKAIDO Ren",
-     "year": "2001",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "57",
+     "rank": 1,
      "bib": "8",
      "code": "6734",
      "name": "LINDVIK Marius",
      "year": "1998",
      "noc": "NOR",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "1R": "1",
+      "1R Distance": "142.5",
+      "1R Points": "150.5",
+      "1R Round Rank": "1",
+      "Tot. Points": "150.5",
+      "Diff. Points": ""
+     },
      "status": ""
     },
     {
-     "order": "58",
-     "bib": "7",
-     "code": "219702",
-     "name": "LANGMO Isak Andreas",
-     "year": "2004",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "59",
-     "bib": "6",
-     "code": "6437",
-     "name": "LANISEK Anze",
-     "year": "1996",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "60",
-     "bib": "5",
-     "code": "8021",
-     "name": "SUNDAL Kristoffer Eriksen",
-     "year": "2001",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "61",
-     "bib": "4",
-     "code": "7617",
-     "name": "ZIMMERMANN Raffael",
-     "year": "2003",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "62",
-     "bib": "3",
-     "code": "7763",
-     "name": "ORTNER Maximilian",
-     "year": "2002",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "63",
-     "bib": "2",
-     "code": "7450",
-     "name": "HOERL Jan",
-     "year": "1998",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "64",
+     "rank": 2,
      "bib": "1",
      "code": "8281",
      "name": "EMBACHER Stephan",
      "year": "2006",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "1R": "1",
+      "1R Distance": "134.5",
+      "1R Points": "146.9",
+      "1R Round Rank": "2",
+      "Tot. Points": "146.9",
+      "Diff. Points": "-3.6"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "9",
+     "code": "7305",
+     "name": "NIKAIDO Ren",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "138.5",
+      "1R Points": "144.1",
+      "1R Round Rank": "3",
+      "Tot. Points": "144.1",
+      "Diff. Points": "-6.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "3",
+     "code": "7763",
+     "name": "ORTNER Maximilian",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "136.0",
+      "1R Points": "141.0",
+      "1R Round Rank": "4",
+      "Tot. Points": "141.0",
+      "Diff. Points": "-9.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "13",
+     "code": "5518",
+     "name": "AIGNER Clemens",
+     "year": "1993",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "133.0",
+      "1R Points": "139.5",
+      "1R Round Rank": "5",
+      "Tot. Points": "139.5",
+      "Diff. Points": "-11.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "15",
+     "code": "5435",
+     "name": "DESCHWANDEN Gregor",
+     "year": "1991",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "134.5",
+      "1R Points": "139.2",
+      "1R Round Rank": "6",
+      "Tot. Points": "139.2",
+      "Diff. Points": "-11.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "2",
+     "code": "7450",
+     "name": "HOERL Jan",
+     "year": "1998",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "131.0",
+      "1R Points": "137.7",
+      "1R Round Rank": "7",
+      "Tot. Points": "137.7",
+      "Diff. Points": "-12.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "34",
+     "code": "219795",
+     "name": "COLBY Jason",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "132.0",
+      "1R Points": "136.9",
+      "1R Round Rank": "8",
+      "Tot. Points": "136.9",
+      "Diff. Points": "-13.6"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "5",
+     "code": "8021",
+     "name": "SUNDAL Kristoffer Eriksen",
+     "year": "2001",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "133.5",
+      "1R Points": "136.4",
+      "1R Round Rank": "9",
+      "Tot. Points": "136.4",
+      "Diff. Points": "-14.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "16",
+     "code": "8585",
+     "name": "TOMASIAK Kacper",
+     "year": "2007",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "132.0",
+      "1R Points": "134.9",
+      "1R Round Rank": "10",
+      "Tot. Points": "134.9",
+      "Diff. Points": "-15.6"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "14",
+     "code": "6288",
+     "name": "KOBAYASHI Ryoyu",
+     "year": "1996",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "131.5",
+      "1R Points": "134.8",
+      "1R Round Rank": "11",
+      "Tot. Points": "134.8",
+      "Diff. Points": "-15.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "11",
+     "code": "6999",
+     "name": "HAUSWIRTH Sandro",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "132.0",
+      "1R Points": "134.6",
+      "1R Round Rank": "12",
+      "Tot. Points": "134.6",
+      "Diff. Points": "-15.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "27",
+     "code": "7349",
+     "name": "RAIMUND Philipp",
+     "year": "2000",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "135.0",
+      "1R Points": "132.4",
+      "1R Round Rank": "13",
+      "Tot. Points": "132.4",
+      "Diff. Points": "-18.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "17",
+     "code": "6392",
+     "name": "NAKAMURA Naoki",
+     "year": "1996",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "135.0",
+      "1R Points": "131.6",
+      "1R Round Rank": "14",
+      "Tot. Points": "131.6",
+      "Diff. Points": "-18.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "7",
+     "code": "219702",
+     "name": "LANGMO Isak Andreas",
+     "year": "2004",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "131.5",
+      "1R Points": "131.6",
+      "1R Round Rank": "14",
+      "Tot. Points": "131.6",
+      "Diff. Points": "-18.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "12",
+     "code": "7395",
+     "name": "TSCHOFENIG Daniel",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "128.0",
+      "1R Points": "130.8",
+      "1R Round Rank": "16",
+      "Tot. Points": "130.8",
+      "Diff. Points": "-19.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "18",
+     "code": "6918",
+     "name": "AIGRO Artti",
+     "year": "1999",
+     "noc": "EST",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "134.0",
+      "1R Points": "130.4",
+      "1R Round Rank": "17",
+      "Tot. Points": "130.4",
+      "Diff. Points": "-20.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "6",
+     "code": "6437",
+     "name": "LANISEK Anze",
+     "year": "1996",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "129.7",
+      "1R Round Rank": "18",
+      "Tot. Points": "129.7",
+      "Diff. Points": "-20.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "20",
+     "code": "7657",
+     "name": "IMHOF Remo",
+     "year": "2003",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "131.0",
+      "1R Points": "123.7",
+      "1R Round Rank": "19",
+      "Tot. Points": "123.7",
+      "Diff. Points": "-26.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "29",
+     "code": "4801",
+     "name": "KOUDELKA Roman",
+     "year": "1989",
+     "noc": "CZE",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "123.0",
+      "1R Round Rank": "20",
+      "Tot. Points": "123.0",
+      "Diff. Points": "-27.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "10",
+     "code": "6880",
+     "name": "GRANERUD Halvor Egner",
+     "year": "1996",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "126.5",
+      "1R Points": "122.1",
+      "1R Round Rank": "21",
+      "Tot. Points": "122.1",
+      "Diff. Points": "-28.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "32",
+     "code": "7888",
+     "name": "VASSILYEV Danil",
+     "year": "2004",
+     "noc": "KAZ",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "129.0",
+      "1R Points": "122.0",
+      "1R Round Rank": "22",
+      "Tot. Points": "122.0",
+      "Diff. Points": "-28.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "19",
+     "code": "2171",
+     "name": "PASCHKE Pius",
+     "year": "1990",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "121.6",
+      "1R Round Rank": "23",
+      "Tot. Points": "121.6",
+      "Diff. Points": "-28.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "4",
+     "code": "7617",
+     "name": "ZIMMERMANN Raffael",
+     "year": "2003",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "126.0",
+      "1R Points": "120.6",
+      "1R Round Rank": "24",
+      "Tot. Points": "120.6",
+      "Diff. Points": "-29.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "59",
+     "code": "7155",
+     "name": "ROTH Luca",
+     "year": "2000",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "129.5",
+      "1R Points": "120.0",
+      "1R Round Rank": "25",
+      "Tot. Points": "120.0",
+      "Diff. Points": "-30.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "21",
+     "code": "6996",
+     "name": "AALTO Antti",
+     "year": "1995",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "128.0",
+      "1R Points": "120.0",
+      "1R Round Rank": "25",
+      "Tot. Points": "120.0",
+      "Diff. Points": "-30.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "23",
+     "code": "5497",
+     "name": "KRAFT Stefan",
+     "year": "1993",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "126.0",
+      "1R Points": "119.6",
+      "1R Round Rank": "27",
+      "Tot. Points": "119.6",
+      "Diff. Points": "-30.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "37",
+     "code": "6151",
+     "name": "SATO Yukiya",
+     "year": "1995",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "122.5",
+      "1R Points": "119.4",
+      "1R Round Rank": "28",
+      "Tot. Points": "119.4",
+      "Diff. Points": "-31.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "24",
+     "code": "220341",
+     "name": "LOHER Henry",
+     "year": "2008",
+     "noc": "USA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "118.5",
+      "1R Round Rank": "29",
+      "Tot. Points": "118.5",
+      "Diff. Points": "-32.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "31",
+     "code": "5168",
+     "name": "ZOGRAFSKI Vladimir",
+     "year": "1993",
+     "noc": "BUL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "127.0",
+      "1R Points": "118.4",
+      "1R Round Rank": "30",
+      "Tot. Points": "118.4",
+      "Diff. Points": "-32.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "52",
+     "code": "8612",
+     "name": "MIZERNYKH Ilya",
+     "year": "2007",
+     "noc": "KAZ",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "126.5",
+      "1R Points": "118.1",
+      "1R Round Rank": "31",
+      "Tot. Points": "118.1",
+      "Diff. Points": "-32.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "26",
+     "code": "7147",
+     "name": "ZAJC Timi",
+     "year": "2000",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "125.0",
+      "1R Points": "117.4",
+      "1R Round Rank": "32",
+      "Tot. Points": "117.4",
+      "Diff. Points": "-33.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "49",
+     "code": "7873",
+     "name": "VALTO Kasperi",
+     "year": "2003",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "116.5",
+      "1R Round Rank": "33",
+      "Tot. Points": "116.5",
+      "Diff. Points": "-34.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "25",
+     "code": "6696",
+     "name": "WELLINGER Andreas",
+     "year": "1995",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "124.0",
+      "1R Points": "115.6",
+      "1R Round Rank": "34",
+      "Tot. Points": "115.6",
+      "Diff. Points": "-34.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "30",
+     "code": "6987",
+     "name": "WASEK Pawel",
+     "year": "1999",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "124.0",
+      "1R Points": "114.0",
+      "1R Round Rank": "35",
+      "Tot. Points": "114.0",
+      "Diff. Points": "-36.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "60",
+     "code": "220307",
+     "name": "SARNIAK Szymon",
+     "year": "2008",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "128.0",
+      "1R Points": "113.5",
+      "1R Round Rank": "36",
+      "Tot. Points": "113.5",
+      "Diff. Points": "-37.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "46",
+     "code": "220199",
+     "name": "VANWIEREN Tarik",
+     "year": "2007",
+     "noc": "CAN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "132.5",
+      "1R Points": "113.0",
+      "1R Round Rank": "37",
+      "Tot. Points": "113.0",
+      "Diff. Points": "-37.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "33",
+     "code": "6671",
+     "name": "BICKNER Kevin",
+     "year": "1996",
+     "noc": "USA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "121.5",
+      "1R Points": "111.0",
+      "1R Round Rank": "38",
+      "Tot. Points": "111.0",
+      "Diff. Points": "-39.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "35",
+     "code": "6100",
+     "name": "FORFANG Johann Andre",
+     "year": "1995",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "117.0",
+      "1R Points": "105.4",
+      "1R Round Rank": "39",
+      "Tot. Points": "105.4",
+      "Diff. Points": "-45.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "39",
+     "code": "8546",
+     "name": "VAGUL Kaimar",
+     "year": "2007",
+     "noc": "EST",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "116.5",
+      "1R Points": "105.2",
+      "1R Round Rank": "40",
+      "Tot. Points": "105.2",
+      "Diff. Points": "-45.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "45",
+     "code": "5567",
+     "name": "GEIGER Karl",
+     "year": "1993",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "123.5",
+      "1R Points": "104.1",
+      "1R Round Rank": "41",
+      "Tot. Points": "104.1",
+      "Diff. Points": "-46.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "42",
+     "code": "8533",
+     "name": "NAKAMURA Yuto",
+     "year": "1997",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "120.0",
+      "1R Points": "104.1",
+      "1R Round Rank": "41",
+      "Tot. Points": "104.1",
+      "Diff. Points": "-46.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 43,
+     "bib": "44",
+     "code": "7354",
+     "name": "NOUSIAINEN Eetu",
+     "year": "1997",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "119.5",
+      "1R Points": "99.3",
+      "1R Round Rank": "43",
+      "Tot. Points": "99.3",
+      "Diff. Points": "-51.2"
+     },
+     "status": ""
+    },
+    {
+     "rank": 44,
+     "bib": "36",
+     "code": "7537",
+     "name": "OBLAK Rok",
+     "year": "2001",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.0",
+      "1R Points": "99.1",
+      "1R Round Rank": "44",
+      "Tot. Points": "99.1",
+      "Diff. Points": "-51.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 45,
+     "bib": "41",
+     "code": "5494",
+     "name": "ZNISZCZOL Aleksander",
+     "year": "1994",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "116.5",
+      "1R Points": "98.5",
+      "1R Round Rank": "45",
+      "Tot. Points": "98.5",
+      "Diff. Points": "-52.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 46,
+     "bib": "22",
+     "code": "7856",
+     "name": "FOUBERT Valentin",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "115.5",
+      "1R Points": "98.1",
+      "1R Round Rank": "46",
+      "Tot. Points": "98.1",
+      "Diff. Points": "-52.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 47,
+     "bib": "54",
+     "code": "8289",
+     "name": "JONIAK Klemens",
+     "year": "2005",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "118.0",
+      "1R Points": "96.7",
+      "1R Round Rank": "47",
+      "Tot. Points": "96.7",
+      "Diff. Points": "-53.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 48,
+     "bib": "64",
+     "code": "8014",
+     "name": "CHERVET Jules",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "116.0",
+      "1R Points": "95.9",
+      "1R Round Rank": "48",
+      "Tot. Points": "95.9",
+      "Diff. Points": "-54.6"
+     },
+     "status": ""
+    },
+    {
+     "rank": 49,
+     "bib": "55",
+     "code": "6758",
+     "name": "INSAM Alex",
+     "year": "1997",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "114.0",
+      "1R Points": "92.8",
+      "1R Round Rank": "49",
+      "Tot. Points": "92.8",
+      "Diff. Points": "-57.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 50,
+     "bib": "40",
+     "code": "6912",
+     "name": "KYTOSAHO Niko",
+     "year": "1999",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "110.5",
+      "1R Points": "92.1",
+      "1R Round Rank": "50",
+      "Tot. Points": "92.1",
+      "Diff. Points": "-58.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 51,
+     "bib": "58",
+     "code": "7524",
+     "name": "CECON Francesco",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "114.5",
+      "1R Points": "90.4",
+      "1R Round Rank": "51",
+      "Tot. Points": "90.4",
+      "Diff. Points": "-60.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 52,
+     "bib": "38",
+     "code": "6235",
+     "name": "PEIER Killian",
+     "year": "1995",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "110.5",
+      "1R Points": "90.0",
+      "1R Round Rank": "52",
+      "Tot. Points": "90.0",
+      "Diff. Points": "-60.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 53,
+     "bib": "51",
+     "code": "220096",
+     "name": "WASZEK Kamil",
+     "year": "2006",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.0",
+      "1R Points": "89.6",
+      "1R Round Rank": "53",
+      "Tot. Points": "89.6",
+      "Diff. Points": "-60.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 54,
+     "bib": "53",
+     "code": "6552",
+     "name": "HOFFMANN Felix",
+     "year": "1997",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.5",
+      "1R Points": "87.5",
+      "1R Round Rank": "54",
+      "Tot. Points": "87.5",
+      "Diff. Points": "-63.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 55,
+     "bib": "47",
+     "code": "7230",
+     "name": "MARUSIAK Yevhen",
+     "year": "2000",
+     "noc": "UKR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "116.5",
+      "1R Points": "84.8",
+      "1R Round Rank": "55",
+      "Tot. Points": "84.8",
+      "Diff. Points": "-65.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 56,
+     "bib": "48",
+     "code": "8013",
+     "name": "MILESI Enzo",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.5",
+      "1R Points": "83.5",
+      "1R Round Rank": "56",
+      "Tot. Points": "83.5",
+      "Diff. Points": "-67.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 57,
+     "bib": "56",
+     "code": "8252",
+     "name": "REPELLIN Ari",
+     "year": "2004",
+     "noc": "FRA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "109.0",
+      "1R Points": "82.8",
+      "1R Round Rank": "57",
+      "Tot. Points": "82.8",
+      "Diff. Points": "-67.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 58,
+     "bib": "43",
+     "code": "8309",
+     "name": "KESSELI Juri",
+     "year": "2005",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "109.0",
+      "1R Points": "80.2",
+      "1R Round Rank": "58",
+      "Tot. Points": "80.2",
+      "Diff. Points": "-70.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 59,
+     "bib": "28",
+     "code": "220183",
+     "name": "FRANTZ Tate",
+     "year": "2005",
+     "noc": "USA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "108.0",
+      "1R Points": "79.0",
+      "1R Round Rank": "59",
+      "Tot. Points": "79.0",
+      "Diff. Points": "-71.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 60,
+     "bib": "50",
+     "code": "7333",
+     "name": "BRESADOLA Giovanni",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "102.0",
+      "1R Points": "69.0",
+      "1R Round Rank": "60",
+      "Tot. Points": "69.0",
+      "Diff. Points": "-81.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 61,
+     "bib": "62",
+     "code": "8572",
+     "name": "GARTNER Maximilian",
+     "year": "2007",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "96.5",
+      "1R Points": "56.8",
+      "1R Round Rank": "61",
+      "Tot. Points": "56.8",
+      "Diff. Points": "-93.7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 62,
+     "bib": "61",
+     "code": "219683",
+     "name": "NAZARENKO Svyatoslav",
+     "year": "2004",
+     "noc": "KAZ",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "94.5",
+      "1R Points": "49.2",
+      "1R Round Rank": "62",
+      "Tot. Points": "49.2",
+      "Diff. Points": "-101.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 63,
+     "bib": "57",
+     "code": "7586",
+     "name": "TURSUNZHANOV Nurshat",
+     "year": "2003",
+     "noc": "KAZ",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "89.0",
+      "1R Points": "44.4",
+      "1R Round Rank": "63",
+      "Tot. Points": "44.4",
+      "Diff. Points": "-106.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 64,
+     "bib": "63",
+     "code": "2025",
+     "name": "CHOI Heung Chul",
+     "year": "1981",
+     "noc": "KOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "88.0",
+      "1R Points": "39.8",
+      "1R Round Rank": "64",
+      "Tot. Points": "39.8",
+      "Diff. Points": "-110.7"
+     },
      "status": ""
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2026-12-12T09:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Unofficial result"
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "7825": {
    "title": "Women's Individual Large Hill",
@@ -2077,9 +2467,561 @@
    "status": ""
   },
   "7810": {
+   "title": "Men's Individual Large Hill",
    "columns": [],
-   "rows": [],
-   "title": "Individual Large Hill",
+   "rows": [
+    {
+     "order": "1",
+     "bib": "50",
+     "code": "6912",
+     "name": "",
+     "year": "1999",
+     "noc": "FIN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "2",
+     "bib": "49",
+     "code": "6758",
+     "name": "INSAM Alex",
+     "year": "1997",
+     "noc": "ITA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "3",
+     "bib": "48",
+     "code": "8014",
+     "name": "",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "4",
+     "bib": "47",
+     "code": "8289",
+     "name": "JONIAK Klemens",
+     "year": "2005",
+     "noc": "POL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "5",
+     "bib": "46",
+     "code": "7856",
+     "name": "FOUBERT Valentin",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "6",
+     "bib": "45",
+     "code": "5494",
+     "name": "ZNISZCZOL Aleksander",
+     "year": "1994",
+     "noc": "POL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "7",
+     "bib": "44",
+     "code": "7537",
+     "name": "OBLAK Rok",
+     "year": "2001",
+     "noc": "SLO",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "8",
+     "bib": "43",
+     "code": "7354",
+     "name": "NOUSIAINEN Eetu",
+     "year": "1997",
+     "noc": "FIN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "9",
+     "bib": "42",
+     "code": "5567",
+     "name": "GEIGER Karl",
+     "year": "1993",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "10",
+     "bib": "41",
+     "code": "8533",
+     "name": "NAKAMURA Yuto",
+     "year": "1997",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "11",
+     "bib": "40",
+     "code": "8546",
+     "name": "VAGUL Kaimar",
+     "year": "2007",
+     "noc": "EST",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "12",
+     "bib": "39",
+     "code": "6100",
+     "name": "",
+     "year": "1995",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "13",
+     "bib": "38",
+     "code": "6671",
+     "name": "BICKNER Kevin",
+     "year": "1996",
+     "noc": "USA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "14",
+     "bib": "37",
+     "code": "220199",
+     "name": "VANWIEREN Tarik",
+     "year": "2007",
+     "noc": "CAN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "15",
+     "bib": "36",
+     "code": "220307",
+     "name": "",
+     "year": "2008",
+     "noc": "POL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "16",
+     "bib": "35",
+     "code": "6987",
+     "name": "WASEK Pawel",
+     "year": "1999",
+     "noc": "POL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "17",
+     "bib": "34",
+     "code": "6696",
+     "name": "WELLINGER Andreas",
+     "year": "1995",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "18",
+     "bib": "33",
+     "code": "7873",
+     "name": "VALTO Kasperi",
+     "year": "2003",
+     "noc": "FIN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "19",
+     "bib": "32",
+     "code": "7147",
+     "name": "ZAJC Timi",
+     "year": "2000",
+     "noc": "SLO",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "20",
+     "bib": "31",
+     "code": "8612",
+     "name": "",
+     "year": "2007",
+     "noc": "KAZ",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "21",
+     "bib": "30",
+     "code": "5168",
+     "name": "",
+     "year": "1993",
+     "noc": "BUL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "22",
+     "bib": "29",
+     "code": "220341",
+     "name": "",
+     "year": "2008",
+     "noc": "USA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "23",
+     "bib": "28",
+     "code": "6151",
+     "name": "SATO Yukiya",
+     "year": "1995",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "24",
+     "bib": "27",
+     "code": "5497",
+     "name": "KRAFT Stefan",
+     "year": "1993",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "25",
+     "bib": "26",
+     "code": "7155",
+     "name": "ROTH Luca",
+     "year": "2000",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "26",
+     "bib": "25",
+     "code": "6996",
+     "name": "",
+     "year": "1995",
+     "noc": "FIN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "27",
+     "bib": "24",
+     "code": "7617",
+     "name": "ZIMMERMANN Raffael",
+     "year": "2003",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "28",
+     "bib": "23",
+     "code": "2171",
+     "name": "PASCHKE Pius",
+     "year": "1990",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "29",
+     "bib": "22",
+     "code": "7888",
+     "name": "",
+     "year": "2004",
+     "noc": "KAZ",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "30",
+     "bib": "21",
+     "code": "6880",
+     "name": "GRANERUD Halvor Egner",
+     "year": "1996",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "31",
+     "bib": "20",
+     "code": "4801",
+     "name": "KOUDELKA Roman",
+     "year": "1989",
+     "noc": "CZE",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "32",
+     "bib": "19",
+     "code": "7657",
+     "name": "IMHOF Remo",
+     "year": "2003",
+     "noc": "SUI",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "33",
+     "bib": "18",
+     "code": "6437",
+     "name": "LANISEK Anze",
+     "year": "1996",
+     "noc": "SLO",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "34",
+     "bib": "17",
+     "code": "6918",
+     "name": "AIGRO Artti",
+     "year": "1999",
+     "noc": "EST",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "35",
+     "bib": "16",
+     "code": "7395",
+     "name": "TSCHOFENIG Daniel",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "36",
+     "bib": "15",
+     "code": "6392",
+     "name": "NAKAMURA Naoki",
+     "year": "1996",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "37",
+     "bib": "14",
+     "code": "219702",
+     "name": "LANGMO Isak Andreas",
+     "year": "2004",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "38",
+     "bib": "13",
+     "code": "7349",
+     "name": "RAIMUND Philipp",
+     "year": "2000",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "39",
+     "bib": "12",
+     "code": "6999",
+     "name": "HAUSWIRTH Sandro",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "40",
+     "bib": "11",
+     "code": "6288",
+     "name": "",
+     "year": "1996",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "41",
+     "bib": "10",
+     "code": "8585",
+     "name": "TOMASIAK Kacper",
+     "year": "2007",
+     "noc": "POL",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "42",
+     "bib": "9",
+     "code": "8021",
+     "name": "SUNDAL Kristoffer Eriksen",
+     "year": "2001",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "43",
+     "bib": "8",
+     "code": "219795",
+     "name": "COLBY Jason",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "44",
+     "bib": "7",
+     "code": "7450",
+     "name": "HOERL Jan",
+     "year": "1998",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "45",
+     "bib": "6",
+     "code": "5435",
+     "name": "DESCHWANDEN Gregor",
+     "year": "1991",
+     "noc": "SUI",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "46",
+     "bib": "5",
+     "code": "5518",
+     "name": "AIGNER Clemens",
+     "year": "1993",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "47",
+     "bib": "4",
+     "code": "7763",
+     "name": "ORTNER Maximilian",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "48",
+     "bib": "3",
+     "code": "7305",
+     "name": "NIKAIDO Ren",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "49",
+     "bib": "2",
+     "code": "8281",
+     "name": "EMBACHER Stephan",
+     "year": "2006",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "50",
+     "bib": "1",
+     "code": "6734",
+     "name": "LINDVIK Marius",
+     "year": "1998",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    }
+   ],
+   "start_list": true,
    "start_utc": "2026-12-12T14:40:00Z",
    "gender": "M",
    "live": false,
@@ -2107,5 +3049,21 @@
    "status": ""
   }
  },
- "korea": []
+ "korea": [
+  {
+   "event_id": "fis-63027",
+   "sport": "ski-jumping",
+   "event": "live 개인 / 단체",
+   "distance": "Men's Individual Large Hill Qualification",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-12T09:00:00Z",
+   "rank": 64,
+   "name": "CHOI Heung Chul",
+   "noc": "KOR",
+   "time": "39.8",
+   "qual": "",
+   "status": ""
+  }
+ ]
 }
