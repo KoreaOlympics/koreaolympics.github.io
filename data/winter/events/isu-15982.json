@@ -14,11 +14,11 @@
   "tz": "Asia/Shanghai",
   "city": "Chongqing",
   "country": "CHN",
-  "state": "In Progress",
-  "live": "",
+  "state": "Live",
+  "live": "Habin CHOI",
   "url": "https://isu-skating.com/en/figure-skating/events/eventdetail/isu-grand-prix-final-2026/"
  },
- "checked_at": "2026-12-12T08:04:23.411287+00:00",
+ "checked_at": "2026-12-12T08:16:22.266760+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-10T05:45:00.000Z",
@@ -318,9 +318,34 @@
    "rows": [
     {
      "rank": 1,
+     "name": "Ean WEILER",
+     "noc": "SUI",
+     "points": "181.65",
+     "status": "Active",
+     "segments": {
+      "SP": {
+       "name": "Short Program",
+       "rank": 6,
+       "total": "69.21",
+       "tes": "34.31",
+       "pcs": "34.90",
+       "status": "Finished"
+      },
+      "FS": {
+       "name": "Free Skating",
+       "rank": 1,
+       "total": "112.44",
+       "tes": "47.20",
+       "pcs": "66.24",
+       "status": "Running"
+      }
+     }
+    },
+    {
+     "rank": null,
      "name": "Lev LAZAREV",
      "noc": "AIN2",
-     "points": "87.60",
+     "points": "",
      "status": "Active",
      "segments": {
       "SP": {
@@ -337,15 +362,15 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 2,
+     "rank": null,
      "name": "Yanhao LI",
      "noc": "NZL",
-     "points": "85.64",
+     "points": "",
      "status": "Active",
      "segments": {
       "SP": {
@@ -362,15 +387,15 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 3,
+     "rank": null,
      "name": "Hiro KAEWTATHIP",
      "noc": "THA",
-     "points": "80.52",
+     "points": "",
      "status": "Active",
      "segments": {
       "SP": {
@@ -387,15 +412,15 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 4,
+     "rank": null,
      "name": "Daiya EBIHARA",
      "noc": "JPN",
-     "points": "75.58",
+     "points": "",
      "status": "Active",
      "segments": {
       "SP": {
@@ -412,15 +437,15 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled"
+       "status": "Running"
       }
      }
     },
     {
-     "rank": 5,
+     "rank": null,
      "name": "Habin CHOI",
      "noc": "KOR",
-     "points": "72.72",
+     "points": "",
      "status": "Active",
      "segments": {
       "SP": {
@@ -437,32 +462,7 @@
        "total": "",
        "tes": "",
        "pcs": "",
-       "status": "Scheduled"
-      }
-     }
-    },
-    {
-     "rank": 6,
-     "name": "Ean WEILER",
-     "noc": "SUI",
-     "points": "69.21",
-     "status": "Active",
-     "segments": {
-      "SP": {
-       "name": "Short Program",
-       "rank": 6,
-       "total": "69.21",
-       "tes": "34.31",
-       "pcs": "34.90",
-       "status": "Finished"
-      },
-      "FS": {
-       "name": "Free Skating",
-       "rank": null,
-       "total": "",
-       "tes": "",
-       "pcs": "",
-       "status": "Scheduled"
+       "status": "Running"
       }
      }
     }
