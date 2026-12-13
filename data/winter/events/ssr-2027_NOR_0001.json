@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T11:22:13.221876+00:00",
+ "checked_at": "2026-12-13T11:34:36.832031+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -5247,8 +5247,8 @@
   "19": {
    "title": "Elimination Mass Start Women Division B",
    "start_utc": "2026-12-13T11:12:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "Elimination Mass Start",
    "division": "B",
    "start_list": false,
@@ -5440,12 +5440,38 @@
   "20": {
    "title": "Elimination Mass Start Men Division B",
    "start_utc": "2026-12-13T11:33:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Elimination Mass Start",
    "division": "B",
-   "start_list": true,
+   "start_list": false,
    "rows": [
+    {
+     "rank": 17,
+     "name": "Andrey Semenov",
+     "noc": "KAZ",
+     "time": "1:06.114",
+     "behind": "",
+     "lane": null,
+     "pair": null,
+     "medal": null,
+     "status": 1,
+     "points": null,
+     "official": null
+    },
+    {
+     "rank": 18,
+     "name": "Thibault Metraux",
+     "noc": "SUI",
+     "time": "1:06.167",
+     "behind": "",
+     "lane": null,
+     "pair": null,
+     "medal": null,
+     "status": 1,
+     "points": null,
+     "official": null
+    },
     {
      "rank": null,
      "name": "Youngjin Jin",
@@ -5489,19 +5515,6 @@
      "rank": null,
      "name": "Sigurd Holbo Dyrset",
      "noc": "NOR",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": null,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": null
-    },
-    {
-     "rank": null,
-     "name": "Thibault Metraux",
-     "noc": "SUI",
      "time": "",
      "behind": "",
      "lane": null,
@@ -5658,19 +5671,6 @@
      "rank": null,
      "name": "Szymon Kwapisz",
      "noc": "POL",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": null,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": null
-    },
-    {
-     "rank": null,
-     "name": "Andrey Semenov",
-     "noc": "KAZ",
      "time": "",
      "behind": "",
      "lane": null,
@@ -7653,6 +7653,27 @@
    "status": "",
    "points": null,
    "official": true,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "Elimination Mass Start Men Division B",
+   "round": "Division B",
+   "heat": "",
+   "start_utc": "2026-12-13T11:33:00Z",
+   "rank": null,
+   "name": "Youngjin Jin",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": null,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": null,
    "qual": ""
   }
  ]
