@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T15:52:44.777757+00:00",
+ "checked_at": "2026-12-13T16:04:59.927482+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -6865,18 +6865,72 @@
   "27": {
    "title": "Team Sprint Women",
    "start_utc": "2026-12-13T15:45:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "Team Sprint (3 Laps)",
    "division": "A",
    "start_list": false,
    "rows": [
     {
      "rank": 1,
+     "name": "Netherlands",
+     "noc": "NED",
+     "time": "1:27.453",
+     "behind": "0.000",
+     "lane": null,
+     "pair": 4,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true,
+     "members": [
+      "Marrit Fledderus",
+      "Suzanne Schulting",
+      "Isabel Grevelt"
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Poland",
+     "noc": "POL",
+     "time": "1:28.107",
+     "behind": "0.654",
+     "lane": null,
+     "pair": 3,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true,
+     "members": [
+      "Martyna Baran",
+      "Iga Wojtasik",
+      "Karolina Bosiek"
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Canada",
+     "noc": "CAN",
+     "time": "1:28.852",
+     "behind": "1.399",
+     "lane": null,
+     "pair": 4,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true,
+     "members": [
+      "Jenna Larter",
+      "Rose Laliberte-Roy",
+      "Valerie Maltais"
+     ]
+    },
+    {
+     "rank": 4,
      "name": "Norway",
      "noc": "NOR",
      "time": "1:29.149",
-     "behind": "0.000",
+     "behind": "1.696",
      "lane": null,
      "pair": 1,
      "medal": null,
@@ -6890,11 +6944,11 @@
      ]
     },
     {
-     "rank": 2,
+     "rank": 5,
      "name": "Germany",
      "noc": "GER",
      "time": "1:30.042",
-     "behind": "0.893",
+     "behind": "2.589",
      "lane": null,
      "pair": 2,
      "medal": null,
@@ -6908,11 +6962,11 @@
      ]
     },
     {
-     "rank": 3,
+     "rank": 6,
      "name": "China",
      "noc": "CHN",
      "time": "1:30.830",
-     "behind": "1.681",
+     "behind": "3.377",
      "lane": null,
      "pair": 1,
      "medal": null,
@@ -6926,11 +6980,11 @@
      ]
     },
     {
-     "rank": 4,
+     "rank": 7,
      "name": "Korea",
      "noc": "KOR",
      "time": "1:31.681",
-     "behind": "2.532",
+     "behind": "4.228",
      "lane": null,
      "pair": 2,
      "medal": null,
@@ -6944,15 +6998,15 @@
      ]
     },
     {
-     "rank": null,
+     "rank": 8,
      "name": "United States",
      "noc": "USA",
-     "time": "",
-     "behind": "",
+     "time": "1:33.078",
+     "behind": "5.625",
      "lane": null,
      "pair": 3,
      "medal": null,
-     "status": null,
+     "status": 0,
      "points": null,
      "official": true,
      "members": [
@@ -6960,71 +7014,17 @@
       "Chrysta Rands-Evans",
       "Piper Yde"
      ]
-    },
-    {
-     "rank": null,
-     "name": "Poland",
-     "noc": "POL",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": 3,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true,
-     "members": [
-      "Martyna Baran",
-      "Iga Wojtasik",
-      "Karolina Bosiek"
-     ]
-    },
-    {
-     "rank": null,
-     "name": "Netherlands",
-     "noc": "NED",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": 4,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true,
-     "members": [
-      "Marrit Fledderus",
-      "Suzanne Schulting",
-      "Isabel Grevelt"
-     ]
-    },
-    {
-     "rank": null,
-     "name": "Canada",
-     "noc": "CAN",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": 4,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true,
-     "members": [
-      "Jenna Larter",
-      "Rose Laliberte-Roy",
-      "Valerie Maltais"
-     ]
     }
    ]
   },
   "28": {
    "title": "Team Sprint Men",
    "start_utc": "2026-12-13T16:10:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Team Sprint (3 Laps)",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -7059,8 +7059,7 @@
      "members": [
       "Kyungmin Koo",
       "Jaewoong Chung",
-      "Hojun Yang",
-      "Taeyun Kim"
+      "Hojun Yang"
      ]
     },
     {
@@ -7078,8 +7077,7 @@
      "members": [
       "Zhiwen Xue",
       "Ziwen Lian",
-      "Zhongyan Ning",
-      "Zhihan Deng"
+      "Zhongyan Ning"
      ]
     },
     {
@@ -7097,8 +7095,7 @@
      "members": [
       "Roman Binazarov",
       "Nikita Vazhenin",
-      "Nuraly Akzhol",
-      "Artur Galiyev"
+      "Nuraly Akzhol"
      ]
     },
     {
@@ -7116,8 +7113,7 @@
      "members": [
       "Siver Brattgjerd",
       "Henrik Fagerli Rukke",
-      "Peder Kongshaug",
-      "Miika Klevstuen"
+      "Peder Kongshaug"
      ]
     },
     {
@@ -7135,8 +7131,7 @@
      "members": [
       "Szymon Hostynski",
       "Mateusz Mikolajuk",
-      "Marek Kania",
-      "Damian Zurek"
+      "Marek Kania"
      ]
     },
     {
@@ -7154,8 +7149,7 @@
      "members": [
       "Tanner Worley",
       "Cooper Mcleod",
-      "Zach Stoppelmoor",
-      "Max Weber"
+      "Zach Stoppelmoor"
      ]
     },
     {
@@ -7173,8 +7167,7 @@
      "members": [
       "Stefan Westenbroek",
       "Serge Yoro",
-      "Kayo Vos",
-      "Joep Wennemars"
+      "Kayo Vos"
      ]
     }
    ]
@@ -7798,11 +7791,11 @@
    "round": "Division A",
    "heat": "",
    "start_utc": "2026-12-13T15:45:00Z",
-   "rank": 4,
+   "rank": 7,
    "name": "Korea",
    "noc": "KOR",
    "time": "1:31.681",
-   "behind": "2.532",
+   "behind": "4.228",
    "lane": null,
    "pair": 2,
    "medal": null,
@@ -7813,6 +7806,32 @@
     "Huidan Jung",
     "Nahyun Lee",
     "Chaeeun Park"
+   ],
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "Team Sprint Men",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T16:10:00Z",
+   "rank": null,
+   "name": "Korea",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": 1,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "members": [
+    "Kyungmin Koo",
+    "Jaewoong Chung",
+    "Hojun Yang"
    ],
    "qual": ""
   }
