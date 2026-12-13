@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T11:46:48.865832+00:00",
+ "checked_at": "2026-12-13T11:58:59.380886+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -5440,8 +5440,8 @@
   "20": {
    "title": "Elimination Mass Start Men Division B",
    "start_utc": "2026-12-13T11:33:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "Elimination Mass Start",
    "division": "B",
    "start_list": false,
@@ -5685,11 +5685,11 @@
   "21": {
    "title": "Team Sprint Women Division B",
    "start_utc": "2026-12-13T12:01:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Team Sprint (3 Laps)",
    "division": "B",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -5706,8 +5706,7 @@
      "members": [
       "Kristina Silaeva",
       "Arina Ilyachshenko",
-      "Kristina Shumekova",
-      "Alina Dauranova"
+      "Kristina Shumekova"
      ]
     },
     {
@@ -5725,8 +5724,7 @@
      "members": [
       "Kurumi Inagawa",
       "Rio Yamada",
-      "Anna Kubo",
-      "Hana Noake"
+      "Anna Kubo"
      ]
     }
    ]
