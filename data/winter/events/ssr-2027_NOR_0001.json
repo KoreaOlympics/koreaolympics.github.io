@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T14:34:16.124821+00:00",
+ "checked_at": "2026-12-13T14:46:36.714673+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -6104,8 +6104,8 @@
   "24": {
    "title": "2nd 500m Men",
    "start_utc": "2026-12-13T14:13:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "500 Meter",
    "division": "A",
    "start_list": false,
@@ -6138,6 +6138,19 @@
     },
     {
      "rank": 3,
+     "name": "Ziwen Lian",
+     "noc": "CHN",
+     "time": "34.859",
+     "behind": "0.326",
+     "lane": "O",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 4,
      "name": "Issa Gunji",
      "noc": "JPN",
      "time": "34.874",
@@ -6150,7 +6163,7 @@
      "official": true
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Jeffrey Rosanelli",
      "noc": "ITA",
      "time": "34.894",
@@ -6163,7 +6176,20 @@
      "official": true
     },
     {
-     "rank": 5,
+     "rank": 6,
+     "name": "Katsuhiro Kuratsubo",
+     "noc": "JPN",
+     "time": "34.899",
+     "behind": "0.366",
+     "lane": "I",
+     "pair": 10,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": true
+    },
+    {
+     "rank": 7,
      "name": "Laurent Dubreuil",
      "noc": "CAN",
      "time": "34.961",
@@ -6176,7 +6202,7 @@
      "official": true
     },
     {
-     "rank": 6,
+     "rank": 8,
      "name": "Siver Brattgjerd",
      "noc": "NOR",
      "time": "34.984",
@@ -6189,7 +6215,7 @@
      "official": true
     },
     {
-     "rank": 7,
+     "rank": 9,
      "name": "Zhiwen Xue",
      "noc": "CHN",
      "time": "34.988",
@@ -6202,7 +6228,7 @@
      "official": true
     },
     {
-     "rank": 8,
+     "rank": 10,
      "name": "Wataru Morishige",
      "noc": "JPN",
      "time": "34.994",
@@ -6215,7 +6241,7 @@
      "official": true
     },
     {
-     "rank": 9,
+     "rank": 11,
      "name": "Kyungmin Koo",
      "noc": "KOR",
      "time": "35.001",
@@ -6228,7 +6254,7 @@
      "official": true
     },
     {
-     "rank": 10,
+     "rank": 12,
      "name": "Sebas Diniz",
      "noc": "NED",
      "time": "35.032",
@@ -6241,7 +6267,7 @@
      "official": true
     },
     {
-     "rank": 11,
+     "rank": 13,
      "name": "Miika Klevstuen",
      "noc": "NOR",
      "time": "35.049",
@@ -6254,7 +6280,7 @@
      "official": true
     },
     {
-     "rank": 12,
+     "rank": 14,
      "name": "Stefan Westenbroek",
      "noc": "NED",
      "time": "35.061",
@@ -6267,7 +6293,7 @@
      "official": true
     },
     {
-     "rank": 13,
+     "rank": 15,
      "name": "Marek Kania",
      "noc": "POL",
      "time": "35.130",
@@ -6280,7 +6306,7 @@
      "official": true
     },
     {
-     "rank": 14,
+     "rank": 16,
      "name": "Johan Talsma",
      "noc": "NED",
      "time": "35.167",
@@ -6293,7 +6319,7 @@
      "official": true
     },
     {
-     "rank": 15,
+     "rank": 17,
      "name": "Zhihan Deng",
      "noc": "CHN",
      "time": "35.233",
@@ -6306,7 +6332,7 @@
      "official": true
     },
     {
-     "rank": 16,
+     "rank": 18,
      "name": "Henrik Fagerli Rukke",
      "noc": "NOR",
      "time": "35.252",
@@ -6319,7 +6345,7 @@
      "official": true
     },
     {
-     "rank": 17,
+     "rank": 19,
      "name": "Bjorn Magnussen",
      "noc": "NOR",
      "time": "35.314",
@@ -6332,7 +6358,7 @@
      "official": true
     },
     {
-     "rank": 18,
+     "rank": 20,
      "name": "Yudai Yamamoto",
      "noc": "JPN",
      "time": "35.388",
@@ -6343,43 +6369,17 @@
      "status": 0,
      "points": null,
      "official": true
-    },
-    {
-     "rank": null,
-     "name": "Katsuhiro Kuratsubo",
-     "noc": "JPN",
-     "time": "",
-     "behind": "",
-     "lane": "I",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
-    },
-    {
-     "rank": null,
-     "name": "Ziwen Lian",
-     "noc": "CHN",
-     "time": "",
-     "behind": "",
-     "lane": "O",
-     "pair": 10,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": true
     }
    ]
   },
   "25": {
    "title": "Elimination Mass Start Women",
    "start_utc": "2026-12-13T14:56:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Elimination Mass Start",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -7721,7 +7721,7 @@
    "round": "Division A",
    "heat": "",
    "start_utc": "2026-12-13T14:13:00Z",
-   "rank": 9,
+   "rank": 11,
    "name": "Kyungmin Koo",
    "noc": "KOR",
    "time": "35.001",
@@ -7732,6 +7732,48 @@
    "status": "",
    "points": null,
    "official": true,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "Elimination Mass Start Women",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T14:56:00Z",
+   "rank": null,
+   "name": "Jiwoo Park",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": null,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": null,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "Elimination Mass Start Women",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T14:56:00Z",
+   "rank": null,
+   "name": "Leewon Lim",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": null,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": null,
    "qual": ""
   }
  ]
