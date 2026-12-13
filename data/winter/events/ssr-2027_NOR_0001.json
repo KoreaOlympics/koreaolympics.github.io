@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T15:25:42.662110+00:00",
+ "checked_at": "2026-12-13T15:37:53.962900+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -6594,8 +6594,8 @@
   "26": {
    "title": "Elimination Mass Start Men",
    "start_utc": "2026-12-13T15:17:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "Elimination Mass Start",
    "division": "A",
    "start_list": false,
@@ -6658,6 +6658,19 @@
      "noc": "SUI",
      "time": "7:36.296",
      "behind": "3.218",
+     "lane": null,
+     "pair": null,
+     "medal": null,
+     "status": 0,
+     "points": null,
+     "official": null
+    },
+    {
+     "rank": 6,
+     "name": "Daniele Di Stefano",
+     "noc": "ITA",
+     "time": "8:25.974",
+     "behind": "52.896",
      "lane": null,
      "pair": null,
      "medal": null,
@@ -6846,30 +6859,17 @@
      "status": 1,
      "points": null,
      "official": null
-    },
-    {
-     "rank": null,
-     "name": "Daniele Di Stefano",
-     "noc": "ITA",
-     "time": "",
-     "behind": "",
-     "lane": null,
-     "pair": null,
-     "medal": null,
-     "status": null,
-     "points": null,
-     "official": null
     }
    ]
   },
   "27": {
    "title": "Team Sprint Women",
    "start_utc": "2026-12-13T15:45:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "Team Sprint (3 Laps)",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -6886,8 +6886,7 @@
      "members": [
       "Shihui Yu",
       "Meng Xu",
-      "Dantong Wang",
-      "Chong Pei"
+      "Dantong Wang"
      ]
     },
     {
@@ -6905,8 +6904,7 @@
      "members": [
       "Martine Solem",
       "Aurora Grinden Lovas",
-      "Ragne Wiklund",
-      "Julie Nistad Samsonsen"
+      "Ragne Wiklund"
      ]
     },
     {
@@ -6924,8 +6922,7 @@
      "members": [
       "Marlen Ehseluns",
       "Sofie Adeberg",
-      "Anna Ostlender",
-      "Maira Jasch"
+      "Anna Ostlender"
      ]
     },
     {
@@ -6943,8 +6940,7 @@
      "members": [
       "Huidan Jung",
       "Nahyun Lee",
-      "Chaeeun Park",
-      "Minsun Kim"
+      "Chaeeun Park"
      ]
     },
     {
@@ -6962,8 +6958,7 @@
      "members": [
       "Blair Cruikshank",
       "Chrysta Rands-Evans",
-      "Piper Yde",
-      "Kimi Goetz"
+      "Piper Yde"
      ]
     },
     {
@@ -6981,8 +6976,7 @@
      "members": [
       "Martyna Baran",
       "Iga Wojtasik",
-      "Karolina Bosiek",
-      "Wiktoria Dabrowska"
+      "Karolina Bosiek"
      ]
     },
     {
@@ -7000,8 +6994,7 @@
      "members": [
       "Marrit Fledderus",
       "Suzanne Schulting",
-      "Isabel Grevelt",
-      "Angel Daleman"
+      "Isabel Grevelt"
      ]
     },
     {
@@ -7795,6 +7788,32 @@
    "status": "",
    "points": null,
    "official": null,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "Team Sprint Women",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T15:45:00Z",
+   "rank": null,
+   "name": "Korea",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": null,
+   "pair": 2,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "members": [
+    "Huidan Jung",
+    "Nahyun Lee",
+    "Chaeeun Park"
+   ],
    "qual": ""
   }
  ]
