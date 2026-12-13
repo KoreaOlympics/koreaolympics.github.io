@@ -14,7 +14,7 @@
   "state": "",
   "url": "https://live.isuresults.eu/events/2027_NOR_0001/schedule"
  },
- "checked_at": "2026-12-13T12:25:45.521729+00:00",
+ "checked_at": "2026-12-13T12:37:55.442743+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-11T12:20:00Z",
@@ -5732,8 +5732,8 @@
   "22": {
    "title": "Team Sprint Men Division B",
    "start_utc": "2026-12-13T12:14:00Z",
-   "live": true,
-   "official": false,
+   "live": false,
+   "official": true,
    "distance": "Team Sprint (3 Laps)",
    "division": "B",
    "start_list": false,
@@ -5833,11 +5833,11 @@
   "23": {
    "title": "2nd 500m Women",
    "start_utc": "2026-12-13T13:45:00Z",
-   "live": false,
+   "live": true,
    "official": false,
    "distance": "500 Meter",
    "division": "A",
-   "start_list": true,
+   "start_list": false,
    "rows": [
     {
      "rank": null,
@@ -7669,6 +7669,48 @@
    "status": "",
    "points": null,
    "official": null,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "2nd 500m Women",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T13:45:00Z",
+   "rank": null,
+   "name": "Huidan Jung",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": "I",
+   "pair": 1,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
+   "qual": ""
+  },
+  {
+   "event_id": "ssr-2027_NOR_0001",
+   "sport": "speed-skating",
+   "event": "ISU Speed Skating World Cup #4",
+   "distance": "2nd 500m Women",
+   "round": "Division A",
+   "heat": "",
+   "start_utc": "2026-12-13T13:45:00Z",
+   "rank": null,
+   "name": "Minsun Kim",
+   "noc": "KOR",
+   "time": "",
+   "behind": "",
+   "lane": "O",
+   "pair": 7,
+   "medal": null,
+   "status": "",
+   "points": null,
+   "official": true,
    "qual": ""
   }
  ]
