@@ -12,6 +12,7 @@ async function rows(page){
 }
 function check(list,label){if(list.length<60||list.slice(0,60).some((r,i)=>r.rank!==i+1||!r.name||!/^[A-Z]{3}$/.test(r.noc)))throw Error(label+' 60위 검증 실패 ('+list.length+'행)');}
 async function run(){let browser;try{
+  console.log('golf: IGF 트래커 받는 중');
   browser=await chromium.launch({headless:true});const page=await browser.newPage();const apis=[];
   page.on('response',r=>{const u=r.url();if(/api|rank/i.test(u)&&(r.headers()['content-type']||'').includes('json'))apis.push(u.split('?')[0]);});
   await page.goto(URL,{waitUntil:'domcontentloaded',timeout:60000});
@@ -25,4 +26,5 @@ async function run(){let browser;try{
   fs.writeFileSync(dest+'.tmp',JSON.stringify({source:URL,fetchedAt:new Date().toISOString(),asOf,apis:[...new Set(apis)],men,women},null,1)+'\n');fs.renameSync(dest+'.tmp',dest);
   console.log(`golf: IGF OGR ${asOf} 남 ${men.length} · 여 ${women.length}행`);
 }catch(e){console.error('golf: '+e.message+' — 기존 파일 유지');process.exitCode=1;}finally{await browser?.close();}}
+setTimeout(()=>{console.error('golf: 4분 초과 — 기존 파일 유지');process.exit(1);},240000).unref();
 run();
