@@ -367,10 +367,16 @@ RANK_CARD_LIMIT = {'oljudo.html': 20, 'olweightlifting.html': 15}
 #  - 행에 "qual": true 가 있으면 그 행 (어느 허브든),
 #  - QUAL_PAGES 허브는 행의 status가 QUAL_STATUS 중 하나여도 그 행,
 #  - 랭킹 항목에 "qualify": N(정수, "cut"도 같은 뜻)이 있으면 그 표의 순위 목록 앞 N행 (없으면 허브 기본값 QUALIFY_TOP).
-QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상', 'GS 출전권 예상'}
+QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상', 'GS 출전권 예상',
+               # Totallympics 집계가 공식 예선 규정을 지금 순위에 적용해 붙인 출전권 표시 (영문 그대로 들어온 것)
+               '랭킹 쿼터 (Top 15)', 'Host Country Quota', 'Continental Quota', 'Currently Qualified', 'Additional Quota',
+               'Ranking quota', '1 Athlete Quota', '2 Athletes Quota', '3 Athletes Quota'}
+# 칠하지 않는 표시: 'Already Qualified'(다른 경로로 이미 확보), 'Reallocation', 'NOC 제한', OQT·FOGQT·'출전권 확보 2nd Q. Round'(예선 대회 진출일 뿐).
 # 표에 '자격' 열(행의 status)을 보이는 허브.
 STATUS_COL = {'oljudo.html', 'oltaekwondo.html'}
-QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
+QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html', 'olbasketball.html', 'olcycling.html', 'olgolf.html', 'olgymnastics.html',
+              'olmarathonswim.html', 'olvolleyball.html', 'olskateboard.html', 'olarchery.html', 'olcanoe.html', 'olcricket.html',
+              'oltriathlon.html', 'olhockey.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
 QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
 GRID_ROWS = {'olbadminton.html': ['단식', '복식']}
@@ -381,6 +387,8 @@ QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
              'oltaekwondo.html': '태권도는 올림픽 랭킹에서 국가당 1명씩 상위 5명, 그랜드슬램 메리트 포인트는 1위(1위가 이미 상위 5에 들면 2위, 국가당 1명). JT 기준 예상.',
              'oljudo.html': '유도는 국가별 1명씩 거른 순위에서 자격 열이 직행·개최국·대륙 쿼터인 행. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
+QUAL_NOTE_DEFAULT = ('Totallympics 집계가 공식 예선 규정을 지금 순위에 적용해 랭킹·대륙·개최국 쿼터로 표시한 행이다. '
+                     '다른 경로로 이미 확보한 행과 예선 대회 진출 표시는 칠하지 않았다.')
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
 KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
 # 랭킹 항목에 "show"(정수)가 있으면 그 표만 그 인원까지 보인다. 원칙: 그 랭킹으로 정해지는 본선 쿼터가
@@ -478,7 +486,7 @@ def related_block(s, today=None):
     if cards:
         if any_qual:
             html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'
-                              + (f' {E(QUAL_NOTE[page])}' if page in QUAL_NOTE else '') + '</p>')
+                              + f' {E(QUAL_NOTE.get(page, QUAL_NOTE_DEFAULT))}' + '</p>')
         grid = 'rank-grid wide' if page in GRID_WIDE else 'rank-grid'
         groups = GRID_ROWS.get(page)
         if groups:

@@ -23,7 +23,7 @@
 
 - 문서 구조는 영어 Wikipedia 문서(예: "Volleyball at the 2028 Summer Olympics – Men's qualification")와 최대한 같아야 한다. 섹션 순서와 표 구성을 그대로 따른다.
 - 미적 감각을 위한 컬러 박스는 문서당 하나까지만 허용한다. 나머지 장식(요약 카드, 여러 색 박스)은 쓰지 않는다.
-- 예외: '관련 대회 · 랭킹' 랭킹 표에서 지금 순위대로라면 올림픽 출전권을 받는 행은 연초록 바탕(`tr.qual`, css/site.css `--qual: #e6f4dc`)으로 칠한다 (2026-12-14 JT 지정). 툴 사용법: 행에 `"qual": true`, 또는 랭킹 항목에 `"qualify": N` 또는 `"cut": N`(순위 목록 앞 N행), 또는 tools/olympic.py `QUALIFY_TOP`(허브별 앞 N행)·`QUAL_PAGES`(status가 랭킹 쿼터·개최국 쿼터·대륙 쿼터·직행·개최국인 행). 칠한 행이 있으면 표 묶음 위에 범례 한 줄이 붙는다.
+- 예외: '관련 대회 · 랭킹' 랭킹 표에서 지금 순위대로라면 올림픽 출전권을 받는 행은 연초록 바탕(`tr.qual`, css/site.css `--qual: #d6efc4`)으로 칠한다 (2026-12-14 JT 지정). 툴 사용법: 행에 `"qual": true`, 또는 랭킹 항목에 `"qualify": N` 또는 `"cut": N`(순위 목록 앞 N행), 또는 tools/olympic.py `QUALIFY_TOP`(허브별 앞 N행)·`QUAL_PAGES`(status가 `QUAL_STATUS`에 든 행: 랭킹·대륙·개최국 쿼터, 직행, Totallympics의 Host Country Quota·Continental Quota·Currently Qualified 등. Already Qualified·Reallocation·NOC 제한·예선 대회 진출 표시는 칠하지 않는다). `STATUS_COL` 허브는 표에 '자격' 열을 붙이고, 랭킹 항목의 `koreaTop`은 표 밑 '대한민국 최고 순위' 한 줄이 된다. 칠한 행이 있으면 표 묶음 위에 범례 한 줄이 붙는다. CSS 링크의 `?v=`는 site.css 내용 해시라 CSS를 고치면 저절로 바뀐다.
 - 국기는 'LA28 출전 확정' 표에서만 작은 SVG(assets/flags, flag-icons MIT)로 쓴다. 그 밖의 국가명은 볼드·색으로 구분한다(7-1).
 
 ## 1. 범위
