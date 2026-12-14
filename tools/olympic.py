@@ -369,6 +369,7 @@ def related_block(s, today=None):
         html_parts.append('<h3>관련 대회</h3><table class="wikitable narrow"><thead><tr><th>기간</th><th>대회</th><th>경로</th></tr></thead>'
                           f'<tbody>{rows}</tbody></table>')
     d = _json('data/la28-ranking-details.json') or {'rankings': []}
+    cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
             continue
@@ -376,9 +377,11 @@ def related_block(s, today=None):
         for row in r['rows'][:10]:
             cls = ' class="kor"' if row.get('noc') == 'KOR' else ''
             body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td></tr>'
-        html_parts.append(f'<h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
-                          '<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>점수</th></tr></thead>'
-                          f'<tbody>{body}</tbody></table>')
+        cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
+                     '<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>점수</th></tr></thead>'
+                     f'<tbody>{body}</tbody></table></div>')
+    if cards:
+        html_parts.append('<div class="rank-grid">\n' + '\n'.join(cards) + '\n</div>')
     if not html_parts:
         return ''
     return '<section id="related">\n<h2>관련 대회 · 랭킹</h2>\n' + '\n'.join(html_parts) + '\n</section>'

@@ -208,3 +208,15 @@ ul.xr li > a { font-size: 1.1em; }
 .korq { color: #0f6b5c; }
 td.stale { color: var(--live); font-weight: 700; }
 .nowrap { white-space: nowrap; }
+
+/* 관련 대회 · 랭킹: 랭킹 표 카드(tools/olympic.py related_block)를 넓은 화면에서 격자로 (최대 4열). 모바일(720px 이하)은 지금처럼 세로로 쌓인다. */
+@media (min-width: 721px) {
+  .rank-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 16px; align-items: start; margin-bottom: 1em; }
+  .rank-card { min-width: 0; }
+  .rank-card h3 { font-size: 1em; margin: .9em 0 .2em; }
+  .rank-card .note { margin: 0 0 .35em; font-size: .82em; }
+  .rank-card table.wikitable.narrow { width: 100%; max-width: none; margin: 0; font-size: .82em; }
+  .rank-card .wikitable th, .rank-card .wikitable td { padding: 3px 5px; }
+  .rank-card .wikitable td:nth-child(2) { overflow-wrap: anywhere; }
+  .rank-card .wikitable td:nth-child(3), .rank-card .wikitable td:nth-child(4) { white-space: nowrap; }
+}
