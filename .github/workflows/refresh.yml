@@ -54,6 +54,7 @@ jobs:
           python tools/update/golf_sync.py   # 골프 허브 랭킹 카드 (IGF OGR 남녀·OMTR 예상)
           python tools/update/skate_sync.py   # 스케이트보딩 허브 랭킹 카드 (WSR → LA28 예상)
           python tools/update/isu_sync.py   # 쇼트트랙 허브 랭킹 카드 (ISU 월드투어 순위)
+          python tools/update/curling_sync.py   # 컬링 허브 랭킹 카드 (세계컬링 협회 랭킹, 연 1회)
           python tools/summer_live.py render
           python tools/summer_pages.py
           python tools/olympic.py build
