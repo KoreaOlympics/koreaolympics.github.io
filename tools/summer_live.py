@@ -201,8 +201,11 @@ def update_quotas(srcs, data):
         res = data['results'].get(src['id'])
         if not res or not src.get('quota_route'):
             continue
-        rows = [[noc, src['quota_route'], ko(ev) + quota_holder(res, ev, noc)] for ev, _, nocs in res['quotas'] for noc in nocs]
         hub = q.setdefault(src['sport'], {'groups': []})
+        # 위키백과 결과에 메달리스트만 있어 선수를 못 찾는 출전권은 허브의 holders("종목|NOC": " · 이름 (순위)")로 손수 채운다.
+        fix = hub.get('holders', {})
+        rows = [[noc, src['quota_route'], ko(ev) + (fix.get(f'{ko(ev)}|{noc}') or quota_holder(res, ev, noc))]
+                for ev, _, nocs in res['quotas'] for noc in nocs]
         groups = [g for g in hub['groups'] if g.get('auto') != src['id']]
         if rows:
             groups.append({'title': src['quota_title'], 'auto': src['id'], 'rows': rows})

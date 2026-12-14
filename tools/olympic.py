@@ -379,11 +379,12 @@ QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html', 'olbasketball.html', 'olcycling
               'oltriathlon.html', 'olhockey.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
 QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
-GRID_ROWS = {'olbadminton.html': ['단식', '복식']}
+GRID_ROWS = {'olbadminton.html': ['단식', '복식'], 'olshooting.html': ['권총', '소총']}
 # 열이 많은 표를 쓰는 허브는 격자 칸을 넓힌다 (한 줄에 2~3개).
 GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
-QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
+QUAL_NOTE = {'olshooting.html': '사격은 2026 도하 세계선수권에서 국가 출전권을 딴 선수를 칠했다 (출전권은 국가 몫). 이 랭킹 자체로 주는 출전권은 종목당 1장(2028.05.01).',
+             'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
              'oltaekwondo.html': '태권도는 올림픽 랭킹에서 국가당 1명씩 상위 5명, 그랜드슬램 메리트 포인트는 1위(1위가 이미 상위 5에 들면 2위, 국가당 1명). JT 기준 예상.',
              'oljudo.html': '유도는 국가별 1명씩 거른 순위에서 자격 열이 직행·개최국·대륙 쿼터인 행. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
