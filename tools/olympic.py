@@ -569,6 +569,26 @@ def season_navbox(reg, season, up, current=None):
     return navbox(f'{E(g["games"])} 종목', [(g['label'], links)], current)
 
 
+def place_related(secs, toc, rel, order):
+    """관련 대회·랭킹을 예선 규정(rules, 없으면 qualification) 섹션 바로 뒤, 없으면 본문 맨 앞에 넣고 목차에도 넣는다."""
+    li = '<li><a href="#related">관련 대회 · 랭킹</a></li>'
+    after = next((k for k in ('rules', 'qualification') if f'<section id="{k}"' in secs), None)
+    if after:
+        i = secs.index(f'<section id="{after}"')
+        j = secs.index('</section>', i) + len('</section>')
+        secs = secs[:j] + '\n' + rel + secs[j:]
+        a = f'<li><a href="#{after}">'
+        if a in toc:
+            k = toc.index('</li>', toc.index(a)) + len('</li>')
+            toc = toc[:k] + li + toc[k:]
+        else:
+            toc = toc.replace('<ol>', '<ol>' + li, 1)
+    else:
+        secs = rel + '\n' + secs
+        toc = toc.replace('<ol>', '<ol>' + li, 1)
+    return secs, toc
+
+
 def render_hub(reg, s):
     path = ROOT / hub_path(s)
     parts = preserved(path) or {}
@@ -596,8 +616,8 @@ def render_hub(reg, s):
     dom = domestic_block(s)
     if dom:  # 부록은 목차 끝에 넣는다
         toc = toc.replace('</ol></nav>', '<li><a href="#domestic">부록: 국내 대회 우승자</a></li></ol></nav>')
-    if rel and '<section id="results_summary"' in secs:  # 마지막 섹션(대회별 메달 요약)을 맨 아래에 둔다
-        secs = secs.replace('<section id="results_summary"', rel + '\n<section id="results_summary"', 1)
+    if rel:  # 예선 근황(관련 대회·랭킹)은 예선 규정 바로 다음에 둔다 (원칙 6장)
+        secs, toc = place_related(secs, toc, rel, [k for k, _ in hub_sections(s)])
         rel = ''
     body = '\n'.join(x for x in [
         f'<nav class="crumb"><a href="index.html">목차</a> › {E(s["name"])}</nav>',
