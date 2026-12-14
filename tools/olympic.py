@@ -358,7 +358,9 @@ def page(title, up, body, desc):
 # 허브 '관련 대회 · 랭킹' 카드에 보이는 인원 (기본 10명). 유도는 20위까지.
 RANK_CARD_LIMIT = {'oljudo.html': 20}
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
-KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html'}
+KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
+# 랭킹 항목에 "show"(정수)가 있으면 그 표만 그 인원까지 보인다. 원칙: 그 랭킹으로 정해지는 본선 쿼터가
+# 20 안팎 이하이면 2배수, 20을 넘으면 1배수 (예: 배드민턴 단식 35 → 35명, 복식 16조 → 32조).
 
 
 def related_block(s, today=None):
@@ -388,10 +390,11 @@ def related_block(s, today=None):
     page = hub_path(s)
     limit = RANK_CARD_LIMIT.get(page, 10)
 
-    def main_rows(rows):
-        """상위 limit명. KEEP_KOR_PAGES 허브는 그 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙인다."""
-        top = rows[:limit]
-        more = [x for x in rows[limit:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES else []
+    def main_rows(rows, n=None):
+        """상위 n명 (항목의 show, 없으면 허브 기본값). KEEP_KOR_PAGES 허브는 그 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙인다."""
+        n = n or limit
+        top = rows[:n]
+        more = [x for x in rows[n:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES else []
         return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more))
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     for r in d['rankings']:
@@ -405,7 +408,7 @@ def related_block(s, today=None):
                 extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
                           + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
-                     + main_rows(r['rows']) + extra + '</div>')
+                     + main_rows(r['rows'], r.get('show')) + extra + '</div>')
     if cards:
         html_parts.append('<div class="rank-grid">\n' + '\n'.join(cards) + '\n</div>')
     if not html_parts:
