@@ -369,17 +369,28 @@ def related_block(s, today=None):
         html_parts.append('<h3>관련 대회</h3><table class="wikitable narrow"><thead><tr><th>기간</th><th>대회</th><th>경로</th></tr></thead>'
                           f'<tbody>{rows}</tbody></table>')
     d = _json('data/la28-ranking-details.json') or {'rankings': []}
+    # 카드 아래에 붙는 보조 순위 (예: 태권도 체급별 그랜드슬램 메리트 포인트 상위 4). attachTo = 붙일 랭킹 이름.
+    addons = [a for a in (_json('data/ranking-addons.json') or {}).get('addons', []) if a.get('page') == hub_path(s) and a.get('rows')]
+
+    def rank_rows(rows):
+        body = ''
+        for row in rows:
+            cls = ' class="kor"' if row.get('noc') == 'KOR' else ''
+            body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td></tr>'
+        return ('<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>점수</th></tr></thead>'
+                f'<tbody>{body}</tbody></table>')
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
             continue
-        body = ''
-        for row in r['rows'][:10]:
-            cls = ' class="kor"' if row.get('noc') == 'KOR' else ''
-            body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td></tr>'
+        extra = ''
+        for a in addons:
+            if a.get('attachTo') == r.get('name'):
+                label = f'{E(a["sourceLabel"])} ' if a.get('sourceLabel') else ''
+                extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a></p>'
+                          + rank_rows(a['rows']))
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
-                     '<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>점수</th></tr></thead>'
-                     f'<tbody>{body}</tbody></table></div>')
+                     + rank_rows(r['rows'][:10]) + extra + '</div>')
     if cards:
         html_parts.append('<div class="rank-grid">\n' + '\n'.join(cards) + '\n</div>')
     if not html_parts:
