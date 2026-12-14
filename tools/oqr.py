@@ -137,6 +137,13 @@ def apply(page, entry, addons=()):
                 else:
                     x['status'] = '—'
             out_addons[id(a)] = ar
+            # 보조 순위로 출전권을 받는 선수는 본 순위 표에서도 같은 자격으로 칠한다
+            for x in ar:
+                if x.get('qual'):
+                    for y in rows:
+                        if _words(y) == _words(x) and id(y) not in blocked:
+                            y['status'] = x['status']
+                            qual.add(id(y))
     korea = None
     if cfg.get('korea'):
         if entry.get('koreaTop'):
