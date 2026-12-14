@@ -48,6 +48,9 @@ CONFIG.update({
     'olshooting.html': {'mode': 'source'},
     # 양궁: World Archery 세계랭킹 원본. 행의 "qual"(아시안게임 국가 출전권, 컴파운드 혼성은 개최국·세계랭킹 예상 포함).
     'olarchery.html': {'mode': 'source'},
+    # 펜싱: tools/update/update_fie_rankings.py sync가 FIE 단체·개인 공식 랭킹에 LA28 규정을 적용해 행의 status·qual을 넣는다
+    # (개인 표의 국가 중복 행은 'NOC 중복'으로 가린다).
+    'olfencing.html': {'mode': 'source'},
 })
 DEFAULT = {'mode': 'source', 'show': 10, 'korea': True, 'full': True, 'fullMax': 60}
 

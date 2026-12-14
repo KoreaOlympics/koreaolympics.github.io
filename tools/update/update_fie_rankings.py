@@ -145,7 +145,7 @@ def _ko(first, last):
 def _name(r):
     if r['noc'] == 'KOR' and _ko(r['first'], r['last']):
         return _ko(r['first'], r['last'])
-    last = ' '.join(w.capitalize() for w in r['last'].split())
+    last = ' '.join('-'.join(p.capitalize() for p in w.split('-')) for w in r['last'].split())
     return f"{r['first']} {last}".strip()
 
 
