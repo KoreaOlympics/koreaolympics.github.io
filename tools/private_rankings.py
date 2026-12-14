@@ -215,10 +215,63 @@ def squad_table(doc):
             '남자 110kg은 대표선수를 지정해 두고, 결과 기록 전 체급은 지정 선수를 두었다가 결과가 올라오면 OQR로 바꾼다.</p></div><!-- /korea-squad -->')
 
 
+LA28 = ROOT / 'data/la28-ranking-details.json'
+
+
+def sync_la28(doc):
+    """역도 허브의 '관련 대회 · 랭킹' 표(la28-ranking-details.json의 IWF OQR 12개)를 잠정 OQR로 채운다."""
+    if not LA28.exists():
+        return
+    d = json.loads(LA28.read_text(encoding='utf-8'))
+    cmap = {'PRK': '북한', 'TPE': '대만', 'LAT': '라트비아', 'ISL': '아이슬란드', 'FIJ': '피지', 'CUB': '쿠바', 'ARM': '아르메니아'}
+    cmap.update({x['noc']: x['country'] for r in d['rankings'] for x in r['rows'] if x.get('country') and x['country'] != x['noc']})
+    def weight(code):  # M85 → "Men's 85kg", F86P → "Women's +86kg"
+        return ("Men's " if code[0] == 'M' else "Women's ") + ('+' if code.endswith('P') else '') + code[1:].rstrip('P') + 'kg'
+    def name(n):  # "Sungmin KIM" → "Sungmin Kim"
+        return ' '.join(w.title() if w.isupper() and len(w) > 1 else w for w in n.split())
+    by = {}
+    for r in d['rankings']:
+        if r.get('sport') == '역도' and r['originalName'].startswith('IWF Olympic Qualification Ranking (OQR) - '):
+            by[r['originalName'].split(' - ', 1)[1].split(' (')[0]] = r
+    order = []
+    for code, c in doc['data'].items():
+        r = by.get(weight(code))
+        if not r:
+            continue
+        seen, rows = set(), []
+        for x in c['rows'] + c['korea']:
+            k = (x['rank'], x['name'])
+            if k in seen:
+                continue
+            seen.add(k)
+            rows.append({'rank': ('=' if x.get('tie') else '') + str(x['rank']), 'name': name(x['name']), 'noc': x['noc'],
+                         'country': cmap.get(x['noc'], x['noc']), 'score': f"{x['points']:g}", 'status': '8위 안' if x['rank'] <= 8 else '8위 밖'})
+        if not rows:
+            continue
+        r.update(name='IWF 올림픽 예선 랭킹(OQR) 잠정 - ' + c['label'], source=c['url'], updated=doc['fetched'][:10], rows=rows,
+                 korea=[x for x in rows if x['noc'] == 'KOR'], coverage='비공식 잠정 순위(totalintel) · 상위 10위와 대한민국 선수')
+        order.append(r)
+    if not order:
+        return
+    idx = [i for i, r in enumerate(d['rankings']) if r in order]
+    keep = [r for r in by.values() if r not in order]
+    codes = sorted(doc['data'], key=lambda k: (k[0] != 'M', list(doc['data']).index(k)))  # 남자 먼저
+    rank_of = lambda r: next(i for i, k in enumerate(codes) if r['name'].endswith(' - ' + doc['data'][k]['label']))
+    for i, r in zip(idx, sorted(order, key=rank_of) + keep):
+        d['rankings'][i] = r
+    d['rowCount'] = sum(len(r['rows']) for r in d['rankings'])
+    d['koreaRowCount'] = sum(len(r['korea']) for r in d['rankings'])
+    new = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+    if new != LA28.read_text(encoding='utf-8'):
+        LA28.write_text(new, encoding='utf-8')
+
+
 def render():
     p = OUT / 'totalintel.json'
     if p.exists():
-        render_notes(json.loads(p.read_text(encoding='utf-8')))
+        doc = json.loads(p.read_text(encoding='utf-8'))
+        render_notes(doc)
+        sync_la28(doc)
     for key, file in HUBS.items():
         page = ROOT / f'{file}.html'
         orig = page.read_text(encoding='utf-8')
