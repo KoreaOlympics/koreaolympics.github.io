@@ -370,7 +370,8 @@ GRID_ROWS = {'olbadminton.html': ['단식', '복식']}
 GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
 QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
-             'oltaekwondo.html': '태권도는 집계의 랭킹 쿼터 표시 행(국가당 1명).'}
+             'oltaekwondo.html': '태권도는 집계의 랭킹 쿼터 표시 행(국가당 1명).',
+             'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
 KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
 # 랭킹 항목에 "show"(정수)가 있으면 그 표만 그 인원까지 보인다. 원칙: 그 랭킹으로 정해지는 본선 쿼터가
