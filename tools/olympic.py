@@ -361,23 +361,8 @@ def page(title, up, body, desc):
 '''
 
 
-# 허브 '관련 대회 · 랭킹' 카드에 보이는 인원 (기본 10명). 유도는 20위까지.
-RANK_CARD_LIMIT = {'oljudo.html': 20, 'olweightlifting.html': 15}
+# 랭킹 카드의 출전 순서·자격·음영·대한민국 줄·전체 펼치기는 tools/oqr.py (OQR 공용 장치, 허브별 설정 oqr.CONFIG).
 # 올림픽 출전권 범위 행은 연초록 (class="qual", css/site.css --qual). 흑백 원칙의 예외 (PRINCIPLES.md 0-1).
-#  - 행에 "qual": true 가 있으면 그 행 (어느 허브든),
-#  - QUAL_PAGES 허브는 행의 status가 QUAL_STATUS 중 하나여도 그 행,
-#  - 랭킹 항목에 "qualify": N(정수, "cut"도 같은 뜻)이 있으면 그 표의 순위 목록 앞 N행 (없으면 허브 기본값 QUALIFY_TOP).
-QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상', 'GS 출전권 예상',
-               # Totallympics 집계가 공식 예선 규정을 지금 순위에 적용해 붙인 출전권 표시 (영문 그대로 들어온 것)
-               '랭킹 쿼터 (Top 15)', 'Host Country Quota', 'Continental Quota', 'Currently Qualified', 'Additional Quota',
-               'Ranking quota', '1 Athlete Quota', '2 Athletes Quota', '3 Athletes Quota'}
-# 칠하지 않는 표시: 'Already Qualified'(다른 경로로 이미 확보), 'Reallocation', 'NOC 제한', OQT·FOGQT·'출전권 확보 2nd Q. Round'(예선 대회 진출일 뿐).
-# 표에 '자격' 열(행의 status)을 보이는 허브.
-STATUS_COL = {'oljudo.html', 'oltaekwondo.html'}
-QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html', 'olbasketball.html', 'olcycling.html', 'olgolf.html', 'olgymnastics.html',
-              'olmarathonswim.html', 'olvolleyball.html', 'olskateboard.html', 'olarchery.html', 'olcanoe.html', 'olcricket.html',
-              'oltriathlon.html', 'olhockey.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
-QUALIFY_TOP = {'olweightlifting.html': 8}  # 역도: 잠정 OQR 상위 8명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
 GRID_ROWS = {'olbadminton.html': ['단식', '복식'], 'olshooting.html': ['권총', '소총']}
 # 열이 많은 표를 쓰는 허브는 격자 칸을 넓힌다 (한 줄에 2~3개).
@@ -390,10 +375,11 @@ QUAL_NOTE = {'olshooting.html': '사격은 2026 도하 세계선수권에서 국
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
 QUAL_NOTE_DEFAULT = ('Totallympics 집계가 공식 예선 규정을 지금 순위에 적용해 랭킹·대륙·개최국 쿼터로 표시한 행이다. '
                      '다른 경로로 이미 확보한 행과 예선 대회 진출 표시는 칠하지 않았다.')
-# 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
-KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
 # 랭킹 항목에 "show"(정수)가 있으면 그 표만 그 인원까지 보인다. 원칙: 그 랭킹으로 정해지는 본선 쿼터가
 # 20 안팎 이하이면 2배수, 20을 넘으면 1배수 (예: 배드민턴 단식 35 → 35명, 복식 16조 → 32조).
+
+
+import oqr  # noqa: E402  (tools/oqr.py)
 
 
 def related_block(s, today=None):
@@ -428,41 +414,27 @@ def related_block(s, today=None):
         return (f'<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>{E(score_label)}</th>{th}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
     page = hub_path(s)
-    limit = RANK_CARD_LIMIT.get(page, 10)
-
-    def qual_ids(r):
-        top = r.get('qualify', r.get('cut', QUALIFY_TOP.get(page)))
-        return {id(x) for i, x in enumerate(r['rows'])
-                if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS) or (top and i < top and x.get('qual') is not False)}
-
-    def main_rows(r, n=None, extra=None):
-        """상위 n명 (항목의 show, 없으면 허브 기본값). KEEP_KOR_PAGES 허브는 그 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙인다."""
-        rows = r['rows']
-        n = n or limit
-        top = rows[:n]
-        # koreaTop(표 밑 한 줄)이 있으면 행을 덧붙이지 않는다.
-        more = [x for x in rows[n:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES and not r.get('koreaTop') else []
-        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more), r.get('scoreLabel', '점수'), qual_ids(r), extra, page in STATUS_COL)
 
     def name_key(x):
         return (x.get('noc'), frozenset(t.lower() for t in str(x.get('name', '')).replace('-', ' ').split()))
-    def full_block(r):
-        """fullRows(국가 중복 포함 전체 순위)가 있으면 접힌 상자로 덧붙인다 (JS 없이 details)."""
-        full = r.get('fullRows')
-        if not full:
+
+    def full_block(res, score_label, extra):
+        """기본 화면에서 가려진 행(국가 중복·표시 인원 밖)이 있으면 원 랭킹 전체를 접힌 상자로 (JS 없이 details)."""
+        if not res['cfg'].get('full') or not res['hidden']:
             return ''
-        q = {id(x) for x in full if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS)}
-        return (f'<details class="rank-full"><summary>전체 순위 펼치기 ({len(full)}명, 국가 중복 포함)</summary>'
-                + rank_rows(full, r.get('scoreLabel', '점수'), q, None, page in STATUS_COL) + '</details>')
+        what = '국가 중복 포함' if res['blocked_any'] else '원 랭킹'
+        size = f'{res["total"]}명' if len(res['full']) >= res['total'] else f'{res["total"]}명 중 상위 {res["cfg"]["fullMax"]}명과 대한민국'
+        return (f'<details class="rank-full"><summary>전체 순위 펼치기 ({size}, {what})</summary>'
+                + rank_rows(res['full'], score_label, res['qual'], extra, res['cfg'].get('statusCol')) + '</details>')
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     any_qual = False
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
             continue
         extra, merged, notes = '', None, []
-        for a in addons:
-            if a.get('attachTo') != r.get('name'):
-                continue
+        mine = [a for a in addons if a.get('attachTo') == r.get('name')]
+        res = oqr.apply(page, r, mine)
+        for a in mine:
             label = f'{E(a["sourceLabel"])} ' if a.get('sourceLabel') else ''
             if a.get('merge'):
                 # 보조 순위를 따로 싣지 않고 본 표 오른쪽 열로 붙인다 (NOC와 이름 낱말로 맞춤). 맞는 선수가 없으면 —.
@@ -474,24 +446,26 @@ def related_block(s, today=None):
                              + (f' · {E(a["note"])}' if a.get('note') else ''))
                 continue
             note = f' · {E(a["note"])}' if a.get('note') else ''
+            arows = res['addons'].get(id(a), a['rows'])
             extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
-                      + rank_rows(a['rows'], a.get('scoreLabel', '점수'),
-                                  {id(x) for x in a['rows'] if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS)},
-                                  None, page in STATUS_COL and any(x.get('status') for x in a['rows'])))
-        table = main_rows(r, r.get('show'), merged)
+                      + rank_rows(arows, a.get('scoreLabel', '점수'), {id(x) for x in arows if x.get('qual') is True},
+                                  None, res['cfg'].get('statusCol') and any(x.get('status') for x in arows)))
+        table = rank_rows(res['view'], r.get('scoreLabel', '점수'), res['qual'], merged, res['cfg'].get('statusCol'))
         any_qual = any_qual or 'class="qual"' in table or ' qual"' in table
         if r.get('statusNote'):
             notes.insert(0, E(r['statusNote']))
         more_note = ''.join(f'<br>{x}' for x in notes)
-        kt = r.get('koreaTop')
+        kt = res['korea']
         if kt:
             # 표 밑 한 줄: 출전권 범위 밖이어도 그 체급 대한민국 최고 순위 선수.
-            table_tail = (f'<p class="note kor-top">대한민국 최고 순위: {E(kt.get("name", ""))} · {E(kt.get("rank", ""))}위 · {E(kt.get("score", ""))}점 · {E(kt.get("status", ""))}'
+            table_tail = (f'<p class="note kor-top">대한민국 최고 순위: {E(kt.get("name", ""))} · {E(kt.get("rank", ""))}위 · '
+                          + (f'{E(kt.get("score", ""))}점' if r.get('scoreLabel', '점수') == '점수' else f'{E(r["scoreLabel"])} {E(kt.get("score", ""))}')
+                          + (f' · {E(kt["status"])}' if kt.get('status') else '')
                           + (f' ({E(kt["source"])})' if kt.get('source') else '') + '</p>')
         else:
             table_tail = ''
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a>{more_note}</p>'
-                     + table + table_tail + full_block(r) + extra + '</div>')
+                     + table + table_tail + full_block(res, r.get('scoreLabel', '점수'), merged) + extra + '</div>')
     if cards:
         if any_qual:
             html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'
