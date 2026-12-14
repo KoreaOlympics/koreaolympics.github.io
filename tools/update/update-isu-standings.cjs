@@ -11,6 +11,13 @@ const WANT={'short-track':/^(ISU Crystal Globe Classification (Men|Women)|World 
 // 헤드리스 표시가 붙은 브라우저에는 'View More'가 행을 더 주지 않는 것으로 보여 보통 크롬처럼 연다
 const UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const NEED=40;
+// Actions의 헤드리스 브라우저에서는 목록이 10개에서 더 펼쳐지지 않는다. 2026/27 시즌 표 번호를 원격 브라우저로 확인해 적어 둔다
+// (목록 제목의 시즌이 같을 때만 보탠다. 시즌이 바뀌면 번호를 새로 확인한다).
+const KNOWN={season:'2026/2027',
+  'short-track':{'team/4269':'World Tour Classification by discipline Women Relay 3000 m','team/4270':'World Tour Classification by discipline Mixed Relay 2000 m'},
+  'speed-skating':{'team/4492':'ISU World Cup Team Pursuit Men','4493':'ISU World Cup Mass Start Men','team/4494':'ISU World Cup Team Sprint Men',
+    '4476':'ISU World Cup 500m Women','4495':'ISU World Cup 1000m Women','4496':'ISU World Cup 1500m Women','4497':'ISU World Cup Long Distances Women',
+    'team/4498':'ISU World Cup Team Pursuit Women','4499':'ISU World Cup Mass Start Women','team/4500':'ISU World Cup Team Sprint Women'}};
 async function consent(page){ // 쿠키 창이 버튼을 가리면 'View More'가 눌리지 않는다. 필수 쿠키만 남긴다.
   const d=page.locator('#CybotCookiebotDialogBodyButtonDecline, button:has-text("Deny")');
   if(await d.count())await d.first().click({timeout:5000}).catch(()=>{});
@@ -61,6 +68,8 @@ async function run(){let browser;try{
   for(const [sport,want] of Object.entries(WANT)){
     try{
       const list=await listing(page,sport);const tables=[];
+      if(list.some(x=>x.title.includes(KNOWN.season)))for(const [href,t] of Object.entries(KNOWN[sport]||{}))
+        if(!list.some(x=>x.href.replace(/\/$/,'')===href))list.push({href,title:`${t} ${KNOWN.season}`});
       if(want)for(const x of list.filter(x=>want.test(x.title))){try{tables.push({title:x.title,team:/team\//.test(x.href),...await table(page,sport,x.href)});}
         catch(e){console.error('isu: '+sport+' '+x.title+': '+e.message);}}
       out.sports[sport]={list,tables};console.log(`isu: ${sport} 목록 ${list.length}개 · 표 ${tables.length}개`+(tables[0]?` · ${tables[0].title} 1위 ${tables[0].rows[0].name}`:''));
