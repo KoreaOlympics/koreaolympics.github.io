@@ -209,10 +209,6 @@ ul.xr li > a { font-size: 1.1em; }
 td.stale { color: var(--live); font-weight: 700; }
 .nowrap { white-space: nowrap; }
 
-/* 랭킹 카드의 '○위 밖 대한민국 선수' 접힘 목록 */
-.rank-card details.kor-more { margin: .3em 0 0; }
-.rank-card details.kor-more summary { cursor: pointer; font-size: .85em; color: var(--muted); }
-
 /* 관련 대회 · 랭킹: 랭킹 표 카드(tools/olympic.py related_block)를 넓은 화면에서 격자로 (최대 4열). 모바일(720px 이하)은 지금처럼 세로로 쌓인다. */
 @media (min-width: 721px) {
   .rank-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 16px; align-items: start; margin-bottom: 1em; }

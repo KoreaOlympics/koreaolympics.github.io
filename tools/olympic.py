@@ -357,7 +357,7 @@ def page(title, up, body, desc):
 
 # 허브 '관련 대회 · 랭킹' 카드에 보이는 인원 (기본 10명). 유도는 20위까지.
 RANK_CARD_LIMIT = {'oljudo.html': 20}
-# 표시 인원 밖의 대한민국 선수도 카드에 남기는 허브.
+# 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
 KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html'}
 
 
@@ -389,12 +389,10 @@ def related_block(s, today=None):
     limit = RANK_CARD_LIMIT.get(page, 10)
 
     def main_rows(rows):
-        """상위 limit명. KEEP_KOR_PAGES 허브는 그 밖의 대한민국 선수도 덧붙인다 (3명 넘으면 접어 둔다)."""
-        more = [x for x in rows[limit:] if x.get('noc') == 'KOR'] if page in KEEP_KOR_PAGES else []
-        if len(more) <= 3:
-            return rank_rows(rows[:limit] + more)
-        return (rank_rows(rows[:limit]) + f'<details class="kor-more"><summary>{limit}위 밖 대한민국 선수 {len(more)}명</summary>'
-                + rank_rows(more) + '</details>')
+        """상위 limit명. KEEP_KOR_PAGES 허브는 그 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙인다."""
+        top = rows[:limit]
+        more = [x for x in rows[limit:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES else []
+        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more))
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
