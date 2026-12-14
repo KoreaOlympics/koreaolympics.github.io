@@ -21,8 +21,9 @@ data.events[key]={label,date,source:url,rows,koreaOutsideTop20:raw.filter(r=>r.r
 }else if(sport==='tabletennis'){
 const base='https://wtt-mobile-app-services-api.azurewebsites.net';
 const date=await fetch(base+'/api/cms/RankingDate/SEN').then(r=>{if(!r.ok)throw Error('WTT '+r.status);return r.json()});if(date.Status!=='Published')throw Error('미발표 랭킹');
-for(const [key,label] of Object.entries(events)){const url=base+'/api/cms/GetRanking'+(['ms','ws'].includes(key)?'Individuals':'Pairs')+'?TopN=100&CategoryCode=SEN&SubEventCode='+key.toUpperCase()+'&RankingYear='+date.RankingYear+'&RankingMonth='+date.RankingMonth+'&RankingWeek='+date.RankingWeek;
-const j=await fetch(url).then(r=>{if(!r.ok)throw Error('WTT '+r.status);return r.json()});if(j.StatusCode!==200)throw Error('WTT 응답 오류');
+for(const [key,label] of Object.entries(events)){let url,j;for(const n of [100,50,20]){  // 큰 TopN을 거절(500)하면 줄여서 다시 받는다 (20위는 늘 되던 값)
+url=base+'/api/cms/GetRanking'+(['ms','ws'].includes(key)?'Individuals':'Pairs')+'?TopN='+n+'&CategoryCode=SEN&SubEventCode='+key.toUpperCase()+'&RankingYear='+date.RankingYear+'&RankingMonth='+date.RankingMonth+'&RankingWeek='+date.RankingWeek;
+const res=await fetch(url);if(res.ok){j=await res.json();if(j.StatusCode===200)break;}console.error('tabletennis '+key+': TopN='+n+' 실패 ('+res.status+')');if(n===20)throw Error('WTT '+res.status);}
 const all=j.Result.map(r=>({rank:Number(r.RankingPosition),names:r.PlayerName?[r.PlayerName]:[r.PlayerName1,r.PlayerName1d],noc:r.AssociationCountryCode||[...new Set([r.AssociationCountryCode1,r.AssociationCountryCode1d])].join('/'),points:Number(r.Points||r.RankingPointsYTD)})).sort((a,b)=>a.rank-b.rank),rows=all.slice(0,20);validate(rows);
 if(j.Result.some(r=>r.RankingYear!==date.RankingYear||r.RankingWeek!==date.RankingWeek))throw Error('종목별 발표 주차 불일치');
 data.events[key]={label,date:date.RankingStatusDate,year:date.RankingYear,week:date.RankingWeek,source:url,rows,more:all.slice(20)};}  // more: 21~100위 (LA28 출전 예상 계산용, tools/update/tt_sync.py)
