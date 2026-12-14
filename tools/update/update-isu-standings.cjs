@@ -6,16 +6,23 @@ const fs=require('node:fs'),path=require('node:path');
 const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'../..'),BASE='https://isu-skating.com/en/';
 // 종목별로 받을 표 (제목 정규식). 목록은 모든 종목을 다 적어 둔다.
-const WANT={'short-track':/^(ISU Crystal Globe Classification (Men|Women)|World Tour Classification by discipline .*)\b/,
+const WANT={'short-track':/^(ISU Crystal Globe Classification (Men|Women)|World Tour Classification by discipline .*)\b/i,
             'speed-skating':null,'figure-skating':null};
 const NEED=40;
+async function consent(page){ // 쿠키 창이 버튼을 가리면 'View More'가 눌리지 않는다. 필수 쿠키만 남긴다.
+  const d=page.locator('#CybotCookiebotDialogBodyButtonDecline, button:has-text("Deny")');
+  if(await d.count())await d.first().click({timeout:5000}).catch(()=>{});
+}
+async function more(page,count){ // 'View More'를 누르고 행 수가 늘 때까지 최대 8초 기다린다
+  const b=page.locator('main button:has-text("View More")');if(!await b.count())return false;
+  const n=await count();await b.first().scrollIntoViewIfNeeded().catch(()=>{});await b.first().click({timeout:10000}).catch(()=>{});
+  for(let i=0;i<16;i++){await page.waitForTimeout(500);if(await count()>n)return true;}return false;
+}
 async function listing(page,sport){
   await page.goto(`${BASE}${sport}/world-standings/`,{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForSelector('main a[href*="world-standings/"], main h3',{timeout:45000}).catch(()=>{});
-  await page.waitForTimeout(2500);
-  for(let i=0;i<15;i++){const b=page.locator('main button:has-text("View More")');if(!await b.count())break;
-    const n=await page.locator('main a h3').count();await b.first().click().catch(()=>{});await page.waitForTimeout(1500);
-    if(await page.locator('main a h3').count()===n)break;}
+  await page.waitForTimeout(2500);await consent(page);
+  for(let i=0;i<15;i++)if(!await more(page,()=>page.locator('main a h3').count()))break;
   return page.evaluate(()=>[...document.querySelectorAll('main a')].map(a=>({href:a.getAttribute('href')||'',title:(a.querySelector('h3')?.innerText||'').trim()}))
     .filter(x=>x.title&&/^(team\/)?\d+\/?$|world-standings\/(team\/)?\d+/.test(x.href)));
 }
@@ -33,11 +40,10 @@ async function table(page,sport,href){
   const url=`${BASE}${sport}/world-standings/${href.replace(/^.*world-standings\//,'').replace(/\/?$/,'/')}`;
   await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>/\btotal\b/i.test(document.querySelector('main')?.innerText||''),null,{timeout:45000});
-  await page.waitForTimeout(1500);
-  let t=parse(await page.locator('main').innerText());
-  for(let i=0;i<8&&t&&t.rows.length<NEED;i++){const b=page.locator('main button:has-text("View More")');if(!await b.count())break;
-    await b.first().click().catch(()=>{});await page.waitForTimeout(1500);const u=parse(await page.locator('main').innerText());
-    if(!u||u.rows.length<=t.rows.length)break;t=u;}
+  await page.waitForTimeout(1500);await consent(page);
+  const rows=async()=>(parse(await page.locator('main').innerText())||{rows:[]}).rows.length;
+  for(let i=0;i<8&&await rows()<NEED;i++)if(!await more(page,rows))break;
+  const t=parse(await page.locator('main').innerText());
   if(!t||!t.rows.length)throw Error('행을 못 읽음 '+url);
   if(t.rows.slice(0,5).some(r=>!/^[A-Z]{3}\d?$/.test(r.noc)))throw Error('NOC 열 검증 실패 '+url);
   return {url,...t};

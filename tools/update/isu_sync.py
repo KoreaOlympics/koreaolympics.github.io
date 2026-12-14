@@ -17,7 +17,7 @@ CARDS = [(r'Crystal Globe Classification Men', '종합 (크리스털 글로브) 
          (r'Crystal Globe Classification Women', '종합 (크리스털 글로브) - 여자', 20, None)]
 for g, gk in (('Men', '남자'), ('Women', '여자')):
     for dist in ('500 m', '1000 m', '1500 m'):
-        CARDS.append((rf'by discipline {g} {dist}\b', f'{dist.replace(" ", "")} - {gk}', 20, ('ind', 3)))
+        CARDS.append((rf'by discipline {g} {dist.replace(" ", " ?")}\b', f'{dist.replace(" ", "")} - {gk}', 20, ('ind', 3)))
 CARDS += [(r'by discipline Men Relay', '계주 5000m - 남자', 16, ('team', 8)),
           (r'by discipline Women Relay', '계주 3000m - 여자', 16, ('team', 8)),
           (r'by discipline Mixed', '혼성 계주 2000m', 20, ('team', 12))]
@@ -44,7 +44,7 @@ def main():
     season = season.group(0) if season else ''
     cards = []
     for pat, label, show, rule in CARDS:
-        t = next((t for t in tables if re.search(pat, t['title'])), None)
+        t = next((t for t in tables if re.search(pat, t['title'], re.I)), None)
         if not t:
             continue
         rows, per = [], {}
