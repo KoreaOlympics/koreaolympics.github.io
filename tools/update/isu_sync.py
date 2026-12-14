@@ -28,11 +28,17 @@ for g, gk in (('Men', '남자'), ('Women', '여자')):
     SS.append((rf'^ISU World Cup Mass Start {g}\b', f'매스스타트 - {gk}', 20, ('ind', 2, '23명, 국가당 2명')))
     SS.append((rf'^ISU World Cup Team Pursuit {g}\b', f'팀 추월 - {gk}', 16, ('team', 8, '8팀, 국가당 1팀')))
     SS.append((rf'^ISU World Cup Team Sprint {g}\b', f'팀 스프린트 - {gk} (2030 신설)', 16, None))
+FS = [(r'World Standings Men Overall', '남자 싱글', 20, None), (r'World Standings Women Overall', '여자 싱글', 20, None),
+      (r'World Standings Pairs Overall', '페어', 20, None), (r'World Standings Ice Dance Overall', '아이스댄스', 20, None)]
 SPORTS = [dict(key='short-track', page='wishorttrack.html', sport='쇼트트랙', slug='shorttrack', title='ISU 쇼트트랙 월드투어',
                cup='월드투어', cards=ST),
           dict(key='speed-skating', page='wispeedskating.html', sport='스피드스케이팅', slug='speedskating',
-               title='ISU 스피드스케이팅 월드컵', cup='월드컵', cards=SS)]
-KO = {'Korea Skating Union': '대한민국', 'Nahyun LEE': '이나현', 'Jaewon CHUNG': '정재원', 'Junho KIM': '김준호', 'Seungmin CHO': '조승민', 'Jiwoo PARK': '박지우'}
+               title='ISU 스피드스케이팅 월드컵', cup='월드컵', cards=SS),
+          dict(key='figure-skating', page='wifigure.html', sport='피겨스케이팅', slug='figureskating', title='ISU 피겨 월드 스탠딩',
+               cup='월드 스탠딩', cards=FS,
+               note='ISU 월드 스탠딩 (최근 3시즌 합산, {day} 조회) · 올림픽 출전권과 무관: 2026 방식이면 직전 해 세계선수권 순위로 국가별 쿼터가 정해진다')]
+KO = {'Korea Skating Union': '대한민국', 'Junhwan CHA': '차준환', 'Minkyu SEO': '서민규', 'Jia SHIN': '신지아', 'Haein LEE': '이해인',
+      'Young YOU': '유영', 'Chaeyeon KIM': '김채연', 'Hannah LIM / Ye QUAN': '임해나/콴예', 'Nahyun LEE': '이나현', 'Jaewon CHUNG': '정재원', 'Junho KIM': '김준호', 'Seungmin CHO': '조승민', 'Jiwoo PARK': '박지우'}
 
 
 def letters(n):
@@ -56,7 +62,10 @@ def build(cfg, doc, nocs, ko):
         rows, per = [], {}
         for r in t['rows']:
             n = r['noc']
-            x = dict(rank=str(r['rank']), name=ko.get(letters(r['name']), r['name']) if n == 'KOR' else r['name'], noc=n,
+            nm = ko.get(letters(r['name'])) if n == 'KOR' else None
+            if not nm and ' / ' in r['name']:  # 페어·아이스댄스는 성만 (예: Hase/Volodin)
+                nm = '/'.join(' '.join(w for w in p.split() if w.isupper() and len(w) > 1).title() or p.split()[-1] for p in r['name'].split(' / '))
+            x = dict(rank=str(r['rank']), name=nm or r['name'], noc=n,
                      country=country(n), score=f"{r['total']:,}", status='')
             if rule:
                 kind, k, _ = rule
@@ -70,6 +79,8 @@ def build(cfg, doc, nocs, ko):
             rows.append(x)
         if rule:
             cov = f"ISU {cfg['cup']} {season} 순위 ({day} 조회) · 2030 예선 규정 발표 전 · 연초록은 2026 방식 참고 범위 ({rule[2]})"
+        elif cfg.get('note'):
+            cov = cfg['note'].format(day=day)
         elif 'Crystal' in t['title']:
             cov = f'ISU 크리스털 글로브 {season} 종합 순위 ({day} 조회) · 올림픽 출전권과 무관'
         else:

@@ -7,7 +7,7 @@ const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'../..'),BASE='https://isu-skating.com/en/';
 // 종목별로 받을 표 (제목 정규식). 목록은 모든 종목을 다 적어 둔다.
 const WANT={'short-track':/^(ISU Crystal Globe Classification (Men|Women)|World Tour Classification by discipline .*)\b/i,
-            'speed-skating':/^ISU World Cup (500 ?m|1000 ?m|1500 ?m|Long Distances|Mass Start|Team Pursuit|Team Sprint) (Men|Women)\b/i,'figure-skating':null};
+            'speed-skating':/^ISU World Cup (500 ?m|1000 ?m|1500 ?m|Long Distances|Mass Start|Team Pursuit|Team Sprint) (Men|Women)\b/i,'figure-skating':/^ISU World Standings (Men|Women|Pairs|Ice Dance) Overall\b/i};
 // 헤드리스 표시가 붙은 브라우저에는 'View More'가 행을 더 주지 않는 것으로 보여 보통 크롬처럼 연다
 const UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const NEED=40;
@@ -33,7 +33,7 @@ async function listing(page,sport){
   await page.waitForTimeout(2500);await consent(page);
   for(let i=0;i<15;i++)if(!await more(page,()=>page.locator('main a h3').count()))break;
   return page.evaluate(()=>[...document.querySelectorAll('main a')].map(a=>({href:a.getAttribute('href')||'',title:(a.querySelector('h3')?.innerText||'').trim()}))
-    .filter(x=>x.title&&/^(team\/)?\d+\/?$|world-standings\/(team\/)?\d+/.test(x.href)));
+    .filter(x=>x.title&&/^((team|pairs)\/)?\d+\/?$|world-standings\/((team|pairs)\/)?\d+/.test(x.href)));
 }
 function parse(text){
   const L=text.split('\n').map(s=>s.trim()).filter(Boolean);
@@ -45,8 +45,18 @@ function parse(text){
     rows.push({rank:+g[0],name:g[1],noc:g[2],cols:g.slice(3,n-1),total:+g[n-1]});}
   return {heads:heads.slice(3,-1),rows};
 }
+async function figure(page,url){ // 피겨 표는 Rank·Name·Nation·Points만 있고 행마다 h2 하나다 (페어·아이스댄스는 이름 두 줄)
+  await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
+  await page.waitForSelector('main h2',{timeout:45000});await page.waitForTimeout(1500);await consent(page);
+  const rows=(await page.$$eval('main h2',hs=>hs.map(h=>h.innerText.split('\n').map(s=>s.trim()).filter(Boolean))))
+    .filter(g=>g.length>=4&&/^\d+$/.test(g[0])&&/^\d+$/.test(g.at(-1))&&/^[A-Z]{3}$/.test(g.at(-2)))
+    .map(g=>({rank:+g[0],name:g.slice(1,-2).join(' / '),noc:g.at(-2),cols:[],total:+g.at(-1)}));
+  if(!rows.length)throw Error('행을 못 읽음 '+url);
+  return {url,heads:[],rows};
+}
 async function table(page,sport,href){
   const url=`${BASE}${sport}/world-standings/${href.replace(/^.*world-standings\//,'').replace(/\/?$/,'/')}`;
+  if(sport==='figure-skating')return figure(page,url);
   await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>/\btotal\b/i.test(document.querySelector('main')?.innerText||''),null,{timeout:45000});
   await page.waitForTimeout(1500);await consent(page);
