@@ -355,6 +355,12 @@ def page(title, up, body, desc):
 '''
 
 
+# 허브 '관련 대회 · 랭킹' 카드에 보이는 인원 (기본 10명). 유도는 20위까지.
+RANK_CARD_LIMIT = {'oljudo.html': 20}
+# 표시 인원 밖의 대한민국 선수도 카드에 남기는 허브.
+KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html'}
+
+
 def related_block(s, today=None):
     """관련 대회·랭킹 (자동): 일정 자료(index-schedule)와 랭킹 자료(la28-ranking-details)에서 종목별로 가져온다."""
     today = today or date.today().isoformat()
@@ -372,13 +378,23 @@ def related_block(s, today=None):
     # 카드 아래에 붙는 보조 순위 (예: 태권도 체급별 그랜드슬램 메리트 포인트 상위 4). attachTo = 붙일 랭킹 이름.
     addons = [a for a in (_json('data/ranking-addons.json') or {}).get('addons', []) if a.get('page') == hub_path(s) and a.get('rows')]
 
-    def rank_rows(rows):
+    def rank_rows(rows, score_label='점수'):
         body = ''
         for row in rows:
             cls = ' class="kor"' if row.get('noc') == 'KOR' else ''
             body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td></tr>'
-        return ('<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>점수</th></tr></thead>'
+        return (f'<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>{E(score_label)}</th></tr></thead>'
                 f'<tbody>{body}</tbody></table>')
+    page = hub_path(s)
+    limit = RANK_CARD_LIMIT.get(page, 10)
+
+    def main_rows(rows):
+        """상위 limit명. KEEP_KOR_PAGES 허브는 그 밖의 대한민국 선수도 덧붙인다 (3명 넘으면 접어 둔다)."""
+        more = [x for x in rows[limit:] if x.get('noc') == 'KOR'] if page in KEEP_KOR_PAGES else []
+        if len(more) <= 3:
+            return rank_rows(rows[:limit] + more)
+        return (rank_rows(rows[:limit]) + f'<details class="kor-more"><summary>{limit}위 밖 대한민국 선수 {len(more)}명</summary>'
+                + rank_rows(more) + '</details>')
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
@@ -387,10 +403,11 @@ def related_block(s, today=None):
         for a in addons:
             if a.get('attachTo') == r.get('name'):
                 label = f'{E(a["sourceLabel"])} ' if a.get('sourceLabel') else ''
-                extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a></p>'
-                          + rank_rows(a['rows']))
+                note = f' · {E(a["note"])}' if a.get('note') else ''
+                extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
+                          + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
-                     + rank_rows(r['rows'][:10]) + extra + '</div>')
+                     + main_rows(r['rows']) + extra + '</div>')
     if cards:
         html_parts.append('<div class="rank-grid">\n' + '\n'.join(cards) + '\n</div>')
     if not html_parts:

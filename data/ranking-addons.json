@@ -1,5 +1,5 @@
 {
- "_note": "태권도 허브(oltaekwondo.html) 관련 대회·랭킹의 체급별 올림픽 랭킹 카드 아래에 붙는 WT 그랜드슬램 챔피언스 시리즈 메리트 포인트 상위 4명. tools/olympic.py related_block이 attachTo(랭킹 이름)로 찾아 붙인다. WT 공식 랭킹 사이트에는 이 순위가 없어 Totallympics 집계를 손으로 옮겼다 (2026-12-13 우시 대회 반영).",
+ "_note": "허브 관련 대회·랭킹의 랭킹 카드 아래에 붙는 보조 순위. tools/olympic.py related_block이 attachTo(랭킹 이름)로 찾아 붙인다. 태권도(oltaekwondo.html): WT 그랜드슬램 챔피언스 시리즈 메리트 포인트 상위 4명. WT 공식 랭킹 사이트에는 이 순위가 없어 Totallympics 집계를 손으로 옮겼다 (2026-12-13 우시 대회 반영). 역도(olweightlifting.html): totalintel의 평균 합계 기준 예상 순위(Projected avg) 상위 10위와 대한민국 선수. 이 화면은 브라우저에서만 불러오고 /api는 robots.txt가 막아 매일 자동 갱신에서 빠지므로 손으로 옮긴다 (2026-12-14 기준).",
  "addons": [
   {
    "page": "oltaekwondo.html",
@@ -270,6 +270,924 @@
      "name": "Lauren Williams",
      "noc": "GBR",
      "score": "216.00"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 65kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M65",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Myong Jin Pak",
+     "noc": "PRK",
+     "score": "329"
+    },
+    {
+     "rank": "2",
+     "name": "Hampton Miller Morris",
+     "noc": "USA",
+     "score": "328"
+    },
+    {
+     "rank": "3",
+     "name": "Hongjie Ding",
+     "noc": "CHN",
+     "score": "325.5"
+    },
+    {
+     "rank": "4",
+     "name": "Muhammed Furkan Ozbek",
+     "noc": "TUR",
+     "score": "320"
+    },
+    {
+     "rank": "5",
+     "name": "Minh Tri Tran",
+     "noc": "VIE",
+     "score": "316"
+    },
+    {
+     "rank": "6",
+     "name": "Ricko Saputra",
+     "noc": "INA",
+     "score": "305.5"
+    },
+    {
+     "rank": "7",
+     "name": "Francisco Antonio Mosquera Valencia",
+     "noc": "COL",
+     "score": "304"
+    },
+    {
+     "rank": "8",
+     "name": "Bin Kasdan Mohamad Aniq",
+     "noc": "MAS",
+     "score": "300"
+    },
+    {
+     "rank": "9",
+     "name": "Wang-Heng Chen",
+     "noc": "TPE",
+     "score": "296"
+    },
+    {
+     "rank": "10",
+     "name": "Kotaro Sato",
+     "noc": "JPN",
+     "score": "295"
+    },
+    {
+     "rank": "16",
+     "name": "Yeowon Youn",
+     "noc": "KOR",
+     "score": "289"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 75kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M75",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Rahmat Erwin Abdullah",
+     "noc": "INA",
+     "score": "360"
+    },
+    {
+     "rank": "2",
+     "name": "Ryong Hyon Ri",
+     "noc": "PRK",
+     "score": "357.5"
+    },
+    {
+     "rank": "3",
+     "name": "Weeraphon Wichuma",
+     "noc": "THA",
+     "score": "355"
+    },
+    {
+     "rank": "4",
+     "name": "Hugo Fernando Montes Hurtado",
+     "noc": "COL",
+     "score": "346"
+    },
+    {
+     "rank": "5",
+     "name": "Masanori Miyamoto",
+     "noc": "JPN",
+     "score": "343"
+    },
+    {
+     "rank": "6",
+     "name": "Didarbek Jumabayev",
+     "noc": "TKM",
+     "score": "341.5"
+    },
+    {
+     "rank": "7",
+     "name": "Hyeonho Son",
+     "noc": "KOR",
+     "score": "341"
+    },
+    {
+     "rank": "8",
+     "name": "Zhenglin Peng",
+     "noc": "CHN",
+     "score": "340"
+    },
+    {
+     "rank": "9",
+     "name": "Bedabrat Bharali",
+     "noc": "IND",
+     "score": "338"
+    },
+    {
+     "rank": "10",
+     "name": "Diyorbek Ruzmetov",
+     "noc": "UZB",
+     "score": "337"
+    },
+    {
+     "rank": "—",
+     "name": "Joohyo Bak",
+     "noc": "KOR",
+     "score": "327"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 85kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M85",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Yeison Lopez Lopez",
+     "noc": "COL",
+     "score": "389.5"
+    },
+    {
+     "rank": "2",
+     "name": "Mohamed Younes Elsayed Abdelrahman",
+     "noc": "EGY",
+     "score": "387.5"
+    },
+    {
+     "rank": "3",
+     "name": "Jiangqing Lei",
+     "noc": "CHN",
+     "score": "382"
+    },
+    {
+     "rank": "4",
+     "name": "Kwang Ryol Ro",
+     "noc": "PRK",
+     "score": "381"
+    },
+    {
+     "rank": "5",
+     "name": "Marin Robu",
+     "noc": "MDA",
+     "score": "374"
+    },
+    {
+     "rank": "6",
+     "name": "Alexey Churkin",
+     "noc": "KAZ",
+     "score": "373.5"
+    },
+    {
+     "rank": "7",
+     "name": "Mohammed Alzintani",
+     "noc": "LBA",
+     "score": "371"
+    },
+    {
+     "rank": "8",
+     "name": "Sarvarbek Zafarjonov",
+     "noc": "UZB",
+     "score": "364"
+    },
+    {
+     "rank": "9",
+     "name": "Abdollah Beiranvand",
+     "noc": "IRI",
+     "score": "363"
+    },
+    {
+     "rank": "10",
+     "name": "Zurab Mskhaladze",
+     "noc": "GEO",
+     "score": "362"
+    },
+    {
+     "rank": "12",
+     "name": "Sungmin Kim",
+     "noc": "KOR",
+     "score": "356.5"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 95kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M95",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Karlos May Nasar",
+     "noc": "BUL",
+     "score": "415"
+    },
+    {
+     "rank": "2",
+     "name": "Nurgissa Adiletuly",
+     "noc": "KAZ",
+     "score": "399"
+    },
+    {
+     "rank": "3",
+     "name": "Ali Alipour",
+     "noc": "IRI",
+     "score": "396"
+    },
+    {
+     "rank": "=4",
+     "name": "Seongwon Lee",
+     "noc": "KOR",
+     "score": "385"
+    },
+    {
+     "rank": "=4",
+     "name": "Feixiang Qian",
+     "noc": "CHN",
+     "score": "385"
+    },
+    {
+     "rank": "6",
+     "name": "Goga Jajvani",
+     "noc": "GEO",
+     "score": "375"
+    },
+    {
+     "rank": "7",
+     "name": "Mukhammadkodir Toshtemirov",
+     "noc": "UZB",
+     "score": "373"
+    },
+    {
+     "rank": "—",
+     "name": "Jongbeom Won",
+     "noc": "KOR",
+     "score": "373"
+    },
+    {
+     "rank": "8",
+     "name": "Kianoush Rostami",
+     "noc": "KOS",
+     "score": "371"
+    },
+    {
+     "rank": "9",
+     "name": "Keydomar Giovanni Vallenilla Sanchez",
+     "noc": "VEN",
+     "score": "370"
+    },
+    {
+     "rank": "=10",
+     "name": "Fares Ibrahim E. H. Elbakh",
+     "noc": "QAT",
+     "score": "365"
+    },
+    {
+     "rank": "=10",
+     "name": "Manuel Albornoz Quinto Jokser",
+     "noc": "BRN",
+     "score": "365"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 110kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M110",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Akbar Djuraev",
+     "noc": "UZB",
+     "score": "432"
+    },
+    {
+     "rank": "2",
+     "name": "Alireza Nasiri",
+     "noc": "IRI",
+     "score": "418"
+    },
+    {
+     "rank": "3",
+     "name": "Shahzadbek Matyakubov",
+     "noc": "TKM",
+     "score": "417"
+    },
+    {
+     "rank": "4",
+     "name": "Luis Manuel Lauret Rodriguez",
+     "noc": "ROU",
+     "score": "416"
+    },
+    {
+     "rank": "5",
+     "name": "Po-Jen Chen",
+     "noc": "TPE",
+     "score": "410"
+    },
+    {
+     "rank": "6",
+     "name": "Huanhua Liu",
+     "noc": "CHN",
+     "score": "405"
+    },
+    {
+     "rank": "7",
+     "name": "Kolbi Malik Kwame Ferguson",
+     "noc": "USA",
+     "score": "397"
+    },
+    {
+     "rank": "8",
+     "name": "Artyom Antropov",
+     "noc": "KAZ",
+     "score": "393"
+    },
+    {
+     "rank": "9",
+     "name": "Sarmat Tebloev",
+     "noc": "RUS",
+     "score": "392"
+    },
+    {
+     "rank": "=10",
+     "name": "Gamal Mohamed Elmetwall Elbasyouni Ahmed",
+     "noc": "EGY",
+     "score": "390"
+    },
+    {
+     "rank": "=10",
+     "name": "Joen Carl Erik Vikingsson Sjoeblom",
+     "noc": "SWE",
+     "score": "390"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 +110kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/M110P",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Ali Ammar Yusur Rubaiawi",
+     "noc": "IRQ",
+     "score": "466"
+    },
+    {
+     "rank": "2",
+     "name": "Alireza Yousefi",
+     "noc": "IRI",
+     "score": "458"
+    },
+    {
+     "rank": "3",
+     "name": "Varazdat Lalayan",
+     "noc": "ARM",
+     "score": "457"
+    },
+    {
+     "rank": "4",
+     "name": "Daniil Vagaitsev",
+     "noc": "RUS",
+     "score": "431"
+    },
+    {
+     "rank": "5",
+     "name": "Bohdan Taranenko",
+     "noc": "UKR",
+     "score": "422"
+    },
+    {
+     "rank": "6",
+     "name": "Sharofiddin Amriddinov",
+     "noc": "UZB",
+     "score": "416"
+    },
+    {
+     "rank": "=7",
+     "name": "Rafael De Jesus Cerro Castillo",
+     "noc": "COL",
+     "score": "415"
+    },
+    {
+     "rank": "=7",
+     "name": "Wooman Hwang",
+     "noc": "KOR",
+     "score": "415"
+    },
+    {
+     "rank": "—",
+     "name": "Yeonghwan Song",
+     "noc": "KOR",
+     "score": "411"
+    },
+    {
+     "rank": "9",
+     "name": "Aaron Williams",
+     "noc": "USA",
+     "score": "405"
+    },
+    {
+     "rank": "10",
+     "name": "Bing-Cheng Dong",
+     "noc": "TPE",
+     "score": "403"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 53kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F53",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Jinlan Zhao",
+     "noc": "CHN",
+     "score": "227"
+    },
+    {
+     "rank": "2",
+     "name": "Miranda Eleanor Ulrey",
+     "noc": "USA",
+     "score": "220"
+    },
+    {
+     "rank": "3",
+     "name": "So Hyon Kim",
+     "noc": "PRK",
+     "score": "212.5"
+    },
+    {
+     "rank": "=4",
+     "name": "Surodchana Khambao",
+     "noc": "THA",
+     "score": "212"
+    },
+    {
+     "rank": "=4",
+     "name": "Rosegie Ramos",
+     "noc": "PHI",
+     "score": "212"
+    },
+    {
+     "rank": "6",
+     "name": "Nigora Abdullaeva",
+     "noc": "UZB",
+     "score": "201"
+    },
+    {
+     "rank": "7",
+     "name": "Gyaneshwari Yadav",
+     "noc": "IND",
+     "score": "200.5"
+    },
+    {
+     "rank": "8",
+     "name": "Mihaela-Valentina Cambei",
+     "noc": "ROU",
+     "score": "200"
+    },
+    {
+     "rank": "=9",
+     "name": "Cheng Jing Lin",
+     "noc": "TPE",
+     "score": "197"
+    },
+    {
+     "rank": "=9",
+     "name": "Luluk Diana Tri Wijayana",
+     "noc": "INA",
+     "score": "197"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 61kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F61",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Xinyi Pei",
+     "noc": "CHN",
+     "score": "254"
+    },
+    {
+     "rank": "2",
+     "name": "Jin Hae Pak",
+     "noc": "PRK",
+     "score": "242.5"
+    },
+    {
+     "rank": "3",
+     "name": "Hsing-Chun Kuo",
+     "noc": "TPE",
+     "score": "240.5"
+    },
+    {
+     "rank": "4",
+     "name": "Karen Tatiana Mosquera Caceres",
+     "noc": "COL",
+     "score": "236.5"
+    },
+    {
+     "rank": "5",
+     "name": "Katharine Emily Estep",
+     "noc": "USA",
+     "score": "234"
+    },
+    {
+     "rank": "6",
+     "name": "Maude G Charron",
+     "noc": "CAN",
+     "score": "231"
+    },
+    {
+     "rank": "7",
+     "name": "Rafiatu Folashade Lawal",
+     "noc": "NGR",
+     "score": "230"
+    },
+    {
+     "rank": "8",
+     "name": "Kamila Konotop",
+     "noc": "UKR",
+     "score": "228"
+    },
+    {
+     "rank": "9",
+     "name": "Elreen Ann Ando",
+     "noc": "PHI",
+     "score": "227"
+    },
+    {
+     "rank": "10",
+     "name": "Suratwadee Yodsarn",
+     "noc": "THA",
+     "score": "226"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 69kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F69",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Kuk Hyang Song",
+     "noc": "PRK",
+     "score": "275"
+    },
+    {
+     "rank": "2",
+     "name": "Haili Chu",
+     "noc": "CHN",
+     "score": "251"
+    },
+    {
+     "rank": "3",
+     "name": "Julieth Alejandra Rodriguez Quintero",
+     "noc": "COL",
+     "score": "246"
+    },
+    {
+     "rank": "4",
+     "name": "Fransheska Mari Matias Marcial",
+     "noc": "DOM",
+     "score": "244"
+    },
+    {
+     "rank": "5",
+     "name": "Charlotte Simoneau",
+     "noc": "CAN",
+     "score": "240"
+    },
+    {
+     "rank": "=6",
+     "name": "Zarina Gusalova",
+     "noc": "RUS",
+     "score": "239"
+    },
+    {
+     "rank": "=6",
+     "name": "Genna Romida Toko Kegne",
+     "noc": "ITA",
+     "score": "239"
+    },
+    {
+     "rank": "=8",
+     "name": "Roufida Fathi Taha Abdeltawwab",
+     "noc": "EGY",
+     "score": "237"
+    },
+    {
+     "rank": "=8",
+     "name": "Siuzanna Valodzka",
+     "noc": "BLR",
+     "score": "237"
+    },
+    {
+     "rank": "10",
+     "name": "Reihaneh Karimi",
+     "noc": "IRI",
+     "score": "236"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 77kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F77",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Olivia Lynn Reeves",
+     "noc": "USA",
+     "score": "273"
+    },
+    {
+     "rank": "2",
+     "name": "Qiuxia Yang",
+     "noc": "CHN",
+     "score": "267"
+    },
+    {
+     "rank": "3",
+     "name": "Kuk Hyang Song",
+     "noc": "PRK",
+     "score": "265"
+    },
+    {
+     "rank": "4",
+     "name": "Sara Samir Elsayed Mohamed Ahmed",
+     "noc": "EGY",
+     "score": "260"
+    },
+    {
+     "rank": "5",
+     "name": "Maria Fernanda Mena Mosquera",
+     "noc": "COL",
+     "score": "256.5"
+    },
+    {
+     "rank": "6",
+     "name": "Varvara Kuzminova",
+     "noc": "RUS",
+     "score": "251.5"
+    },
+    {
+     "rank": "7",
+     "name": "Angie Paola Palacios Dajomes",
+     "noc": "ECU",
+     "score": "251"
+    },
+    {
+     "rank": "8",
+     "name": "Taiwo Liadi",
+     "noc": "NGR",
+     "score": "250"
+    },
+    {
+     "rank": "9",
+     "name": "Anna Janette Tellervo Ylisoini",
+     "noc": "FIN",
+     "score": "246.5"
+    },
+    {
+     "rank": "10",
+     "name": "Aremi Fuentes Zavala",
+     "noc": "MEX",
+     "score": "239.5"
+    },
+    {
+     "rank": "12",
+     "name": "Iseul Kim",
+     "noc": "KOR",
+     "score": "238"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 86kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F86",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Guifang Liao",
+     "noc": "CHN",
+     "score": "291"
+    },
+    {
+     "rank": "2",
+     "name": "Marushchak Alina",
+     "noc": "BRN",
+     "score": "272"
+    },
+    {
+     "rank": "3",
+     "name": "Yudelina Mejia Peguero",
+     "noc": "DOM",
+     "score": "266"
+    },
+    {
+     "rank": "4",
+     "name": "Ella Nicholson",
+     "noc": "USA",
+     "score": "265"
+    },
+    {
+     "rank": "5",
+     "name": "Anamjan Rustamova",
+     "noc": "TKM",
+     "score": "264"
+    },
+    {
+     "rank": "6",
+     "name": "Suhyeon Kim",
+     "noc": "KOR",
+     "score": "258"
+    },
+    {
+     "rank": "7",
+     "name": "Madias Dodo Nzesso Ngake",
+     "noc": "GBR",
+     "score": "253"
+    },
+    {
+     "rank": "8",
+     "name": "Emma Poghosyan",
+     "noc": "ARM",
+     "score": "249"
+    },
+    {
+     "rank": "9",
+     "name": "Rigina Adashbaeva",
+     "noc": "UZB",
+     "score": "248"
+    },
+    {
+     "rank": "10",
+     "name": "Mairyn Vanessa Hernandez Lizarraga",
+     "noc": "MEX",
+     "score": "247"
+    }
+   ]
+  },
+  {
+   "page": "olweightlifting.html",
+   "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 +86kg",
+   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "updated": "2026-12-14",
+   "sourceLabel": "totalintel",
+   "scoreLabel": "평균(kg)",
+   "source": "https://totalintel.org/c/F86P",
+   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준이라 같은 나라 둘째 선수는 —. 실제 출전권은 OQR 점수로 정해짐",
+   "rows": [
+    {
+     "rank": "1",
+     "name": "Yan Li",
+     "noc": "CHN",
+     "score": "317"
+    },
+    {
+     "rank": "2",
+     "name": "Hyejeong Park",
+     "noc": "KOR",
+     "score": "286"
+    },
+    {
+     "rank": "—",
+     "name": "Hyoeon Kim",
+     "noc": "KOR",
+     "score": "277"
+    },
+    {
+     "rank": "=3",
+     "name": "Naryury Alexandra Perez Reveron",
+     "noc": "VEN",
+     "score": "270"
+    },
+    {
+     "rank": "=3",
+     "name": "Ling Chen Wang",
+     "noc": "TPE",
+     "score": "270"
+    },
+    {
+     "rank": "5",
+     "name": "Lyubov Kovalchuk",
+     "noc": "KAZ",
+     "score": "263"
+    },
+    {
+     "rank": "6",
+     "name": "Marifelix Sarria Ruiz",
+     "noc": "CUB",
+     "score": "261"
+    },
+    {
+     "rank": "7",
+     "name": "Taiane Justino De Lima",
+     "noc": "BRA",
+     "score": "260"
+    },
+    {
+     "rank": "8",
+     "name": "Rahma Ahmed Abdelrazek Hassan Elsayed",
+     "noc": "EGY",
+     "score": "259"
+    },
+    {
+     "rank": "9",
+     "name": "Mary Anne Theisen Lappen",
+     "noc": "USA",
+     "score": "258"
+    },
+    {
+     "rank": "10",
+     "name": "Crismery Dominga Santana Peguero",
+     "noc": "DOM",
+     "score": "257"
     }
    ]
   }
