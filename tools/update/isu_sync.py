@@ -32,7 +32,7 @@ SPORTS = [dict(key='short-track', page='wishorttrack.html', sport='쇼트트랙'
                cup='월드투어', cards=ST),
           dict(key='speed-skating', page='wispeedskating.html', sport='스피드스케이팅', slug='speedskating',
                title='ISU 스피드스케이팅 월드컵', cup='월드컵', cards=SS)]
-KO = {'Nahyun LEE': '이나현', 'Jaewon CHUNG': '정재원', 'Junho KIM': '김준호', 'Seungmin CHO': '조승민', 'Jiwoo PARK': '박지우'}
+KO = {'Korea Skating Union': '대한민국', 'Nahyun LEE': '이나현', 'Jaewon CHUNG': '정재원', 'Junho KIM': '김준호', 'Seungmin CHO': '조승민', 'Jiwoo PARK': '박지우'}
 
 
 def letters(n):
