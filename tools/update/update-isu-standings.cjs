@@ -7,7 +7,9 @@ const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'../..'),BASE='https://isu-skating.com/en/';
 // 종목별로 받을 표 (제목 정규식). 목록은 모든 종목을 다 적어 둔다.
 const WANT={'short-track':/^(ISU Crystal Globe Classification (Men|Women)|World Tour Classification by discipline .*)\b/i,
-            'speed-skating':null,'figure-skating':null};
+            'speed-skating':/^ISU World Cup (500 ?m|1000 ?m|1500 ?m|Long Distances|Mass Start|Team Pursuit|Team Sprint) (Men|Women)\b/i,'figure-skating':null};
+// 헤드리스 표시가 붙은 브라우저에는 'View More'가 행을 더 주지 않는 것으로 보여 보통 크롬처럼 연다
+const UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const NEED=40;
 async function consent(page){ // 쿠키 창이 버튼을 가리면 'View More'가 눌리지 않는다. 필수 쿠키만 남긴다.
   const d=page.locator('#CybotCookiebotDialogBodyButtonDecline, button:has-text("Deny")');
@@ -42,7 +44,8 @@ async function table(page,sport,href){
   await page.waitForFunction(()=>/\btotal\b/i.test(document.querySelector('main')?.innerText||''),null,{timeout:45000});
   await page.waitForTimeout(1500);await consent(page);
   const rows=async()=>(parse(await page.locator('main').innerText())||{rows:[]}).rows.length;
-  for(let i=0;i<8&&await rows()<NEED;i++)if(!await more(page,rows))break;
+  const r0=await rows();for(let i=0;i<8&&await rows()<NEED;i++)if(!await more(page,rows))break;
+  if(!table.logged){table.logged=1;console.log(`isu: View More 버튼 ${await page.locator('main button:has-text("View More")').count()}개, 행 ${r0} → ${await rows()}`);}
   const t=parse(await page.locator('main').innerText());
   if(!t||!t.rows.length)throw Error('행을 못 읽음 '+url);
   if(t.rows.slice(0,5).some(r=>!/^[A-Z]{3}\d?$/.test(r.noc)))throw Error('NOC 열 검증 실패 '+url);
@@ -50,7 +53,8 @@ async function table(page,sport,href){
 }
 async function run(){let browser;try{
   console.log('isu: 월드 스탠딩 받는 중');
-  browser=await chromium.launch({headless:true});const page=await browser.newPage();
+  browser=await chromium.launch({headless:true});
+  const page=await (await browser.newContext({userAgent:UA,viewport:{width:1366,height:900},locale:'en-US'})).newPage();
   const out={source:BASE,fetchedAt:new Date().toISOString(),sports:{}};
   const dest=path.join(root,'data','isu-standings.json');
   const old=fs.existsSync(dest)?JSON.parse(fs.readFileSync(dest,'utf8')):{sports:{}};
@@ -65,5 +69,5 @@ async function run(){let browser;try{
   }
   fs.writeFileSync(dest+'.tmp',JSON.stringify(out,null,1)+'\n');fs.renameSync(dest+'.tmp',dest);
 }catch(e){console.error('isu: '+e.message+' — 기존 파일 유지');process.exitCode=1;}finally{await browser?.close();}}
-setTimeout(()=>{console.error('isu: 5분 초과 — 기존 파일 유지');process.exit(1);},300000).unref();
+setTimeout(()=>{console.error('isu: 9분 초과 — 기존 파일 유지');process.exit(1);},540000).unref();
 run();

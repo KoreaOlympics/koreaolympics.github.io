@@ -57,7 +57,7 @@ CONFIG.update({
     'olgolf.html': {'mode': 'source'},
     # 스케이트보딩: tools/update/skate_sync.py가 WSR에 LA28 규정(국가당 3명 20명·대륙 보장·개최국)을 적용해 status·qual을 넣는다.
     'olskateboard.html': {'mode': 'source'},
-    'wishorttrack.html': {'mode': 'source'},
+    'wishorttrack.html': {'mode': 'source'}, 'wispeedskating.html': {'mode': 'source'},
 })
 DEFAULT = {'mode': 'source', 'show': 10, 'korea': True, 'full': True, 'fullMax': 60}
 
