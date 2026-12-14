@@ -107,8 +107,8 @@
       "url": "https://www.mastkd.com/2026/12/china-and-iran-share-top-honors-at-wuxi-grand-slam/"
     },
     "tv_rank": {
-      "title": "TAEKWONDO.TV · WT 올림픽 랭킹 2026년 12월판 (WT 자료 재게시)",
-      "url": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/m-58kg"
+      "title": "Totallympics · WT 올림픽 랭킹 (2026년 12월 기준, TAEKWONDO.TV 12월판과 대조)",
+      "url": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-rankings/"
     },
     "mastkd_la28": {
       "title": "MASTKD · LA28 태권도 일정·경기장 (2025.11)",
@@ -6769,7 +6769,7 @@
       "medalSources": [
         "https://www.mastkd.com/2026/12/china-and-iran-share-top-honors-at-wuxi-grand-slam/"
       ],
-      "resultNote": "입상자는 MASTKD 결과 기사 한 곳에서 확인했다. 여자 -49kg 은메달은 기사 표기(Xiaolu Wang)를 따랐다."
+      "resultNote": "입상자는 MASTKD 결과 기사로 확인했다."
     },
     {
       "id": "gp27a",
@@ -6898,12 +6898,14 @@
     "edition": "2026-12",
     "source": "tv_rank",
     "urls": {
-      "m58": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/m-58kg",
-      "m68": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/m-68kg",
-      "m80": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/m-80kg",
-      "w49": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/f-49kg",
-      "w57": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/f-57kg",
-      "w67": "https://taekwondo.tv/en/rankings/olympic-kyorugi/olympic-senior/f-67kg"
+      "men58kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-mens-58kg-r3950/",
+      "men68kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-mens-68kg-r3951/",
+      "men80kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-mens-80kg-r3952/",
+      "menover80kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-mens-80kg-r3953/",
+      "women49kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-womens-49kg-r3954/",
+      "women57kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-womens-57kg-r3955/",
+      "women67kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-womens-67kg-r3956/",
+      "womenover67kg": "https://totallympics.com/qualification-tracker/los-angeles-2028/qualification-by-sport/taekwondo/wt-olympic-ranking-womens-67kg-r3957/"
     },
     "rows": {
       "m58": [
@@ -7115,8 +7117,77 @@
           "noc": "KOR",
           "points": "92.03"
         }
+      ],
+      "mo80": [
+        {
+          "rank": 1,
+          "name": "Seif Eissa",
+          "noc": "EGY",
+          "points": "174.56"
+        },
+        {
+          "rank": 2,
+          "name": "Caden Cunningham",
+          "noc": "GBR",
+          "points": "167.92"
+        },
+        {
+          "rank": 3,
+          "name": "Arian Salimi",
+          "noc": "IRI",
+          "points": "153.20"
+        },
+        {
+          "rank": 4,
+          "name": "Rafail Aiukaev",
+          "noc": "RUS",
+          "points": "106.00"
+        },
+        {
+          "rank": 5,
+          "name": "Marat Mavlonov",
+          "noc": "UZB",
+          "points": "89.47"
+        },
+        {
+          "rank": 8,
+          "name": "강상현",
+          "noc": "KOR",
+          "points": "74.32"
+        }
+      ],
+      "wo67": [
+        {
+          "rank": 1,
+          "name": "Sarah Chaâri",
+          "noc": "BEL",
+          "points": "225.52"
+        },
+        {
+          "rank": 2,
+          "name": "Anastasiia Kosmycheva",
+          "noc": "RUS",
+          "points": "213.20"
+        },
+        {
+          "rank": 3,
+          "name": "Hana Zarrinkamar Roudbari",
+          "noc": "IRI",
+          "points": "150.00"
+        },
+        {
+          "rank": 4,
+          "name": "Lauren Williams",
+          "noc": "GBR",
+          "points": "149.89"
+        },
+        {
+          "rank": 5,
+          "name": "송다빈",
+          "noc": "KOR",
+          "points": "127.68"
+        }
       ]
-    },
-    "note": "남자 +80kg·여자 +67kg 12월판은 확인하지 못했다."
+    }
   }
 }
