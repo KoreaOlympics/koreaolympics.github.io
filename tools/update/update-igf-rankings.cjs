@@ -18,7 +18,7 @@ async function run(){let browser;try{
   await page.goto(URL,{waitUntil:'domcontentloaded',timeout:60000});
   const men=await rows(page);check(men,'남자');
   const body=await page.locator('body').innerText();const m=body.match(/As of\s+(\d{1,2}) (\w{3}) (\d{4})/i);if(!m)throw Error('기준일 없음');
-  const asOf=`${m[3]}-${String(MON[m[2]]).padStart(2,'0')}-${m[1].padStart(2,'0')}`;
+  const asOf=`${m[3]}-${String(MON[m[2][0].toUpperCase()+m[2].slice(1,3).toLowerCase()]).padStart(2,'0')}-${m[1].padStart(2,'0')}`;
   const first=men[0].name;await page.getByRole('tab',{name:/women/i}).click();
   await page.waitForFunction(f=>{const r=[...document.querySelectorAll('table tr')].find(r=>r.querySelectorAll('td').length>=7);return r&&!r.innerText.includes(f);},first,{timeout:30000});
   await page.waitForTimeout(1500);const women=await rows(page);check(women,'여자');
