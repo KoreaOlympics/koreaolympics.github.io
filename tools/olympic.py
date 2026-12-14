@@ -16,6 +16,12 @@ ROOT = Path(__file__).resolve().parents[1]
 REG = ROOT / 'data/olympic-structure.json'
 GEN = 'koreaolympics-structure'
 CSS = 'css/site.css'
+
+
+def css_ver():
+    """CSS 링크 뒤 ?v= 값: 파일 내용이 바뀌면 바뀌어 브라우저 캐시에 남은 옛 CSS를 쓰지 않게 한다."""
+    import hashlib
+    return hashlib.sha1((ROOT / CSS).read_bytes()).hexdigest()[:8]
 SITE = '코리아 올림픽스'
 GENDER = {'men': '남자', 'women': '여자', 'mixed': '혼성', 'open': '성별 구분 없음'}
 E = lambda s: html.escape(str(s), quote=True)
@@ -343,7 +349,7 @@ def page(title, up, body, desc):
 <meta name="generator" content="{GEN}">
 <meta name="description" content="{E(desc)}">
 <title>{E(title)}</title>
-<link rel="stylesheet" href="{up}{CSS}">
+<link rel="stylesheet" href="{up}{CSS}?v={css_ver()}">
 </head>
 <body>
 <header class="site"><a href="{up}index.html">{SITE}</a><form class="site-search" action="{up}explore.html" role="search"><input type="search" name="q" placeholder="문서 검색" aria-label="문서 검색"><button type="submit">검색</button></form><nav><a href="{up}explore.html">탐색</a><a href="{up}updates.html">갱신 현황</a></nav></header>
@@ -361,9 +367,9 @@ RANK_CARD_LIMIT = {'oljudo.html': 20, 'olweightlifting.html': 15}
 #  - 행에 "qual": true 가 있으면 그 행 (어느 허브든),
 #  - QUAL_PAGES 허브는 행의 status가 QUAL_STATUS 중 하나여도 그 행,
 #  - 랭킹 항목에 "qualify": N(정수, "cut"도 같은 뜻)이 있으면 그 표의 순위 목록 앞 N행 (없으면 허브 기본값 QUALIFY_TOP).
-QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상'}
+QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상', 'GS 출전권 예상'}
 # 표에 '자격' 열(행의 status)을 보이는 허브.
-STATUS_COL = {'oljudo.html'}
+STATUS_COL = {'oljudo.html', 'oltaekwondo.html'}
 QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
 QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
@@ -372,7 +378,7 @@ GRID_ROWS = {'olbadminton.html': ['단식', '복식']}
 GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
 QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
-             'oltaekwondo.html': '태권도는 집계의 랭킹 쿼터 표시 행(국가당 1명).',
+             'oltaekwondo.html': '태권도는 올림픽 랭킹에서 국가당 1명씩 상위 5명, 그랜드슬램 메리트 포인트는 1위(1위가 이미 상위 5에 들면 2위, 국가당 1명). JT 기준 예상.',
              'oljudo.html': '유도는 국가별 1명씩 거른 순위에서 자격 열이 직행·개최국·대륙 쿼터인 행. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
@@ -452,7 +458,9 @@ def related_block(s, today=None):
                 continue
             note = f' · {E(a["note"])}' if a.get('note') else ''
             extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
-                      + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
+                      + rank_rows(a['rows'], a.get('scoreLabel', '점수'),
+                                  {id(x) for x in a['rows'] if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS)},
+                                  None, page in STATUS_COL and any(x.get('status') for x in a['rows'])))
         table = main_rows(r, r.get('show'), merged)
         any_qual = any_qual or 'class="qual"' in table or ' qual"' in table
         if r.get('statusNote'):
