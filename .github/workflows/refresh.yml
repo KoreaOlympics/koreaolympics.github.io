@@ -1,5 +1,5 @@
 # 자료 갱신 한 곳: 매일 자동 자료를 다시 읽고, 자료 파일(data/)을 손으로 고쳐 올리면 바로 문서를 다시 만든다.
-# - 매일(예약·수동 실행): 유도·펜싱·배드민턴·탁구 랭킹, 수영 기록, 하계 대회 결과 전체, 역도 잠정 OQR을 다시 읽는다. 하나가 실패해도 나머지는 계속한다.
+# - 매일(예약·수동 실행): 유도·펜싱(단체·개인)·배드민턴·탁구 랭킹, 수영 기록, 하계 대회 결과 전체, 역도 잠정 OQR을 다시 읽는다. 하나가 실패해도 나머지는 계속한다.
 # - 푸시(data/ 변경): 읽지 않고, 고친 파일의 기준일(asof)을 오늘로 맞춘 뒤 문서만 다시 만든다.
 # 바뀐 것이 있을 때만 커밋 한 번·배포 한 번. 매시 실시간(summer-live·winter-live)은 따로 돈다.
 name: Refresh
@@ -49,6 +49,7 @@ jobs:
           python tools/qualified.py
           python tools/pathways.py
           python tools/private_rankings.py render
+          python tools/update/update_fie_rankings.py sync   # 펜싱 허브 랭킹 카드 (FIE 단체·개인 → LA28 예상)
           python tools/summer_live.py render
           python tools/summer_pages.py
           python tools/olympic.py build
