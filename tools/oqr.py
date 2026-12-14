@@ -46,6 +46,8 @@ CONFIG.update({
     'olbadminton.html': {'mode': 'source'},
     # 사격: 행의 "qual"(도하 세계선수권 국가 출전권 선수)과 항목의 koreaTop을 쓴다.
     'olshooting.html': {'mode': 'source'},
+    # 양궁: World Archery 세계랭킹 원본. 행의 "qual"(아시안게임 국가 출전권, 컴파운드 혼성은 개최국·세계랭킹 예상 포함).
+    'olarchery.html': {'mode': 'source'},
 })
 DEFAULT = {'mode': 'source', 'show': 10, 'korea': True, 'full': True, 'fullMax': 60}
 
