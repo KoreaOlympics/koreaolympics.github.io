@@ -364,7 +364,14 @@ def page(title, up, body, desc):
 # 랭킹 카드의 출전 순서·자격·음영·대한민국 줄·전체 펼치기는 tools/oqr.py (OQR 공용 장치, 허브별 설정 oqr.CONFIG).
 # 올림픽 출전권 범위 행은 연초록 (class="qual", css/site.css --qual). 흑백 원칙의 예외 (PRINCIPLES.md 0-1).
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
-GRID_ROWS = {'olbadminton.html': ['단식', '복식'], 'olshooting.html': ['권총', '소총'], 'olarchery.html': ['개인', '단체', '혼성'], 'olfencing.html': ['단체', '개인']}
+# 묶음은 낱말 하나 또는 낱말 여러 개의 튜플(모두 들어 있어야 함).
+GRID_ROWS = {'olbadminton.html': ['단식', '복식'], 'olshooting.html': ['권총', '소총'], 'olarchery.html': ['개인', '단체', '혼성'],
+             'olfencing.html': [('남자', '단체'), ('남자', '개인'), ('여자', '단체'), ('여자', '개인')],
+             'oljudo.html': ['남자', '여자', '혼성']}
+# 묶음 안의 카드 순서 (이름에 든 낱말 순). 펜싱은 열마다 같은 종목이 오게 해서 단체 카드 바로 밑에 같은 종목 개인 카드가 온다.
+GRID_ORDER = {'olfencing.html': ['에페', '플뢰레', '사브르']}
+# 선수 이름이 길어 4열에서 줄바꿈이 심한 허브는 3열로, 본문 폭도 조금 넓힌다 (css/site.css .rank-grid.cols3).
+GRID_COLS3 = {'olfencing.html', 'oljudo.html'}
 # 열이 많은 표를 쓰는 허브는 격자 칸을 넓힌다 (한 줄에 2~3개).
 GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
@@ -472,14 +479,17 @@ def related_block(s, today=None):
         if any_qual:
             html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'
                               + f' {E(QUAL_NOTE.get(page, QUAL_NOTE_DEFAULT))}' + '</p>')
-        grid = 'rank-grid wide' if page in GRID_WIDE else 'rank-grid'
+        grid = 'rank-grid wide' if page in GRID_WIDE else 'rank-grid cols3' if page in GRID_COLS3 else 'rank-grid'
         groups = GRID_ROWS.get(page)
         if groups:
             # 줄 나누기: 이름에 든 낱말 순서대로 묶는다 (예: 배드민턴 단식 한 줄, 복식 한 줄). 어느 낱말도 없으면 맨 뒤 묶음.
             names = [r.get('name', '') for r in d['rankings'] if r.get('page') == page and r.get('rows')]
-            pick = lambda nm: next((i for i, w in enumerate(groups) if w in nm), len(groups))
+            has = lambda nm, w: all(x in nm for x in (w if isinstance(w, tuple) else (w,)))
+            pick = lambda nm: next((i for i, w in enumerate(groups) if has(nm, w)), len(groups))
+            order = GRID_ORDER.get(page, [])
+            rank = lambda nm: next((i for i, w in enumerate(order) if w in nm), len(order))
             for g in range(len(groups) + 1):
-                part = [c for c, nm in zip(cards, names) if pick(nm) == g]
+                part = [c for c, nm in sorted([(c, nm) for c, nm in zip(cards, names) if pick(nm) == g], key=lambda t: rank(t[1]))]
                 if part:
                     html_parts.append(f'<div class="{grid}">\n' + '\n'.join(part) + '\n</div>')
         else:

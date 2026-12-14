@@ -215,7 +215,9 @@ td.stale { color: var(--live); font-weight: 700; }
 /* 관련 대회 · 랭킹: 랭킹 표 카드(tools/olympic.py related_block)를 넓은 화면에서 격자로 (최대 4열). 모바일(720px 이하)은 지금처럼 세로로 쌓인다. */
 @media (min-width: 721px) {
   .rank-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 16px; align-items: start; margin-bottom: 1em; }
-  .rank-grid.wide { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }  /* 열이 많은 표 (역도): 한 줄에 2~3체급 */
+  .rank-grid.wide { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+  .rank-grid.cols3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 20px; }  /* 선수 이름이 긴 허브 (펜싱·유도): 3열 */
+  main.article:has(.rank-grid.cols3) { max-width: 1240px; }  /* 3열 허브는 본문을 조금 넓힌다 */  /* 열이 많은 표 (역도): 한 줄에 2~3체급 */
   .rank-card { min-width: 0; }
   .rank-card h3 { font-size: 1em; margin: .9em 0 .2em; }
   .rank-card .note { margin: 0 0 .35em; font-size: .82em; }
