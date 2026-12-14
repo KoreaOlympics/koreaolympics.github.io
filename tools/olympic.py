@@ -377,16 +377,16 @@ STATUS_COL = {'oljudo.html', 'oltaekwondo.html'}
 QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html', 'olbasketball.html', 'olcycling.html', 'olgolf.html', 'olgymnastics.html',
               'olmarathonswim.html', 'olvolleyball.html', 'olskateboard.html', 'olarchery.html', 'olcanoe.html', 'olcricket.html',
               'oltriathlon.html', 'olhockey.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
-QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
+QUALIFY_TOP = {'olweightlifting.html': 8}  # 역도: 잠정 OQR 상위 8명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
 GRID_ROWS = {'olbadminton.html': ['단식', '복식'], 'olshooting.html': ['권총', '소총']}
 # 열이 많은 표를 쓰는 허브는 격자 칸을 넓힌다 (한 줄에 2~3개).
 GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
 QUAL_NOTE = {'olshooting.html': '사격은 2026 도하 세계선수권에서 국가 출전권을 딴 선수를 칠했다 (출전권은 국가 몫). 이 랭킹 자체로 주는 출전권은 종목당 1장(2028.05.01).',
-             'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
+             'olweightlifting.html': '역도는 잠정 OQR 상위 8명.',
              'oltaekwondo.html': '태권도는 올림픽 랭킹에서 국가당 1명씩 상위 5명, 그랜드슬램 메리트 포인트는 1위(1위가 이미 상위 5에 들면 2위, 국가당 1명). JT 기준 예상.',
-             'oljudo.html': '유도는 국가별 1명씩 거른 순위에서 자격 열이 직행·개최국·대륙 쿼터인 행. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
+             'oljudo.html': '유도는 국가별 1명씩 거른 상위 16개국을 보이고, 자격 열이 직행·개최국·대륙 쿼터인 행을 칠했다. 펼치면 국가 중복을 포함한 전체 순위가 나온다. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
 QUAL_NOTE_DEFAULT = ('Totallympics 집계가 공식 예선 규정을 지금 순위에 적용해 랭킹·대륙·개최국 쿼터로 표시한 행이다. '
                      '다른 경로로 이미 확보한 행과 예선 대회 진출 표시는 칠하지 않았다.')
@@ -446,6 +446,14 @@ def related_block(s, today=None):
 
     def name_key(x):
         return (x.get('noc'), frozenset(t.lower() for t in str(x.get('name', '')).replace('-', ' ').split()))
+    def full_block(r):
+        """fullRows(국가 중복 포함 전체 순위)가 있으면 접힌 상자로 덧붙인다 (JS 없이 details)."""
+        full = r.get('fullRows')
+        if not full:
+            return ''
+        q = {id(x) for x in full if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS)}
+        return (f'<details class="rank-full"><summary>전체 순위 펼치기 ({len(full)}명, 국가 중복 포함)</summary>'
+                + rank_rows(full, r.get('scoreLabel', '점수'), q, None, page in STATUS_COL) + '</details>')
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
     any_qual = False
     for r in d['rankings']:
@@ -483,7 +491,7 @@ def related_block(s, today=None):
         else:
             table_tail = ''
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a>{more_note}</p>'
-                     + table + table_tail + extra + '</div>')
+                     + table + table_tail + full_block(r) + extra + '</div>')
     if cards:
         if any_qual:
             html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'

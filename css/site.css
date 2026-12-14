@@ -225,3 +225,6 @@ td.stale { color: var(--live); font-weight: 700; }
   .rank-card .wikitable td:nth-child(2) { overflow-wrap: anywhere; }
   .rank-card .wikitable td:nth-child(3), .rank-card .wikitable td:nth-child(4) { white-space: nowrap; }
 }
+/* 랭킹 카드의 전체 순위 펼치기 (tools/olympic.py full_block) */
+details.rank-full { margin: .3em 0 .6em; }
+details.rank-full > summary { cursor: pointer; color: var(--link); font-size: .85em; }
