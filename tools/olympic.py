@@ -356,7 +356,21 @@ def page(title, up, body, desc):
 
 
 # 허브 '관련 대회 · 랭킹' 카드에 보이는 인원 (기본 10명). 유도는 20위까지.
-RANK_CARD_LIMIT = {'oljudo.html': 20}
+RANK_CARD_LIMIT = {'oljudo.html': 20, 'olweightlifting.html': 15}
+# 올림픽 출전권 범위 행은 연초록 (class="qual", css/site.css --qual). 흑백 원칙의 예외 (PRINCIPLES.md 0-1).
+#  - 행에 "qual": true 가 있으면 그 행 (어느 허브든),
+#  - QUAL_PAGES 허브는 행의 status가 QUAL_STATUS 중 하나여도 그 행,
+#  - 랭킹 항목에 "qualify": N(정수, "cut"도 같은 뜻)이 있으면 그 표의 순위 목록 앞 N행 (없으면 허브 기본값 QUALIFY_TOP).
+QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국'}
+QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
+QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
+# 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
+GRID_ROWS = {'olbadminton.html': ['단식', '복식']}
+# 열이 많은 표를 쓰는 허브는 격자 칸을 넓힌다 (한 줄에 2~3개).
+GRID_WIDE = {'olweightlifting.html'}
+# 연초록 범례 뒤에 붙는 허브별 기준 설명.
+QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
+             'oltaekwondo.html': '태권도는 집계의 랭킹 쿼터 표시 행(국가당 1명).'}
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
 KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
 # 랭킹 항목에 "show"(정수)가 있으면 그 표만 그 인원까지 보인다. 원칙: 그 랭킹으로 정해지는 본선 쿼터가
@@ -380,37 +394,79 @@ def related_block(s, today=None):
     # 카드 아래에 붙는 보조 순위 (예: 태권도 체급별 그랜드슬램 메리트 포인트 상위 4). attachTo = 붙일 랭킹 이름.
     addons = [a for a in (_json('data/ranking-addons.json') or {}).get('addons', []) if a.get('page') == hub_path(s) and a.get('rows')]
 
-    def rank_rows(rows, score_label='점수'):
+    def rank_rows(rows, score_label='점수', qual=(), extra=None):
+        """qual: 연초록으로 칠할 행의 id 모음. extra: (머리글 목록, 행 → 칸 값 목록) 덧붙일 열 (예: 역도 평균·평균 순위)."""
+        heads, cells = extra or ([], None)
         body = ''
         for row in rows:
-            cls = ' class="kor"' if row.get('noc') == 'KOR' else ''
-            body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td></tr>'
-        return (f'<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>{E(score_label)}</th></tr></thead>'
+            cls = ' '.join(c for c, on in (('kor', row.get('noc') == 'KOR'), ('qual', id(row) in qual)) if on)
+            cls = f' class="{cls}"' if cls else ''
+            more = ''.join(f'<td>{E(v)}</td>' for v in cells(row)) if cells else ''
+            body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td>{more}</tr>'
+        th = ''.join(f'<th>{E(h)}</th>' for h in heads)
+        return (f'<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>{E(score_label)}</th>{th}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
     page = hub_path(s)
     limit = RANK_CARD_LIMIT.get(page, 10)
 
-    def main_rows(rows, n=None):
+    def qual_ids(r):
+        top = r.get('qualify', r.get('cut', QUALIFY_TOP.get(page)))
+        return {id(x) for i, x in enumerate(r['rows'])
+                if x.get('qual') is True or (page in QUAL_PAGES and x.get('status') in QUAL_STATUS) or (top and i < top and x.get('qual') is not False)}
+
+    def main_rows(r, n=None, extra=None):
         """상위 n명 (항목의 show, 없으면 허브 기본값). KEEP_KOR_PAGES 허브는 그 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙인다."""
+        rows = r['rows']
         n = n or limit
         top = rows[:n]
         more = [x for x in rows[n:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES else []
-        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more))
+        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more), r.get('scoreLabel', '점수'), qual_ids(r), extra)
+
+    def name_key(x):
+        return (x.get('noc'), frozenset(t.lower() for t in str(x.get('name', '')).replace('-', ' ').split()))
     cards = []  # 랭킹 표는 카드로 묶어 넓은 화면에서 격자(최대 4열)로 보인다 (css/site.css .rank-grid). 모바일은 세로로 쌓인다.
+    any_qual = False
     for r in d['rankings']:
         if r.get('page') != hub_path(s) or not r.get('rows'):
             continue
-        extra = ''
+        extra, merged, notes = '', None, []
         for a in addons:
-            if a.get('attachTo') == r.get('name'):
-                label = f'{E(a["sourceLabel"])} ' if a.get('sourceLabel') else ''
-                note = f' · {E(a["note"])}' if a.get('note') else ''
-                extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
-                          + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
-        cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a></p>'
-                     + main_rows(r['rows'], r.get('show')) + extra + '</div>')
+            if a.get('attachTo') != r.get('name'):
+                continue
+            label = f'{E(a["sourceLabel"])} ' if a.get('sourceLabel') else ''
+            if a.get('merge'):
+                # 보조 순위를 따로 싣지 않고 본 표 오른쪽 열로 붙인다 (NOC와 이름 낱말로 맞춤). 맞는 선수가 없으면 —.
+                look = {name_key(x): x for x in a['rows']}
+                merged = (a.get('mergeHeads', [a.get('scoreLabel', '점수'), '순위']),
+                          lambda row, look=look: [look[name_key(row)].get('score', '') if name_key(row) in look else '—',
+                                                  look[name_key(row)].get('rank', '') if name_key(row) in look else '—'])
+                notes.append(f'{E(a.get("title", ""))}: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>'
+                             + (f' · {E(a["note"])}' if a.get('note') else ''))
+                continue
+            note = f' · {E(a["note"])}' if a.get('note') else ''
+            extra += (f'<h4>{E(a.get("title", ""))}</h4><p class="note">기준: {E(a.get("updated", ""))} · <a href="{E(a.get("source", ""))}">{label}원문</a>{note}</p>'
+                      + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
+        table = main_rows(r, r.get('show'), merged)
+        any_qual = any_qual or 'class="qual"' in table or ' qual"' in table
+        more_note = ''.join(f'<br>{x}' for x in notes)
+        cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a>{more_note}</p>'
+                     + table + extra + '</div>')
     if cards:
-        html_parts.append('<div class="rank-grid">\n' + '\n'.join(cards) + '\n</div>')
+        if any_qual:
+            html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'
+                              + (f' {E(QUAL_NOTE[page])}' if page in QUAL_NOTE else '') + '</p>')
+        grid = 'rank-grid wide' if page in GRID_WIDE else 'rank-grid'
+        groups = GRID_ROWS.get(page)
+        if groups:
+            # 줄 나누기: 이름에 든 낱말 순서대로 묶는다 (예: 배드민턴 단식 한 줄, 복식 한 줄). 어느 낱말도 없으면 맨 뒤 묶음.
+            names = [r.get('name', '') for r in d['rankings'] if r.get('page') == page and r.get('rows')]
+            pick = lambda nm: next((i for i, w in enumerate(groups) if w in nm), len(groups))
+            for g in range(len(groups) + 1):
+                part = [c for c, nm in zip(cards, names) if pick(nm) == g]
+                if part:
+                    html_parts.append(f'<div class="{grid}">\n' + '\n'.join(part) + '\n</div>')
+        else:
+            html_parts.append(f'<div class="{grid}">\n' + '\n'.join(cards) + '\n</div>')
     if not html_parts:
         return ''
     return '<section id="related">\n<h2>관련 대회 · 랭킹</h2>\n' + '\n'.join(html_parts) + '\n</section>'

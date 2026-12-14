@@ -1,7 +1,7 @@
 /* koreaolympics 공통 스타일 — 관리 대상 문서는 이 파일 하나만 쓴다 (PRINCIPLES.md 5장) */
 :root {
   --text: #202122; --muted: #54595d; --link: #3366cc; --border: #a2a9b1; --line: #c8ccd1;
-  --bg: #ffffff; --box: #f8f9fa; --head: #eaecf0; --kor: #dbe8fb; --live: #d33;
+  --bg: #ffffff; --box: #f8f9fa; --head: #eaecf0; --kor: #dbe8fb; --qual: #e6f4dc; --live: #d33;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -46,6 +46,9 @@ table.wikitable { border-collapse: collapse; background: var(--box); border: 1px
 .wikitable tbody th { text-align: left; font-weight: 400; }
 .wikitable caption { text-align: left; font-weight: 700; padding: 4px 0; }
 tr.kor > *, td.kor { background: var(--kor); }
+/* 올림픽 출전권 범위 행: 연초록 (흑백 원칙의 예외, PRINCIPLES.md 0-1). 한국 선수 행이면 연초록 바탕에 한국 글자색(.kor)이 그대로 남는다. */
+tr.qual > *, tr.kor.qual > * { background: var(--qual); }
+.qual-key { background: var(--qual); padding: 0 4px; border: 1px solid var(--line); }
 .live { display: inline-block; background: var(--live); color: #fff; font-size: .72em; font-weight: 700;
   padding: 0 5px; border-radius: 3px; vertical-align: middle; letter-spacing: .03em; }
 .note { color: var(--muted); font-size: .9em; }
@@ -212,6 +215,7 @@ td.stale { color: var(--live); font-weight: 700; }
 /* 관련 대회 · 랭킹: 랭킹 표 카드(tools/olympic.py related_block)를 넓은 화면에서 격자로 (최대 4열). 모바일(720px 이하)은 지금처럼 세로로 쌓인다. */
 @media (min-width: 721px) {
   .rank-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 16px; align-items: start; margin-bottom: 1em; }
+  .rank-grid.wide { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }  /* 열이 많은 표 (역도): 한 줄에 2~3체급 */
   .rank-card { min-width: 0; }
   .rank-card h3 { font-size: 1em; margin: .9em 0 .2em; }
   .rank-card .note { margin: 0 0 .35em; font-size: .82em; }

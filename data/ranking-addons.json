@@ -1,5 +1,5 @@
 {
- "_note": "허브 관련 대회·랭킹의 랭킹 카드 아래에 붙는 보조 순위. tools/olympic.py related_block이 attachTo(랭킹 이름)로 찾아 붙인다. 태권도(oltaekwondo.html): WT 그랜드슬램 챔피언스 시리즈 메리트 포인트 상위 4명. WT 공식 랭킹 사이트에는 이 순위가 없어 Totallympics 집계를 손으로 옮겼다 (2026-12-13 우시 대회 반영). 역도(olweightlifting.html): totalintel의 평균 합계 기준 예상 순위(Projected avg) 상위 10위와 대한민국 선수. 이 화면은 브라우저에서만 불러오고 /api는 robots.txt가 막아 매일 자동 갱신에서 빠지므로 손으로 옮긴다 (2026-12-14 기준).",
+ "_note": "허브 관련 대회·랭킹의 랭킹 카드 아래에 붙는 보조 순위. tools/olympic.py related_block이 attachTo(랭킹 이름)로 찾아 붙인다. 태권도(oltaekwondo.html): WT 그랜드슬램 챔피언스 시리즈 메리트 포인트 상위 4명. WT 공식 랭킹 사이트에는 이 순위가 없어 Totallympics 집계를 손으로 옮겼다 (2026-12-13 우시 대회 반영). 역도(olweightlifting.html): totalintel의 평균 합계 기준 예상 순위(Projected avg) 상위 10위와 대한민국 선수. merge: true라 따로 표를 만들지 않고 OQR 표의 오른쪽 열(평균·평균 순위)로 붙는다. 이 화면은 브라우저에서만 불러오고 /api는 robots.txt가 막아 매일 자동 갱신에서 빠지므로 손으로 옮긴다 (2026-12-14 기준).",
  "addons": [
   {
    "page": "oltaekwondo.html",
@@ -276,12 +276,12 @@
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 65kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M65",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -349,17 +349,22 @@
      "noc": "KOR",
      "score": "289"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 75kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M75",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -421,17 +426,22 @@
      "noc": "UZB",
      "score": "337"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 85kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M85",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -499,17 +509,22 @@
      "noc": "KOR",
      "score": "356.5"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 95kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M95",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -577,17 +592,22 @@
      "noc": "BRN",
      "score": "365"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 110kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M110",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -655,17 +675,22 @@
      "noc": "SWE",
      "score": "390"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 남자 +110kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/M110P",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -727,17 +752,22 @@
      "noc": "TPE",
      "score": "403"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 53kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F53",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -799,17 +829,22 @@
      "noc": "INA",
      "score": "197"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 61kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F61",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -871,17 +906,22 @@
      "noc": "THA",
      "score": "226"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 69kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F69",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -943,17 +983,22 @@
      "noc": "IRI",
      "score": "236"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 77kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F77",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -1021,17 +1066,22 @@
      "noc": "KOR",
      "score": "238"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 86kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F86",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -1093,17 +1143,22 @@
      "noc": "MEX",
      "score": "247"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   },
   {
    "page": "olweightlifting.html",
    "attachTo": "IWF 올림픽 예선 랭킹(OQR) 잠정 - 여자 +86kg",
-   "title": "평균 합계 기준 예상 순위 (평균 랭킹)",
+   "title": "평균 열",
    "updated": "2026-12-14",
    "sourceLabel": "totalintel",
    "scoreLabel": "평균(kg)",
    "source": "https://totalintel.org/c/F86P",
-   "note": "출전 대회 합계의 평균으로 매긴 비공식 예상 순위. 국가당 1명 기준. 실제 출전권은 OQR 점수로 정해짐",
+   "note": "출전 대회 합계 평균으로 매긴 비공식 예상 순위(국가당 1명). 평균 10위 안과 한국 선수만 옮겨 그 밖은 —",
    "rows": [
     {
      "rank": "1",
@@ -1165,6 +1220,11 @@
      "noc": "DOM",
      "score": "257"
     }
+   ],
+   "merge": true,
+   "mergeHeads": [
+    "평균(kg)",
+    "평균 순위"
    ]
   }
  ]

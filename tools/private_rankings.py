@@ -2,7 +2,7 @@
 
     python tools/private_rankings.py                # 등록된 곳 목록
     python tools/private_rankings.py render         # 받아 둔 자료로 허브 표만 다시 그린다 (인터넷 없이)
-    python tools/private_rankings.py totalintel     # 역도: totalintel.org 체급별 잠정 OQR 상위 10위 → data/private-rankings/totalintel.json
+    python tools/private_rankings.py totalintel     # 역도: totalintel.org 체급별 잠정 OQR 상위 15위 → data/private-rankings/totalintel.json
 
 - 등록부는 data/private-rankings.json (사이트·종목·읽는 방법·robots.txt 확인 결과). 새 곳은 거기에 적고 아래 READERS에 읽는 함수를 더한다.
 - 사이트의 robots.txt를 지킨다: 허용된 공개 페이지만 읽고, 금지된 경로(예: totalintel의 /api/)는 쓰지 않는다.
@@ -46,7 +46,7 @@ def ko_name(name):
     return d['names'].get(rom) or kn.guess(rom) or name
 
 
-TOP = 10  # 출전권은 체급별 상위 8명 + 대륙 1명이라 10위까지만 받는다
+TOP = 15  # 허브 표는 상위 15위 (합격선 10위, JT 지정). 출전권 규정 설명은 체급별 상위 8명 + 대륙 1명
 TI_CATS = {'F53': '여자 53kg', 'F61': '여자 61kg', 'F69': '여자 69kg', 'F77': '여자 77kg', 'F86': '여자 86kg', 'F86P': '여자 +86kg',
            'M65': '남자 65kg', 'M75': '남자 75kg', 'M85': '남자 85kg', 'M95': '남자 95kg', 'M110': '남자 110kg', 'M110P': '남자 +110kg'}
 
@@ -249,7 +249,7 @@ def sync_la28(doc):
         if not rows:
             continue
         r.update(name='IWF 올림픽 예선 랭킹(OQR) 잠정 - ' + c['label'], source=c['url'], updated=doc['fetched'][:10], rows=rows,
-                 korea=[x for x in rows if x['noc'] == 'KOR'], coverage='비공식 잠정 순위(totalintel) · 상위 10위와 대한민국 선수')
+                 korea=[x for x in rows if x['noc'] == 'KOR'], scoreLabel='OQR', coverage='비공식 잠정 순위(totalintel) · 상위 15위와 대한민국 선수')
         order.append(r)
     if not order:
         return
