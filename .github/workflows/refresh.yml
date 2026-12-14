@@ -34,8 +34,8 @@ jobs:
         run: |
           python tools/update/update_ijf_rankings.py & python tools/update/update_fie_rankings.py & python tools/private_rankings.py totalintel &
           python tools/update/update-swimming-records.py & python tools/update/update-swimming-benchmarks.py &
-          # 배드민턴(브라우저 필요)·탁구 랭킹: 저장소 밖에 Playwright를 깔아 쓴다
-          (cd "$RUNNER_TEMP" && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && cd "$GITHUB_WORKSPACE" && NODE_PATH="$RUNNER_TEMP/node_modules" node tools/update/update-racket-rankings.cjs) &
+          # 배드민턴(브라우저 필요)·탁구·골프(IGF 트래커) 랭킹: 저장소 밖에 Playwright를 깔아 쓴다
+          (cd "$RUNNER_TEMP" && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && cd "$GITHUB_WORKSPACE" && NODE_PATH="$RUNNER_TEMP/node_modules" node tools/update/update-racket-rankings.cjs; NODE_PATH="$RUNNER_TEMP/node_modules" node tools/update/update-igf-rankings.cjs) &
           python tools/summer_live.py collect --all || true
           python tools/domestic.py || true   # 부록: 전국체전 우승자 (meet.sports.or.kr)
           python tools/trials.py || true     # 부록: 국가대표 선발전 (result.sports.or.kr)
@@ -51,6 +51,7 @@ jobs:
           python tools/private_rankings.py render
           python tools/update/update_fie_rankings.py sync   # 펜싱 허브 랭킹 카드 (FIE 단체·개인 → LA28 예상)
           python tools/update/tt_sync.py   # 탁구 허브 랭킹 카드 (ITTF 단식·복식 → LA28 예상)
+          python tools/update/golf_sync.py   # 골프 허브 랭킹 카드 (IGF OGR 남녀·OMTR 예상)
           python tools/summer_live.py render
           python tools/summer_pages.py
           python tools/olympic.py build
