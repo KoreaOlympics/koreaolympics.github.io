@@ -51,6 +51,8 @@ CONFIG.update({
     # 펜싱: tools/update/update_fie_rankings.py sync가 FIE 단체·개인 공식 랭킹에 LA28 규정을 적용해 행의 status·qual을 넣는다
     # (개인 표의 국가 중복 행은 'NOC 중복'으로 가린다).
     'olfencing.html': {'mode': 'source'},
+    # 탁구: tools/update/tt_sync.py가 ITTF 세계랭킹에 LA28 규정(단식 국가당 2명, 복식 16조 국가당 1조)을 적용해 status·qual을 넣는다.
+    'oltabletennis.html': {'mode': 'source'},
 })
 DEFAULT = {'mode': 'source', 'show': 10, 'korea': True, 'full': True, 'fullMax': 60}
 

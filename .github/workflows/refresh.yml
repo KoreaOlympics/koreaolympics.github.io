@@ -50,6 +50,7 @@ jobs:
           python tools/pathways.py
           python tools/private_rankings.py render
           python tools/update/update_fie_rankings.py sync   # 펜싱 허브 랭킹 카드 (FIE 단체·개인 → LA28 예상)
+          python tools/update/tt_sync.py   # 탁구 허브 랭킹 카드 (ITTF 단식·복식 → LA28 예상)
           python tools/summer_live.py render
           python tools/summer_pages.py
           python tools/olympic.py build

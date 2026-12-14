@@ -21,11 +21,11 @@ data.events[key]={label,date,source:url,rows,koreaOutsideTop20:raw.filter(r=>r.r
 }else if(sport==='tabletennis'){
 const base='https://wtt-mobile-app-services-api.azurewebsites.net';
 const date=await fetch(base+'/api/cms/RankingDate/SEN').then(r=>{if(!r.ok)throw Error('WTT '+r.status);return r.json()});if(date.Status!=='Published')throw Error('미발표 랭킹');
-for(const [key,label] of Object.entries(events)){const url=base+'/api/cms/GetRanking'+(['ms','ws'].includes(key)?'Individuals':'Pairs')+'?TopN=20&CategoryCode=SEN&SubEventCode='+key.toUpperCase()+'&RankingYear='+date.RankingYear+'&RankingMonth='+date.RankingMonth+'&RankingWeek='+date.RankingWeek;
+for(const [key,label] of Object.entries(events)){const url=base+'/api/cms/GetRanking'+(['ms','ws'].includes(key)?'Individuals':'Pairs')+'?TopN=100&CategoryCode=SEN&SubEventCode='+key.toUpperCase()+'&RankingYear='+date.RankingYear+'&RankingMonth='+date.RankingMonth+'&RankingWeek='+date.RankingWeek;
 const j=await fetch(url).then(r=>{if(!r.ok)throw Error('WTT '+r.status);return r.json()});if(j.StatusCode!==200)throw Error('WTT 응답 오류');
-const rows=j.Result.map(r=>({rank:Number(r.RankingPosition),names:r.PlayerName?[r.PlayerName]:[r.PlayerName1,r.PlayerName1d],noc:r.AssociationCountryCode||[...new Set([r.AssociationCountryCode1,r.AssociationCountryCode1d])].join('/'),points:Number(r.Points||r.RankingPointsYTD)})).sort((a,b)=>a.rank-b.rank);validate(rows);
+const all=j.Result.map(r=>({rank:Number(r.RankingPosition),names:r.PlayerName?[r.PlayerName]:[r.PlayerName1,r.PlayerName1d],noc:r.AssociationCountryCode||[...new Set([r.AssociationCountryCode1,r.AssociationCountryCode1d])].join('/'),points:Number(r.Points||r.RankingPointsYTD)})).sort((a,b)=>a.rank-b.rank),rows=all.slice(0,20);validate(rows);
 if(j.Result.some(r=>r.RankingYear!==date.RankingYear||r.RankingWeek!==date.RankingWeek))throw Error('종목별 발표 주차 불일치');
-data.events[key]={label,date:date.RankingStatusDate,year:date.RankingYear,week:date.RankingWeek,source:url,rows};}
+data.events[key]={label,date:date.RankingStatusDate,year:date.RankingYear,week:date.RankingWeek,source:url,rows,more:all.slice(20)};}  // more: 21~100위 (LA28 출전 예상 계산용, tools/update/tt_sync.py)
 }else throw Error('지원하지 않는 종목');
 save(sport,data);console.log(sport+': 5종목 × 20위 갱신 완료');
 }catch(e){failures++;console.error(sport+': '+e.message+' — 기존 파일 유지');}}}finally{await browser?.close();}if(failures)process.exitCode=1;}
