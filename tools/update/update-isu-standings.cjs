@@ -15,7 +15,7 @@ async function consent(page){ // 쿠키 창이 버튼을 가리면 'View More'�
 }
 async function more(page,count){ // 'View More'를 누르고 행 수가 늘 때까지 최대 8초 기다린다
   const b=page.locator('main button:has-text("View More")');if(!await b.count())return false;
-  const n=await count();await b.first().scrollIntoViewIfNeeded().catch(()=>{});await b.first().click({timeout:10000}).catch(()=>{});
+  const n=await count();await b.first().evaluate(el=>el.click()).catch(()=>{}); // 고정 머리글이 가려도 눌리도록 DOM click
   for(let i=0;i<16;i++){await page.waitForTimeout(500);if(await count()>n)return true;}return false;
 }
 async function listing(page,sport){
