@@ -361,7 +361,9 @@ RANK_CARD_LIMIT = {'oljudo.html': 20, 'olweightlifting.html': 15}
 #  - 행에 "qual": true 가 있으면 그 행 (어느 허브든),
 #  - QUAL_PAGES 허브는 행의 status가 QUAL_STATUS 중 하나여도 그 행,
 #  - 랭킹 항목에 "qualify": N(정수, "cut"도 같은 뜻)이 있으면 그 표의 순위 목록 앞 N행 (없으면 허브 기본값 QUALIFY_TOP).
-QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국'}
+QUAL_STATUS = {'랭킹 쿼터', '개최국 쿼터', '대륙 쿼터', '직행', '개최국', '직행 예상', '대륙 쿼터 예상'}
+# 표에 '자격' 열(행의 status)을 보이는 허브.
+STATUS_COL = {'oljudo.html'}
 QUAL_PAGES = {'oltaekwondo.html', 'oljudo.html'}  # 다른 종목은 status 기준을 확인한 뒤 여기에 더한다
 QUALIFY_TOP = {'olweightlifting.html': 10}  # 역도: 잠정 OQR 상위 10명 (JT 지정 합격선)
 # 넓은 화면 격자에서 줄을 나눌 허브: 랭킹 이름에 든 낱말 순서대로 묶어 묶음마다 새 줄에서 시작 (모바일은 원래대로 쌓임).
@@ -371,6 +373,7 @@ GRID_WIDE = {'olweightlifting.html'}
 # 연초록 범례 뒤에 붙는 허브별 기준 설명.
 QUAL_NOTE = {'olweightlifting.html': '역도는 잠정 OQR 상위 10명.',
              'oltaekwondo.html': '태권도는 집계의 랭킹 쿼터 표시 행(국가당 1명).',
+             'oljudo.html': '유도는 국가별 1명씩 거른 순위에서 자격 열이 직행·개최국·대륙 쿼터인 행. 남자는 IJF 공식 QS 표시, 여자는 Totallympics 집계 예상.',
              'olbadminton.html': '배드민턴은 국가당 2명(조)이 가능한 시드, 단식 16번째·복식 8번째까지 칠했다. 표에 나온 선수·조는 모두 지금 순위대로라면 출전권 범위다.'}
 # 표시 인원 안에 대한민국 선수가 없으면 그 밖의 최고 순위 대한민국 선수 1명을 덧붙이는 허브.
 KEEP_KOR_PAGES = {'olweightlifting.html', 'oljudo.html', 'olbadminton.html'}
@@ -395,7 +398,7 @@ def related_block(s, today=None):
     # 카드 아래에 붙는 보조 순위 (예: 태권도 체급별 그랜드슬램 메리트 포인트 상위 4). attachTo = 붙일 랭킹 이름.
     addons = [a for a in (_json('data/ranking-addons.json') or {}).get('addons', []) if a.get('page') == hub_path(s) and a.get('rows')]
 
-    def rank_rows(rows, score_label='점수', qual=(), extra=None):
+    def rank_rows(rows, score_label='점수', qual=(), extra=None, status=False):
         """qual: 연초록으로 칠할 행의 id 모음. extra: (머리글 목록, 행 → 칸 값 목록) 덧붙일 열 (예: 역도 평균·평균 순위)."""
         heads, cells = extra or ([], None)
         body = ''
@@ -403,8 +406,10 @@ def related_block(s, today=None):
             cls = ' '.join(c for c, on in (('kor', row.get('noc') == 'KOR'), ('qual', id(row) in qual)) if on)
             cls = f' class="{cls}"' if cls else ''
             more = ''.join(f'<td>{E(v)}</td>' for v in cells(row)) if cells else ''
+            if status:
+                more += f'<td>{E(row.get("status", ""))}</td>'
             body += f'<tr{cls}><td>{E(row.get("rank", ""))}</td><td>{E(row.get("name", ""))}</td><td>{E(row.get("noc", ""))}</td><td>{E(row.get("score", ""))}</td>{more}</tr>'
-        th = ''.join(f'<th>{E(h)}</th>' for h in heads)
+        th = ''.join(f'<th>{E(h)}</th>' for h in heads) + ('<th>자격</th>' if status else '')
         return (f'<table class="wikitable narrow"><thead><tr><th>순위</th><th>선수·팀</th><th>NOC</th><th>{E(score_label)}</th>{th}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
     page = hub_path(s)
@@ -420,8 +425,9 @@ def related_block(s, today=None):
         rows = r['rows']
         n = n or limit
         top = rows[:n]
-        more = [x for x in rows[n:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES else []
-        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more), r.get('scoreLabel', '점수'), qual_ids(r), extra)
+        # koreaTop(표 밑 한 줄)이 있으면 행을 덧붙이지 않는다.
+        more = [x for x in rows[n:] if x.get('noc') == 'KOR'][:1] if page in KEEP_KOR_PAGES and not r.get('koreaTop') else []
+        return rank_rows(top + ([] if any(x.get('noc') == 'KOR' for x in top) else more), r.get('scoreLabel', '점수'), qual_ids(r), extra, page in STATUS_COL)
 
     def name_key(x):
         return (x.get('noc'), frozenset(t.lower() for t in str(x.get('name', '')).replace('-', ' ').split()))
@@ -449,9 +455,18 @@ def related_block(s, today=None):
                       + rank_rows(a['rows'], a.get('scoreLabel', '점수')))
         table = main_rows(r, r.get('show'), merged)
         any_qual = any_qual or 'class="qual"' in table or ' qual"' in table
+        if r.get('statusNote'):
+            notes.insert(0, E(r['statusNote']))
         more_note = ''.join(f'<br>{x}' for x in notes)
+        kt = r.get('koreaTop')
+        if kt:
+            # 표 밑 한 줄: 출전권 범위 밖이어도 그 체급 대한민국 최고 순위 선수.
+            table_tail = (f'<p class="note kor-top">대한민국 최고 순위: {E(kt.get("name", ""))} · {E(kt.get("rank", ""))}위 · {E(kt.get("score", ""))}점 · {E(kt.get("status", ""))}'
+                          + (f' ({E(kt["source"])})' if kt.get('source') else '') + '</p>')
+        else:
+            table_tail = ''
         cards.append(f'<div class="rank-card"><h3>{E(r.get("name", ""))}</h3><p class="note">기준: {E(r.get("updated", ""))} · <a href="{E(r.get("source", ""))}">원문</a>{more_note}</p>'
-                     + table + extra + '</div>')
+                     + table + table_tail + extra + '</div>')
     if cards:
         if any_qual:
             html_parts.append('<p class="note"><span class="qual-key">연초록</span> 행은 지금 순위대로라면 올림픽 출전권을 받는 범위다.'
