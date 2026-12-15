@@ -37,7 +37,7 @@ CONFIG = {p: {'mode': 'source', 'useStatus': True} for p in _TOTALLYMPICS}
 CONFIG.update({
     # 유도: 남자 IJF 공식 QS 표시, 여자 Totallympics 예상. 체급당 국가 1명, 기본 화면 16개국.
     'oljudo.html': {'mode': 'source', 'useStatus': True, 'perNoc': 1, 'show': 16, 'statusCol': True},
-    # 태권도 (JT 기준): 올림픽 랭킹 국가당 1명 상위 5, 그랜드슬램 메리트 1위(1위가 이미 상위 5면 2위).
+    # 태권도: 올림픽 랭킹 국가당 1명 상위 5, 그랜드슬램 메리트 1위(1위가 이미 상위 5면 2위).
     'oltaekwondo.html': {'mode': 'compute', 'quota': 5, 'perNoc': 1, 'label': '직행 예상', 'statusCol': True,
                          'bonus': {'count': 1, 'within': 2, 'label': 'GS 출전권 예상'}},
     # 역도: 잠정 OQR 체급당 국가 1명 상위 8 (대륙 대표 1명은 대륙 정보가 없어 반영 안 함).
