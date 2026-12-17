@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62759&seasoncode=2027",
   "raw": "4xPGS"
  },
- "checked_at": "2026-12-17T10:41:21.836531+00:00",
+ "checked_at": "2026-12-17T10:51:43.953073+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-17T08:30:00Z",
@@ -30,12 +30,12 @@
   },
   {
    "start_utc": "2026-12-17T12:30:00Z",
-   "title": "Parallel Giant Slalom",
+   "title": "Men's Parallel Giant Slalom",
    "round": ""
   },
   {
    "start_utc": "2026-12-17T12:30:00Z",
-   "title": "Parallel Giant Slalom",
+   "title": "Women's Parallel Giant Slalom",
    "round": ""
   }
  ],
@@ -496,732 +496,976 @@
    "gender": "W",
    "live": false,
    "runs": [
-    "In progress"
+    "Official results"
    ],
    "status": "Finished"
   },
   "25465": {
    "title": "Men's Parallel Giant Slalom Qualification",
-   "columns": [],
+   "columns": [
+    "Result"
+   ],
    "rows": [
     {
-     "order": "1",
+     "rank": 1,
+     "bib": "41",
+     "code": "9050297",
+     "name": "KARNER Christoph",
+     "year": "2003",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:15.06"
+     },
+     "status": ""
+    },
+    {
+     "rank": 2,
+     "bib": "62",
+     "code": "9320129",
+     "name": "CHO Wanhee",
+     "year": "1998",
+     "noc": "KOR",
+     "cells": {
+      "Result": "1:15.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "33",
+     "code": "9290107",
+     "name": "CORATTI Edwin",
+     "year": "1991",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:15.36"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "18",
+     "code": "7538766",
+     "name": "MARCH Aaron",
+     "year": "1986",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:15.59"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "27",
+     "code": "9510316",
+     "name": "CAVIEZEL Dario",
+     "year": "1995",
+     "noc": "SUI",
+     "cells": {
+      "Result": "1:15.69"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "39",
+     "code": "9090160",
+     "name": "ZAMFIROV Tervel",
+     "year": "2005",
+     "noc": "BUL",
+     "cells": {
+      "Result": "1:15.77"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "35",
+     "code": "9290515",
+     "name": "RABANSER Tommy",
+     "year": "2007",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:15.87"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "30",
+     "code": "9050238",
+     "name": "AUNER Arvid",
+     "year": "1997",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:15.93"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "40",
+     "code": "9290281",
+     "name": "MESSNER Gabriel",
+     "year": "1997",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.02"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "20",
+     "code": "9100945",
+     "name": "GAUDET Arnaud",
+     "year": "2000",
+     "noc": "CAN",
+     "cells": {
+      "Result": "1:16.03"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "24",
+     "code": "9320091",
+     "name": "LEE Sangho",
+     "year": "1995",
+     "noc": "KOR",
+     "cells": {
+      "Result": "1:16.05"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "44",
+     "code": "9050279",
+     "name": "BURGSTALLER Dominik",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:16.06"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "23",
+     "code": "9290151",
+     "name": "FELICETTI Mirko",
+     "year": "1992",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.09"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "32",
+     "code": "9290200",
+     "name": "BORMOLINI Maurizio",
+     "year": "1994",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.20"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "53",
+     "code": "9480747",
+     "name": "STEPANKO Iaroslav",
+     "year": "2002",
+     "noc": "AIN",
+     "cells": {
+      "Result": "1:16.23"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "38",
+     "code": "9510417",
+     "name": "CASANOVA Gian",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {
+      "Result": "1:16.29"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "46",
+     "code": "9050272",
+     "name": "PINK Matthaeus",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:16.38"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "42",
+     "code": "1659088",
+     "name": "KOSIR Zan",
+     "year": "1984",
+     "noc": "SLO",
+     "cells": {
+      "Result": "1:16.41"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "31",
+     "code": "9050042",
+     "name": "PAYER Alexander",
+     "year": "1989",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:16.51"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "19",
+     "code": "1163127",
+     "name": "FISCHNALLER Roland",
+     "year": "1980",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.54"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
      "bib": "17",
      "code": "9200092",
      "name": "BAUMEISTER Stefan",
      "year": "1993",
      "noc": "GER",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Result": "1:16.55"
+     },
      "status": ""
     },
     {
+     "rank": 22,
+     "bib": "55",
+     "code": "7560012",
+     "name": "MARGUC Rok",
+     "year": "1986",
+     "noc": "SLO",
+     "cells": {
+      "Result": "1:16.57"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "45",
+     "code": "9101129",
+     "name": "HELDMAN Ben",
+     "year": "2002",
+     "noc": "CAN",
+     "cells": {
+      "Result": "1:16.59"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "67",
+     "code": "9290497",
+     "name": "HALLER Manuel",
+     "year": "2006",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.68"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "28",
+     "code": "1054984",
+     "name": "KARL Benjamin",
+     "year": "1985",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:16.76"
+     },
+     "status": ""
+    },
+    {
+     "rank": 26,
+     "bib": "21",
+     "code": "1094969",
+     "name": "YANKOV Radoslav",
+     "year": "1990",
+     "noc": "BUL",
+     "cells": {
+      "Result": "1:16.77"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "25",
+     "code": "9290227",
+     "name": "BAGOZZA Daniele",
+     "year": "1995",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:16.86"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "60",
+     "code": "9290463",
+     "name": "SANTUARI Mike",
+     "year": "2005",
+     "noc": "ITA",
+     "cells": {
+      "Result": "1:17.21"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "56",
+     "code": "9090159",
+     "name": "GEORGIEV Kristian",
+     "year": "2004",
+     "noc": "BUL",
+     "cells": {
+      "Result": "1:17.43"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "22",
+     "code": "1093190",
+     "name": "PROMMEGGER Andreas",
+     "year": "1980",
+     "noc": "AUT",
+     "cells": {
+      "Result": "1:17.80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
+     "bib": "51",
+     "code": "9480117",
+     "name": "SOBOLEV Andrei",
+     "year": "1989",
+     "noc": "AIN",
+     "cells": {
+      "Result": "1:18.30"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "36",
+     "code": "9320014",
+     "name": "KIM Sangkyum",
+     "year": "1989",
+     "noc": "KOR",
+     "cells": {
+      "Result": ""
+     },
+     "status": ""
+    },
+    {
+     "rank": 33,
+     "bib": "52",
+     "code": "9200158",
+     "name": "PRANTL Ole-Mikkel",
+     "year": "2001",
+     "noc": "GER",
+     "cells": {
+      "Result": "38.65"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "34",
+     "code": "9200128",
+     "name": "HUBER Elias",
+     "year": "1999",
+     "noc": "GER",
+     "cells": {
+      "Result": "38.79"
+     },
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "43",
+     "code": "7300127",
+     "name": "SHIBA Masaki",
+     "year": "1986",
+     "noc": "JPN",
+     "cells": {
+      "Result": "38.94"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "61",
+     "code": "9480871",
+     "name": "KHURTIN Ilia",
+     "year": "2006",
+     "noc": "AIN",
+     "cells": {
+      "Result": "39.10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "47",
+     "code": "9430124",
+     "name": "NOWACZYK Michal",
+     "year": "1996",
+     "noc": "POL",
+     "cells": {
+      "Result": "39.16"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "74",
+     "code": "9290593",
+     "name": "MUTSCHLECHNER Tobias",
+     "year": "2010",
+     "noc": "ITA",
+     "cells": {
+      "Result": "39.34"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "48",
+     "code": "9531573",
+     "name": "OVERSTAKE Walker",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "Result": "39.35"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "29",
+     "code": "9050217",
+     "name": "OBMANN Fabian",
+     "year": "1996",
+     "noc": "AUT",
+     "cells": {
+      "Result": "39.46"
+     },
+     "status": ""
+    },
+    {
+     "rank": 41,
+     "bib": "49",
+     "code": "9090158",
+     "name": "KRASHNIAK Alexander",
+     "year": "2004",
+     "noc": "BUL",
+     "cells": {
+      "Result": "39.48"
+     },
+     "status": ""
+    },
+    {
+     "rank": 42,
+     "bib": "50",
+     "code": "9300856",
+     "name": "SHINOHARA Ryusuke",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {
+      "Result": "39.53"
+     },
+     "status": ""
+    },
+    {
+     "rank": 43,
+     "bib": "37",
+     "code": "9430120",
+     "name": "KWIATKOWSKI Oskar",
+     "year": "1996",
+     "noc": "POL",
+     "cells": {
+      "Result": "39.59"
+     },
+     "status": ""
+    },
+    {
+     "rank": 44,
+     "bib": "59",
+     "code": "9290395",
+     "name": "LANTSCHNER Fabian",
+     "year": "2002",
+     "noc": "ITA",
+     "cells": {
+      "Result": "39.60"
+     },
+     "status": ""
+    },
+    {
+     "rank": 45,
+     "bib": "58",
+     "code": "9090161",
+     "name": "GERGYOVSKI Petar",
+     "year": "2005",
+     "noc": "BUL",
+     "cells": {
+      "Result": "39.72"
+     },
+     "status": ""
+    },
+    {
+     "rank": 46,
+     "bib": "66",
+     "code": "9320223",
+     "name": "YUN Chang Ha",
+     "year": "2005",
+     "noc": "KOR",
+     "cells": {
+      "Result": "39.91"
+     },
+     "status": ""
+    },
+    {
+     "rank": 47,
+     "bib": "76",
+     "code": "9480587",
+     "name": "VITIUGOV Ilia",
+     "year": "1999",
+     "noc": "AIN",
+     "cells": {
+      "Result": "39.96"
+     },
+     "status": ""
+    },
+    {
+     "rank": 48,
+     "bib": "69",
+     "code": "9150168",
+     "name": "POCINEK Adam",
+     "year": "1999",
+     "noc": "CZE",
+     "cells": {
+      "Result": "39.99"
+     },
+     "status": ""
+    },
+    {
+     "rank": 49,
+     "bib": "70",
+     "code": "9300905",
+     "name": "KANEMATSU Naoki",
+     "year": "2002",
+     "noc": "JPN",
+     "cells": {
+      "Result": "40.70"
+     },
+     "status": ""
+    },
+    {
+     "rank": 50,
+     "bib": "54",
+     "code": "9150333",
+     "name": "MINARIK Krystof",
+     "year": "2006",
+     "noc": "CZE",
+     "cells": {
+      "Result": "41.28"
+     },
+     "status": ""
+    },
+    {
+     "rank": 51,
+     "bib": "64",
+     "code": "9301035",
+     "name": "SUGIMOTO Shikoh",
+     "year": "2004",
+     "noc": "JPN",
+     "cells": {
+      "Result": "41.95"
+     },
+     "status": ""
+    },
+    {
+     "rank": 52,
+     "bib": "73",
+     "code": "9480937",
+     "name": "SANNIKOV Konstantin",
+     "year": "2004",
+     "noc": "AIN",
+     "cells": {
+      "Result": "42.04"
+     },
+     "status": ""
+    },
+    {
+     "rank": 53,
+     "bib": "77",
+     "code": "9120181",
+     "name": "ZHANG Xinze",
+     "year": "2009",
+     "noc": "CHN",
+     "cells": {
+      "Result": "42.06"
+     },
+     "status": ""
+    },
+    {
+     "rank": 54,
+     "bib": "65",
+     "code": "9100939",
+     "name": "NAZWASKI Michael",
+     "year": "2000",
+     "noc": "CAN",
+     "cells": {
+      "Result": "42.35"
+     },
+     "status": ""
+    },
+    {
+     "rank": 55,
+     "bib": "68",
+     "code": "9530046",
+     "name": "BOTERO Emilio",
+     "year": "1988",
+     "noc": "USA",
+     "cells": {
+      "Result": "43.40"
+     },
+     "status": ""
+    },
+    {
+     "rank": 56,
+     "bib": "63",
+     "code": "9300459",
+     "name": "MOMONO Shinya",
+     "year": "1992",
+     "noc": "JPN",
+     "cells": {
+      "Result": "43.47"
+     },
+     "status": ""
+    },
+    {
+     "rank": 57,
+     "bib": "75",
+     "code": "9150343",
+     "name": "TULACH Ondrej",
+     "year": "2006",
+     "noc": "CZE",
+     "cells": {
+      "Result": "46.39"
+     },
+     "status": ""
+    },
+    {
+     "rank": 58,
+     "bib": "80",
+     "code": "1234963",
+     "name": "DOUMOS Ioannis",
+     "year": "1994",
+     "noc": "GRE",
+     "cells": {
+      "Result": "46.61"
+     },
+     "status": ""
+    },
+    {
+     "rank": 59,
+     "bib": "78",
+     "code": "9240046",
+     "name": "SZABO Marcell",
+     "year": "2005",
+     "noc": "HUN",
+     "cells": {
+      "Result": "48.04"
+     },
+     "status": ""
+    },
+    {
+     "rank": 60,
+     "bib": "79",
+     "code": "1624962",
+     "name": "LONE Zubair Ahmad",
+     "year": "1997",
+     "noc": "IND",
+     "cells": {
+      "Result": "52.81"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
+     "bib": "72",
+     "code": "9040213",
+     "name": "EDMANSON Harvey",
+     "year": "1999",
+     "noc": "AUS",
+     "cells": {
+      "Result": ""
+     },
+     "status": "Did not finish"
+    },
+    {
+     "rank": null,
+     "bib": "71",
+     "code": "9300870",
+     "name": "SHIMIZU Daichi",
+     "year": "2001",
+     "noc": "JPN",
+     "cells": {
+      "Result": ""
+     },
+     "status": "Did not finish"
+    },
+    {
+     "rank": null,
+     "bib": "57",
+     "code": "9480806",
+     "name": "MARTYNOV Vsevolod",
+     "year": "2003",
+     "noc": "AIN",
+     "cells": {
+      "Result": ""
+     },
+     "status": "Did not finish"
+    },
+    {
+     "rank": null,
+     "bib": "26",
+     "code": "9560053",
+     "name": "MASTNAK Tim",
+     "year": "1991",
+     "noc": "SLO",
+     "cells": {
+      "Result": ""
+     },
+     "status": "Did not finish"
+    }
+   ],
+   "start_list": false,
+   "start_utc": "2026-12-17T09:00:00Z",
+   "gender": "M",
+   "live": false,
+   "runs": [
+    "Official results"
+   ],
+   "status": "Finished"
+  },
+  "25599": {
+   "title": "Men's Parallel Giant Slalom",
+   "columns": [],
+   "rows": [
+    {
      "order": "1",
-     "bib": "18",
+     "bib": "4",
      "code": "7538766",
      "name": "MARCH Aaron",
      "year": "1986",
      "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 1"
     },
     {
-     "order": "2",
-     "bib": "19",
-     "code": "1163127",
-     "name": "FISCHNALLER Roland",
-     "year": "1980",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "20",
-     "code": "9100945",
-     "name": "GAUDET Arnaud",
-     "year": "2000",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "21",
-     "code": "1094969",
-     "name": "YANKOV Radoslav",
-     "year": "1990",
-     "noc": "BUL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "22",
-     "code": "1093190",
-     "name": "PROMMEGGER Andreas",
-     "year": "1980",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "23",
+     "order": "1",
+     "bib": "13",
      "code": "9290151",
      "name": "FELICETTI Mirko",
      "year": "1992",
      "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 1"
     },
     {
-     "order": "4",
-     "bib": "24",
-     "code": "9320091",
-     "name": "LEE Sangho",
-     "year": "1995",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "25",
-     "code": "9290227",
-     "name": "BAGOZZA Daniele",
-     "year": "1995",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "26",
-     "code": "9560053",
-     "name": "MASTNAK Tim",
-     "year": "1991",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "27",
+     "order": "2",
+     "bib": "5",
      "code": "9510316",
      "name": "CAVIEZEL Dario",
      "year": "1995",
      "noc": "SUI",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 2"
     },
     {
-     "order": "6",
-     "bib": "28",
-     "code": "1054984",
-     "name": "KARL Benjamin",
-     "year": "1985",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "29",
-     "code": "9050217",
-     "name": "OBMANN Fabian",
-     "year": "1996",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "30",
-     "code": "9050238",
-     "name": "AUNER Arvid",
-     "year": "1997",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "31",
-     "code": "9050042",
-     "name": "PAYER Alexander",
-     "year": "1989",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "32",
-     "code": "9290200",
-     "name": "BORMOLINI Maurizio",
-     "year": "1994",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "33",
-     "code": "9290107",
-     "name": "CORATTI Edwin",
-     "year": "1991",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "34",
-     "code": "9200128",
-     "name": "HUBER Elias",
-     "year": "1999",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "35",
-     "code": "9290515",
-     "name": "RABANSER Tommy",
-     "year": "2007",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "36",
-     "code": "9320014",
-     "name": "KIM Sangkyum",
-     "year": "1989",
-     "noc": "KOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "37",
-     "code": "9430120",
-     "name": "KWIATKOWSKI Oskar",
-     "year": "1996",
-     "noc": "POL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "38",
-     "code": "9510417",
-     "name": "CASANOVA Gian",
-     "year": "2000",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "39",
-     "code": "9090160",
-     "name": "ZAMFIROV Tervel",
-     "year": "2005",
-     "noc": "BUL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "40",
-     "code": "9290281",
-     "name": "MESSNER Gabriel",
-     "year": "1997",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "41",
-     "code": "9050297",
-     "name": "KARNER Christoph",
-     "year": "2003",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "42",
-     "code": "1659088",
-     "name": "KOSIR Zan",
-     "year": "1984",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
-     "bib": "43",
-     "code": "7300127",
-     "name": "SHIBA Masaki",
-     "year": "1986",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
-     "bib": "44",
+     "order": "2",
+     "bib": "12",
      "code": "9050279",
      "name": "BURGSTALLER Dominik",
      "year": "2001",
      "noc": "AUT",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 2"
     },
     {
-     "order": "15",
-     "bib": "45",
-     "code": "9101129",
-     "name": "HELDMAN Ben",
-     "year": "2002",
-     "noc": "CAN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "15",
-     "bib": "46",
-     "code": "9050272",
-     "name": "PINK Matthaeus",
-     "year": "2001",
+     "order": "3",
+     "bib": "8",
+     "code": "9050238",
+     "name": "AUNER Arvid",
+     "year": "1997",
      "noc": "AUT",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 3"
     },
     {
-     "order": "16",
-     "bib": "47",
-     "code": "9430124",
-     "name": "NOWACZYK Michal",
-     "year": "1996",
-     "noc": "POL",
+     "order": "3",
+     "bib": "9",
+     "code": "9290281",
+     "name": "MESSNER Gabriel",
+     "year": "1997",
+     "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 3"
     },
     {
-     "order": "16",
-     "bib": "48",
-     "code": "9531573",
-     "name": "OVERSTAKE Walker",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "17",
-     "bib": "49",
-     "code": "9090158",
-     "name": "KRASHNIAK Alexander",
-     "year": "2004",
-     "noc": "BUL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "17",
-     "bib": "50",
-     "code": "9300856",
-     "name": "SHINOHARA Ryusuke",
-     "year": "2001",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
-     "bib": "51",
-     "code": "9480117",
-     "name": "SOBOLEV Andrei",
-     "year": "1989",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
-     "bib": "52",
-     "code": "9200158",
-     "name": "PRANTL Ole-Mikkel",
-     "year": "2001",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "19",
-     "bib": "53",
-     "code": "9480747",
-     "name": "STEPANKO Iaroslav",
-     "year": "2002",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "19",
-     "bib": "54",
-     "code": "9150333",
-     "name": "MINARIK Krystof",
-     "year": "2006",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "20",
-     "bib": "55",
-     "code": "7560012",
-     "name": "MARGUC Rok",
-     "year": "1986",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "20",
-     "bib": "56",
-     "code": "9090159",
-     "name": "GEORGIEV Kristian",
-     "year": "2004",
-     "noc": "BUL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "21",
-     "bib": "57",
-     "code": "9480806",
-     "name": "MARTYNOV Vsevolod",
+     "order": "4",
+     "bib": "1",
+     "code": "9050297",
+     "name": "KARNER Christoph",
      "year": "2003",
-     "noc": "AIN",
+     "noc": "AUT",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 4"
     },
     {
-     "order": "21",
-     "bib": "58",
-     "code": "9090161",
-     "name": "GERGYOVSKI Petar",
-     "year": "2005",
-     "noc": "BUL",
+     "order": "4",
+     "bib": "16",
+     "code": "9510417",
+     "name": "CASANOVA Gian",
+     "year": "2000",
+     "noc": "SUI",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 4"
     },
     {
-     "order": "22",
-     "bib": "59",
-     "code": "9290395",
-     "name": "LANTSCHNER Fabian",
-     "year": "2002",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "22",
-     "bib": "60",
-     "code": "9290463",
-     "name": "SANTUARI Mike",
-     "year": "2005",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "61",
-     "code": "9480871",
-     "name": "KHURTIN Ilia",
-     "year": "2006",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "62",
+     "order": "5",
+     "bib": "2",
      "code": "9320129",
      "name": "CHO Wanhee",
      "year": "1998",
      "noc": "KOR",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 5"
     },
     {
-     "order": "24",
-     "bib": "63",
-     "code": "9300459",
-     "name": "MOMONO Shinya",
-     "year": "1992",
-     "noc": "JPN",
+     "order": "5",
+     "bib": "15",
+     "code": "9480747",
+     "name": "STEPANKO Iaroslav",
+     "year": "2002",
+     "noc": "AIN",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 5"
     },
     {
-     "order": "24",
-     "bib": "64",
-     "code": "9301035",
-     "name": "SUGIMOTO Shikoh",
-     "year": "2004",
-     "noc": "JPN",
+     "order": "6",
+     "bib": "7",
+     "code": "9290515",
+     "name": "RABANSER Tommy",
+     "year": "2007",
+     "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 6"
     },
     {
-     "order": "25",
-     "bib": "65",
-     "code": "9100939",
-     "name": "NAZWASKI Michael",
+     "order": "6",
+     "bib": "10",
+     "code": "9100945",
+     "name": "GAUDET Arnaud",
      "year": "2000",
      "noc": "CAN",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 6"
     },
     {
-     "order": "25",
-     "bib": "66",
-     "code": "9320223",
-     "name": "YUN Chang Ha",
+     "order": "7",
+     "bib": "6",
+     "code": "9090160",
+     "name": "ZAMFIROV Tervel",
      "year": "2005",
+     "noc": "BUL",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 7"
+    },
+    {
+     "order": "7",
+     "bib": "11",
+     "code": "9320091",
+     "name": "LEE Sangho",
+     "year": "1995",
      "noc": "KOR",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 7"
     },
     {
-     "order": "26",
-     "bib": "67",
-     "code": "9290497",
-     "name": "HALLER Manuel",
-     "year": "2006",
+     "order": "8",
+     "bib": "3",
+     "code": "9290107",
+     "name": "CORATTI Edwin",
+     "year": "1991",
      "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 8"
     },
     {
-     "order": "26",
-     "bib": "68",
-     "code": "9530046",
-     "name": "BOTERO Emilio",
-     "year": "1988",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "27",
-     "bib": "69",
-     "code": "9150168",
-     "name": "POCINEK Adam",
-     "year": "1999",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "27",
-     "bib": "70",
-     "code": "9300905",
-     "name": "KANEMATSU Naoki",
-     "year": "2002",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
-     "bib": "71",
-     "code": "9300870",
-     "name": "SHIMIZU Daichi",
-     "year": "2001",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
-     "bib": "72",
-     "code": "9040213",
-     "name": "EDMANSON Harvey",
-     "year": "1999",
-     "noc": "AUS",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "73",
-     "code": "9480937",
-     "name": "SANNIKOV Konstantin",
-     "year": "2004",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "74",
-     "code": "9290593",
-     "name": "MUTSCHLECHNER Tobias",
-     "year": "2010",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "30",
-     "bib": "75",
-     "code": "9150343",
-     "name": "TULACH Ondrej",
-     "year": "2006",
-     "noc": "CZE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "30",
-     "bib": "76",
-     "code": "9480587",
-     "name": "VITIUGOV Ilia",
-     "year": "1999",
-     "noc": "AIN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "31",
-     "bib": "77",
-     "code": "9120181",
-     "name": "ZHANG Xinze",
-     "year": "2009",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "31",
-     "bib": "78",
-     "code": "9240046",
-     "name": "SZABO Marcell",
-     "year": "2005",
-     "noc": "HUN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "32",
-     "bib": "79",
-     "code": "1624962",
-     "name": "LONE Zubair Ahmad",
-     "year": "1997",
-     "noc": "IND",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "32",
-     "bib": "80",
-     "code": "1234963",
-     "name": "DOUMOS Ioannis",
+     "order": "8",
+     "bib": "14",
+     "code": "9290200",
+     "name": "BORMOLINI Maurizio",
      "year": "1994",
-     "noc": "GRE",
+     "noc": "ITA",
      "cells": {},
      "rank": null,
-     "status": ""
+     "status": "1/8 Final - Heat 8"
     }
    ],
    "start_list": true,
-   "start_utc": "2026-12-17T09:00:00Z",
-   "gender": "M",
-   "live": false,
-   "runs": [
-    "In progress"
-   ],
-   "status": ""
-  },
-  "25599": {
-   "columns": [],
-   "rows": [],
-   "title": "Parallel Giant Slalom",
    "start_utc": "2026-12-17T12:30:00Z",
    "gender": "M",
    "live": false,
@@ -1229,9 +1473,187 @@
    "status": ""
   },
   "25598": {
+   "title": "Women's Parallel Giant Slalom",
    "columns": [],
-   "rows": [],
-   "title": "Parallel Giant Slalom",
+   "rows": [
+    {
+     "order": "1",
+     "bib": "4",
+     "code": "9405023",
+     "name": "DEKKER Michelle",
+     "year": "1996",
+     "noc": "NED",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 1"
+    },
+    {
+     "order": "1",
+     "bib": "13",
+     "code": "9205056",
+     "name": "HOCHREITER Melanie",
+     "year": "1996",
+     "noc": "GER",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 1"
+    },
+    {
+     "order": "2",
+     "bib": "5",
+     "code": "9295154",
+     "name": "CORATTI Jasmin",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 2"
+    },
+    {
+     "order": "2",
+     "bib": "12",
+     "code": "9515212",
+     "name": "BAETSCHI Flurina Neva",
+     "year": "2003",
+     "noc": "SUI",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 2"
+    },
+    {
+     "order": "3",
+     "bib": "8",
+     "code": "9055099",
+     "name": "ANKELE Martina",
+     "year": "2002",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 3"
+    },
+    {
+     "order": "3",
+     "bib": "9",
+     "code": "1004920",
+     "name": "RIEGLER Claudia",
+     "year": "1973",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 3"
+    },
+    {
+     "order": "4",
+     "bib": "1",
+     "code": "9155072",
+     "name": "MADEROVA Zuzana",
+     "year": "2003",
+     "noc": "CZE",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 4"
+    },
+    {
+     "order": "4",
+     "bib": "16",
+     "code": "9515154",
+     "name": "GASSER Larissa",
+     "year": "1997",
+     "noc": "SUI",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 4"
+    },
+    {
+     "order": "5",
+     "bib": "2",
+     "code": "9485379",
+     "name": "NADYRSHINA Sofiya",
+     "year": "2003",
+     "noc": "AIN",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 5"
+    },
+    {
+     "order": "5",
+     "bib": "15",
+     "code": "9535569",
+     "name": "PFLUM Iris",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 5"
+    },
+    {
+     "order": "6",
+     "bib": "7",
+     "code": "9295158",
+     "name": "FAVA Elisa",
+     "year": "2003",
+     "noc": "ITA",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 6"
+    },
+    {
+     "order": "6",
+     "bib": "10",
+     "code": "9485445",
+     "name": "KARIMOVA Polina",
+     "year": "2005",
+     "noc": "AIN",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 6"
+    },
+    {
+     "order": "7",
+     "bib": "6",
+     "code": "9305427",
+     "name": "MIKI Tsubaki",
+     "year": "2003",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 7"
+    },
+    {
+     "order": "7",
+     "bib": "11",
+     "code": "9105627",
+     "name": "WEI Lanxi",
+     "year": "2009",
+     "noc": "CAN",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 7"
+    },
+    {
+     "order": "8",
+     "bib": "3",
+     "code": "9295132",
+     "name": "CAFFONT Elisa",
+     "year": "1999",
+     "noc": "ITA",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 8"
+    },
+    {
+     "order": "8",
+     "bib": "14",
+     "code": "9105371",
+     "name": "BUCK Kaylie",
+     "year": "2000",
+     "noc": "CAN",
+     "cells": {},
+     "rank": null,
+     "status": "1/8 Final - Heat 8"
+    }
+   ],
+   "start_list": true,
    "start_utc": "2026-12-17T12:30:00Z",
    "gender": "W",
    "live": false,
@@ -1252,6 +1674,66 @@
    "name": "JANG Seo Hee",
    "noc": "KOR",
    "time": "1:27.56",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62759",
+   "sport": "snowboard",
+   "event": "live 평행대회전",
+   "distance": "Men's Parallel Giant Slalom Qualification",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-17T09:00:00Z",
+   "rank": 2,
+   "name": "CHO Wanhee",
+   "noc": "KOR",
+   "time": "1:15.10",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62759",
+   "sport": "snowboard",
+   "event": "live 평행대회전",
+   "distance": "Men's Parallel Giant Slalom Qualification",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-17T09:00:00Z",
+   "rank": 11,
+   "name": "LEE Sangho",
+   "noc": "KOR",
+   "time": "1:16.05",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62759",
+   "sport": "snowboard",
+   "event": "live 평행대회전",
+   "distance": "Men's Parallel Giant Slalom Qualification",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-17T09:00:00Z",
+   "rank": 32,
+   "name": "KIM Sangkyum",
+   "noc": "KOR",
+   "time": "",
+   "qual": "",
+   "status": ""
+  },
+  {
+   "event_id": "fis-62759",
+   "sport": "snowboard",
+   "event": "live 평행대회전",
+   "distance": "Men's Parallel Giant Slalom Qualification",
+   "round": "",
+   "heat": "",
+   "start_utc": "2026-12-17T09:00:00Z",
+   "rank": 46,
+   "name": "YUN Chang Ha",
+   "noc": "KOR",
+   "time": "39.91",
    "qual": "",
    "status": ""
   }
