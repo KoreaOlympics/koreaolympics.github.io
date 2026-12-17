@@ -580,7 +580,54 @@
    "country": "ITA",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62759&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Women's Parallel Giant Slalom",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "NADYRSHINA Sofiya",
+       "noc": "AIN",
+       "time": "1:21.60"
+      },
+      {
+       "rank": 2,
+       "name": "CORATTI Jasmin",
+       "noc": "ITA",
+       "time": "1:22.86"
+      },
+      {
+       "rank": 3,
+       "name": "WEI Lanxi",
+       "noc": "CAN",
+       "time": "1:24.50"
+      }
+     ]
+    },
+    {
+     "title": "Men's Parallel Giant Slalom",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "CAVIEZEL Dario",
+       "noc": "SUI",
+       "time": "1:15.69"
+      },
+      {
+       "rank": 2,
+       "name": "CHO Wanhee",
+       "noc": "KOR",
+       "time": "1:15.10"
+      },
+      {
+       "rank": 3,
+       "name": "CORATTI Edwin",
+       "noc": "ITA",
+       "time": "1:15.36"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62868",
@@ -843,9 +890,16 @@
   [
    "ITA",
    3,
+   3,
+   5,
+   11
+  ],
+  [
+   "AIN",
+   3,
+   0,
    2,
-   4,
-   9
+   5
   ],
   [
    "FRA",
@@ -855,11 +909,11 @@
    5
   ],
   [
-   "AIN",
+   "SUI",
    2,
    0,
-   2,
-   4
+   3,
+   5
   ],
   [
    "AUT",
@@ -869,6 +923,13 @@
    5
   ],
   [
+   "CAN",
+   1,
+   1,
+   1,
+   3
+  ],
+  [
    "GER",
    1,
    1,
@@ -876,18 +937,11 @@
    3
   ],
   [
-   "CAN",
+   "KOR",
    1,
    1,
    0,
    2
-  ],
-  [
-   "SUI",
-   1,
-   0,
-   3,
-   4
   ],
   [
    "AUS",
@@ -902,13 +956,6 @@
    0,
    1,
    2
-  ],
-  [
-   "KOR",
-   1,
-   0,
-   0,
-   1
   ],
   [
    "NOR",
