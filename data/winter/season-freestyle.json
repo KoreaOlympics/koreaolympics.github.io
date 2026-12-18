@@ -424,15 +424,62 @@
    "country": "ITA",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62833&seasoncode=2027",
-   "podiums": []
+   "podiums": [
+    {
+     "title": "Men's Ski Cross",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "OMELIN Igor",
+       "noc": "AIN",
+       "time": "1:15.87"
+      },
+      {
+       "rank": 2,
+       "name": "DUPLESSIS-KERGOMARD Youri",
+       "noc": "FRA",
+       "time": "1:15.24"
+      },
+      {
+       "rank": 3,
+       "name": "HOWDEN Reece",
+       "noc": "CAN",
+       "time": "1:15.34"
+      }
+     ]
+    },
+    {
+     "title": "Women's Ski Cross",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "MAIER Daniela",
+       "noc": "GER",
+       "time": "1:18.67"
+      },
+      {
+       "rank": 2,
+       "name": "COATESWORTH Roxy",
+       "noc": "CAN",
+       "time": "1:19.75"
+      },
+      {
+       "rank": 3,
+       "name": "MOBAERG Linnea",
+       "noc": "SWE",
+       "time": "1:19.58"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "fis-62857",
-   "name": "Copper 하프파이프",
+   "name": "live 하프파이프",
    "category": "WC",
    "start": "2026-12-18",
    "end": "2026-12-20",
-   "city": "Copper",
+   "city": "live",
    "country": "USA",
    "state": "",
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62857&seasoncode=2027",
@@ -724,8 +771,8 @@
    "SWE",
    3,
    0,
-   1,
-   4
+   2,
+   5
   ],
   [
    "SUI",
@@ -743,6 +790,20 @@
   ],
   [
    "FRA",
+   1,
+   2,
+   1,
+   4
+  ],
+  [
+   "GER",
+   1,
+   2,
+   1,
+   4
+  ],
+  [
+   "AIN",
    1,
    1,
    1,
@@ -770,31 +831,17 @@
    1
   ],
   [
-   "GER",
+   "CAN",
    0,
    2,
-   1,
-   3
+   4,
+   6
   ],
   [
    "CHN",
    0,
    2,
    0,
-   2
-  ],
-  [
-   "CAN",
-   0,
-   1,
-   3,
-   4
-  ],
-  [
-   "AIN",
-   0,
-   1,
-   1,
    2
   ],
   [
