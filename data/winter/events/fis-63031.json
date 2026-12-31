@@ -16,7 +16,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63031&seasoncode=2027",
   "raw": "4xIND"
  },
- "checked_at": "2026-12-31T12:45:00.797524+00:00",
+ "checked_at": "2026-12-31T12:55:15.186051+00:00",
  "sessions": [
   {
    "start_utc": "2026-12-31T11:15:00Z",
@@ -24,8 +24,8 @@
    "round": ""
   },
   {
-   "start_utc": "2026-12-31T13:00:00Z",
-   "title": "Individual Large Hill",
+   "start_utc": "2026-12-31T13:05:00Z",
+   "title": "Women's Individual Large Hill",
    "round": ""
   },
   {
@@ -42,143 +42,722 @@
  "results": {
   "7831": {
    "title": "Women's Individual Large Hill Qualification",
-   "columns": [],
+   "columns": [
+    "1R Distance",
+    "1R Points",
+    "1R Round Rank",
+    "Tot. Points",
+    "Diff. Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "40",
-     "code": "8082",
-     "name": "ZANITZER Martina",
+     "rank": 1,
+     "bib": "1",
+     "code": "8132",
+     "name": "PREVC Nika",
      "year": "2005",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "131.5",
+      "1R Points": "129.6",
+      "1R Round Rank": "1",
+      "Tot. Points": "129.6",
+      "Diff. Points": ""
+     },
      "status": ""
     },
     {
-     "order": "2",
+     "rank": 2,
+     "bib": "12",
+     "code": "7571",
+     "name": "STRATE Abigail",
+     "year": "2001",
+     "noc": "CAN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "129.5",
+      "1R Points": "127.7",
+      "1R Round Rank": "2",
+      "Tot. Points": "127.7",
+      "Diff. Points": "-1.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
+     "bib": "15",
+     "code": "8526",
+     "name": "ZENG Ping",
+     "year": "2005",
+     "noc": "CHN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "129.5",
+      "1R Points": "127.6",
+      "1R Round Rank": "3",
+      "Tot. Points": "127.6",
+      "Diff. Points": "-2.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 4,
+     "bib": "11",
+     "code": "7505",
+     "name": "WESTMAN Frida",
+     "year": "2001",
+     "noc": "SWE",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "129.5",
+      "1R Points": "126.2",
+      "1R Round Rank": "4",
+      "Tot. Points": "126.2",
+      "Diff. Points": "-3.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 5,
+     "bib": "8",
+     "code": "7027",
+     "name": "REISCH Agnes",
+     "year": "1999",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "127.5",
+      "1R Points": "125.7",
+      "1R Round Rank": "5",
+      "Tot. Points": "125.7",
+      "Diff. Points": "-3.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 6,
+     "bib": "26",
+     "code": "219810",
+     "name": "SCHARFENBERG Anna-Fay",
+     "year": "2006",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "128.5",
+      "1R Points": "124.7",
+      "1R Round Rank": "6",
+      "Tot. Points": "124.7",
+      "Diff. Points": "-4.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "2",
+     "code": "8197",
+     "name": "KVANDAL Eirin Maria",
+     "year": "2001",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "130.0",
+      "1R Points": "124.3",
+      "1R Round Rank": "7",
+      "Tot. Points": "124.3",
+      "Diff. Points": "-5.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "25",
+     "code": "9345",
+     "name": "LOUTITT Alexandria",
+     "year": "2004",
+     "noc": "CAN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "125.0",
+      "1R Points": "123.5",
+      "1R Round Rank": "8",
+      "Tot. Points": "123.5",
+      "Diff. Points": "-6.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "16",
+     "code": "7372",
+     "name": "FREITAG Selina",
+     "year": "2001",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "124.5",
+      "1R Points": "121.6",
+      "1R Round Rank": "9",
+      "Tot. Points": "121.6",
+      "Diff. Points": "-8.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 10,
+     "bib": "3",
+     "code": "220072",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "year": "2007",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "125.5",
+      "1R Points": "120.1",
+      "1R Round Rank": "10",
+      "Tot. Points": "120.1",
+      "Diff. Points": "-9.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "13",
+     "code": "7154",
+     "name": "PAGNIER Josephine",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "123.5",
+      "1R Points": "119.2",
+      "1R Round Rank": "11",
+      "Tot. Points": "119.2",
+      "Diff. Points": "-10.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "6",
+     "code": "6867",
+     "name": "STROEM Anna Odine",
+     "year": "1998",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "124.5",
+      "1R Points": "118.4",
+      "1R Round Rank": "12",
+      "Tot. Points": "118.4",
+      "Diff. Points": "-11.2"
+     },
+     "status": ""
+    },
+    {
+     "rank": 13,
+     "bib": "10",
+     "code": "7072",
+     "name": "VODAN Nika",
+     "year": "2000",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "125.0",
+      "1R Points": "117.6",
+      "1R Round Rank": "13",
+      "Tot. Points": "117.6",
+      "Diff. Points": "-12.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "4",
+     "code": "6681",
+     "name": "MARUYAMA Nozomi",
+     "year": "1998",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "122.5",
+      "1R Points": "115.0",
+      "1R Round Rank": "14",
+      "Tot. Points": "115.0",
+      "Diff. Points": "-14.6"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "28",
+     "code": "219662",
+     "name": "BODLAJ Taja",
+     "year": "2006",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "124.5",
+      "1R Points": "111.1",
+      "1R Round Rank": "15",
+      "Tot. Points": "111.1",
+      "Diff. Points": "-18.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "22",
+     "code": "8185",
+     "name": "WIEGELE Hannah",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.5",
+      "1R Points": "110.5",
+      "1R Round Rank": "16",
+      "Tot. Points": "110.5",
+      "Diff. Points": "-19.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "9",
+     "code": "7183",
+     "name": "FETTNER Lisa",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "119.5",
+      "1R Points": "110.3",
+      "1R Round Rank": "17",
+      "Tot. Points": "110.3",
+      "Diff. Points": "-19.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "7",
+     "code": "8383",
+     "name": "HANSEN Gyda Westvold",
+     "year": "2002",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "120.0",
+      "1R Points": "109.1",
+      "1R Round Rank": "18",
+      "Tot. Points": "109.1",
+      "Diff. Points": "-20.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "14",
+     "code": "8153",
+     "name": "TRAASERUD Heidi Dyhre",
+     "year": "2003",
+     "noc": "NOR",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "118.0",
+      "1R Points": "105.8",
+      "1R Round Rank": "19",
+      "Tot. Points": "105.8",
+      "Diff. Points": "-23.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "17",
+     "code": "219796",
+     "name": "MATTILA Sofia",
+     "year": "2006",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "115.5",
+      "1R Points": "104.6",
+      "1R Round Rank": "20",
+      "Tot. Points": "104.6",
+      "Diff. Points": "-25.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "5",
+     "code": "5754",
+     "name": "ITO Yuki",
+     "year": "1994",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "115.0",
+      "1R Points": "104.2",
+      "1R Round Rank": "21",
+      "Tot. Points": "104.2",
+      "Diff. Points": "-25.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "33",
+     "code": "219692",
+     "name": "SATO Yuzuki",
+     "year": "2007",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "117.0",
+      "1R Points": "99.7",
+      "1R Round Rank": "22",
+      "Tot. Points": "99.7",
+      "Diff. Points": "-29.9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "31",
+     "code": "219772",
+     "name": "KAPUSTIKOVA Kira Maria",
+     "year": "2009",
+     "noc": "SVK",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "118.0",
+      "1R Points": "99.6",
+      "1R Round Rank": "23",
+      "Tot. Points": "99.6",
+      "Diff. Points": "-30.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "29",
+     "code": "8202",
+     "name": "ARNET Sina",
+     "year": "2005",
+     "noc": "SUI",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "117.5",
+      "1R Points": "97.8",
+      "1R Round Rank": "24",
+      "Tot. Points": "97.8",
+      "Diff. Points": "-31.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
      "bib": "39",
      "code": "5331",
      "name": "GERAGHTY-MOATS Tara",
      "year": "1993",
      "noc": "USA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "1R": "1",
+      "1R Distance": "109.0",
+      "1R Points": "97.7",
+      "1R Round Rank": "25",
+      "Tot. Points": "97.7",
+      "Diff. Points": "-31.9"
+     },
      "status": ""
     },
     {
-     "order": "3",
+     "rank": 26,
+     "bib": "20",
+     "code": "6388",
+     "name": "SETO Yuka",
+     "year": "1997",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "107.0",
+      "1R Points": "97.3",
+      "1R Round Rank": "26",
+      "Tot. Points": "97.3",
+      "Diff. Points": "-32.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 27,
+     "bib": "18",
+     "code": "6664",
+     "name": "GOERLICH Luisa",
+     "year": "1998",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "107.5",
+      "1R Points": "94.3",
+      "1R Round Rank": "27",
+      "Tot. Points": "94.3",
+      "Diff. Points": "-35.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 28,
+     "bib": "34",
+     "code": "219758",
+     "name": "JOHNSON Josie",
+     "year": "2006",
+     "noc": "USA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "115.0",
+      "1R Points": "91.3",
+      "1R Round Rank": "28",
+      "Tot. Points": "91.3",
+      "Diff. Points": "-38.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 29,
+     "bib": "21",
+     "code": "7237",
+     "name": "TWARDOSZ Anna",
+     "year": "2001",
+     "noc": "POL",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "103.0",
+      "1R Points": "90.5",
+      "1R Round Rank": "29",
+      "Tot. Points": "90.5",
+      "Diff. Points": "-39.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 30,
+     "bib": "27",
+     "code": "219732",
+     "name": "KOVACIC Maja",
+     "year": "2006",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "113.5",
+      "1R Points": "90.3",
+      "1R Round Rank": "30",
+      "Tot. Points": "90.3",
+      "Diff. Points": "-39.3"
+     },
+     "status": ""
+    },
+    {
+     "rank": 31,
      "bib": "38",
      "code": "219933",
-     "name": "",
+     "name": "TRITSCHER Luise",
      "year": "2009",
+     "noc": "AUT",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "107.5",
+      "1R Points": "89.5",
+      "1R Round Rank": "31",
+      "Tot. Points": "89.5",
+      "Diff. Points": "-40.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "24",
+     "code": "7523",
+     "name": "MALSINER Jessica",
+     "year": "2002",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "109.0",
+      "1R Points": "88.1",
+      "1R Round Rank": "32",
+      "Tot. Points": "88.1",
+      "Diff. Points": "-41.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 32,
+     "bib": "23",
+     "code": "6198",
+     "name": "TAKANASHI Sara",
+     "year": "1996",
+     "noc": "JPN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "108.5",
+      "1R Points": "88.1",
+      "1R Round Rank": "32",
+      "Tot. Points": "88.1",
+      "Diff. Points": "-41.5"
+     },
+     "status": ""
+    },
+    {
+     "rank": 34,
+     "bib": "19",
+     "code": "6397",
+     "name": "RAUTIONAHO Jenny",
+     "year": "1996",
+     "noc": "FIN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "101.0",
+      "1R Points": "82.6",
+      "1R Round Rank": "34",
+      "Tot. Points": "82.6",
+      "Diff. Points": "-47.0"
+     },
+     "status": ""
+    },
+    {
+     "rank": 35,
+     "bib": "36",
+     "code": "8515",
+     "name": "WANG Liangyao",
+     "year": "2003",
+     "noc": "CHN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "110.0",
+      "1R Points": "81.2",
+      "1R Round Rank": "35",
+      "Tot. Points": "81.2",
+      "Diff. Points": "-48.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 36,
+     "bib": "30",
+     "code": "7437",
+     "name": "KOMAR Katra",
+     "year": "2001",
+     "noc": "SLO",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "108.0",
+      "1R Points": "78.5",
+      "1R Round Rank": "36",
+      "Tot. Points": "78.5",
+      "Diff. Points": "-51.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 37,
+     "bib": "37",
+     "code": "7745",
+     "name": "AMBROSI Martina",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "98.0",
+      "1R Points": "66.2",
+      "1R Round Rank": "37",
+      "Tot. Points": "66.2",
+      "Diff. Points": "-63.4"
+     },
+     "status": ""
+    },
+    {
+     "rank": 38,
+     "bib": "32",
+     "code": "6646",
+     "name": "DONG Bing",
+     "year": "1996",
+     "noc": "CHN",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "97.5",
+      "1R Points": "59.8",
+      "1R Round Rank": "38",
+      "Tot. Points": "59.8",
+      "Diff. Points": "-69.8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 39,
+     "bib": "40",
+     "code": "8082",
+     "name": "ZANITZER Martina",
+     "year": "2005",
+     "noc": "ITA",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "91.5",
+      "1R Points": "56.5",
+      "1R Round Rank": "39",
+      "Tot. Points": "56.5",
+      "Diff. Points": "-73.1"
+     },
+     "status": ""
+    },
+    {
+     "rank": 40,
+     "bib": "35",
+     "code": "219808",
+     "name": "HOLZ Alvine",
+     "year": "2004",
+     "noc": "GER",
+     "cells": {
+      "1R": "1",
+      "1R Distance": "97.0",
+      "1R Points": "55.6",
+      "1R Round Rank": "40",
+      "Tot. Points": "55.6",
+      "Diff. Points": "-74.0"
+     },
+     "status": ""
+    }
+   ],
+   "start_list": false,
+   "start_utc": "2026-12-31T11:15:00Z",
+   "gender": "W",
+   "live": false,
+   "runs": [
+    "Official results"
+   ],
+   "status": "Finished"
+  },
+  "7833": {
+   "title": "Women's Individual Large Hill",
+   "columns": [],
+   "rows": [
+    {
+     "order": "1",
+     "bib": "16",
+     "code": "8185",
+     "name": "WIEGELE Hannah",
+     "year": "2001",
      "noc": "AUT",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
-     "order": "4",
-     "bib": "37",
-     "code": "7745",
-     "name": "AMBROSI Martina",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "36",
-     "code": "8515",
-     "name": "WANG Liangyao",
-     "year": "2003",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "35",
-     "code": "219808",
-     "name": "HOLZ Alvine",
-     "year": "2004",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "34",
-     "code": "219758",
-     "name": "JOHNSON Josie",
-     "year": "2006",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "33",
-     "code": "219692",
-     "name": "SATO Yuzuki",
-     "year": "2007",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "32",
-     "code": "6646",
-     "name": "",
-     "year": "1996",
-     "noc": "CHN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "31",
-     "code": "219772",
-     "name": "KAPUSTIKOVA Kira Maria",
-     "year": "2009",
-     "noc": "SVK",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "30",
-     "code": "7437",
-     "name": "KOMAR Katra",
-     "year": "2001",
-     "noc": "SLO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "29",
-     "code": "8202",
-     "name": "ARNET Sina",
-     "year": "2005",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "28",
+     "order": "2",
+     "bib": "15",
      "code": "219662",
      "name": "BODLAJ Taja",
      "year": "2006",
@@ -188,30 +767,151 @@
      "status": ""
     },
     {
-     "order": "14",
-     "bib": "27",
-     "code": "219732",
-     "name": "KOVACIC Maja",
-     "year": "2006",
+     "order": "3",
+     "bib": "17",
+     "code": "7183",
+     "name": "FETTNER Lisa",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "4",
+     "bib": "14",
+     "code": "6681",
+     "name": "MARUYAMA Nozomi",
+     "year": "1998",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "5",
+     "bib": "18",
+     "code": "8383",
+     "name": "HANSEN Gyda Westvold",
+     "year": "2002",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "6",
+     "bib": "13",
+     "code": "7072",
+     "name": "VODAN Nika",
+     "year": "2000",
      "noc": "SLO",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
-     "order": "15",
-     "bib": "26",
-     "code": "219810",
-     "name": "SCHARFENBERG Anna-Fay",
+     "order": "7",
+     "bib": "19",
+     "code": "8153",
+     "name": "TRAASERUD Heidi Dyhre",
+     "year": "2003",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "8",
+     "bib": "12",
+     "code": "6867",
+     "name": "STROEM Anna Odine",
+     "year": "1998",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "9",
+     "bib": "20",
+     "code": "219796",
+     "name": "MATTILA Sofia",
      "year": "2006",
+     "noc": "FIN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "10",
+     "bib": "11",
+     "code": "7154",
+     "name": "",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "11",
+     "bib": "21",
+     "code": "5754",
+     "name": "ITO Yuki",
+     "year": "1994",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "12",
+     "bib": "10",
+     "code": "220072",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "year": "2007",
+     "noc": "NOR",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "13",
+     "bib": "22",
+     "code": "219692",
+     "name": "SATO Yuzuki",
+     "year": "2007",
+     "noc": "JPN",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
+     "order": "14",
+     "bib": "9",
+     "code": "7372",
+     "name": "FREITAG Selina",
+     "year": "2001",
      "noc": "GER",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
+     "order": "15",
+     "bib": "23",
+     "code": "219772",
+     "name": "KAPUSTIKOVA Kira Maria",
+     "year": "2009",
+     "noc": "SVK",
+     "cells": {},
+     "rank": null,
+     "status": ""
+    },
+    {
      "order": "16",
-     "bib": "25",
+     "bib": "8",
      "code": "9345",
      "name": "LOUTITT Alexandria",
      "year": "2004",
@@ -223,50 +923,50 @@
     {
      "order": "17",
      "bib": "24",
-     "code": "7523",
-     "name": "",
-     "year": "2002",
-     "noc": "ITA",
+     "code": "8202",
+     "name": "ARNET Sina",
+     "year": "2005",
+     "noc": "SUI",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "18",
-     "bib": "23",
-     "code": "6198",
-     "name": "TAKANASHI Sara",
-     "year": "1996",
-     "noc": "JPN",
+     "bib": "7",
+     "code": "8197",
+     "name": "KVANDAL Eirin Maria",
+     "year": "2001",
+     "noc": "NOR",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "19",
-     "bib": "22",
-     "code": "8185",
-     "name": "WIEGELE Hannah",
-     "year": "2001",
-     "noc": "AUT",
+     "bib": "25",
+     "code": "5331",
+     "name": "GERAGHTY-MOATS Tara",
+     "year": "1993",
+     "noc": "USA",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "20",
-     "bib": "21",
-     "code": "7237",
-     "name": "TWARDOSZ Anna",
-     "year": "2001",
-     "noc": "POL",
+     "bib": "6",
+     "code": "219810",
+     "name": "SCHARFENBERG Anna-Fay",
+     "year": "2006",
+     "noc": "GER",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "21",
-     "bib": "20",
+     "bib": "26",
      "code": "6388",
      "name": "SETO Yuka",
      "year": "1997",
@@ -277,18 +977,18 @@
     },
     {
      "order": "22",
-     "bib": "19",
-     "code": "6397",
-     "name": "RAUTIONAHO Jenny",
-     "year": "1996",
-     "noc": "FIN",
+     "bib": "5",
+     "code": "7027",
+     "name": "REISCH Agnes",
+     "year": "1999",
+     "noc": "GER",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "23",
-     "bib": "18",
+     "bib": "27",
      "code": "6664",
      "name": "GOERLICH Luisa",
      "year": "1998",
@@ -299,29 +999,29 @@
     },
     {
      "order": "24",
-     "bib": "17",
-     "code": "219796",
-     "name": "MATTILA Sofia",
-     "year": "2006",
-     "noc": "FIN",
+     "bib": "4",
+     "code": "7505",
+     "name": "WESTMAN Frida",
+     "year": "2001",
+     "noc": "SWE",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "25",
-     "bib": "16",
-     "code": "7372",
-     "name": "FREITAG Selina",
-     "year": "2001",
-     "noc": "GER",
+     "bib": "28",
+     "code": "219758",
+     "name": "JOHNSON Josie",
+     "year": "2006",
+     "noc": "USA",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "26",
-     "bib": "15",
+     "bib": "3",
      "code": "8526",
      "name": "ZENG Ping",
      "year": "2005",
@@ -332,29 +1032,18 @@
     },
     {
      "order": "27",
-     "bib": "14",
-     "code": "8153",
-     "name": "TRAASERUD Heidi Dyhre",
-     "year": "2003",
-     "noc": "NOR",
+     "bib": "29",
+     "code": "7237",
+     "name": "TWARDOSZ Anna",
+     "year": "2001",
+     "noc": "POL",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
      "order": "28",
-     "bib": "13",
-     "code": "7154",
-     "name": "",
-     "year": "2002",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "12",
+     "bib": "2",
      "code": "7571",
      "name": "STRATE Abigail",
      "year": "2001",
@@ -364,117 +1053,18 @@
      "status": ""
     },
     {
-     "order": "30",
-     "bib": "11",
-     "code": "7505",
-     "name": "WESTMAN Frida",
-     "year": "2001",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "31",
-     "bib": "10",
-     "code": "7072",
-     "name": "VODAN Nika",
-     "year": "2000",
+     "order": "29",
+     "bib": "30",
+     "code": "219732",
+     "name": "KOVACIC Maja",
+     "year": "2006",
      "noc": "SLO",
      "cells": {},
      "rank": null,
      "status": ""
     },
     {
-     "order": "32",
-     "bib": "9",
-     "code": "7183",
-     "name": "FETTNER Lisa",
-     "year": "2001",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "33",
-     "bib": "8",
-     "code": "7027",
-     "name": "REISCH Agnes",
-     "year": "1999",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "34",
-     "bib": "7",
-     "code": "8383",
-     "name": "HANSEN Gyda Westvold",
-     "year": "2002",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "35",
-     "bib": "6",
-     "code": "6867",
-     "name": "STROEM Anna Odine",
-     "year": "1998",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "36",
-     "bib": "5",
-     "code": "5754",
-     "name": "ITO Yuki",
-     "year": "1994",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "37",
-     "bib": "4",
-     "code": "6681",
-     "name": "MARUYAMA Nozomi",
-     "year": "1998",
-     "noc": "JPN",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "38",
-     "bib": "3",
-     "code": "220072",
-     "name": "MIDTSKOGEN Ingvild Synnoeve",
-     "year": "2007",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "39",
-     "bib": "2",
-     "code": "8197",
-     "name": "KVANDAL Eirin Maria",
-     "year": "2001",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "40",
+     "order": "30",
      "bib": "1",
      "code": "8132",
      "name": "",
@@ -486,19 +1076,7 @@
     }
    ],
    "start_list": true,
-   "start_utc": "2026-12-31T11:15:00Z",
-   "gender": "W",
-   "live": false,
-   "runs": [
-    "In progress"
-   ],
-   "status": ""
-  },
-  "7833": {
-   "columns": [],
-   "rows": [],
-   "title": "Individual Large Hill",
-   "start_utc": "2026-12-31T13:00:00Z",
+   "start_utc": "2026-12-31T13:05:00Z",
    "gender": "W",
    "live": false,
    "runs": [],
