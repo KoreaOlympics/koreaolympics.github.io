@@ -429,8 +429,27 @@
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63101&seasoncode=2027",
    "podiums": [
     {
-     "title": "Overall Standings",
-     "podium": null
+     "title": "Men's Overall Standings",
+     "podium": [
+      {
+       "rank": 1,
+       "name": "KLAEBO Johannes Hoesflot",
+       "noc": "NOR",
+       "time": "2:17.0"
+      },
+      {
+       "rank": 2,
+       "name": "VALNES Erik",
+       "noc": "NOR",
+       "time": "2:25.0"
+      },
+      {
+       "rank": 3,
+       "name": "CHAPPAZ Jules",
+       "noc": "FRA",
+       "time": "2:33.0"
+      }
+     ]
     },
     {
      "title": "Overall Standings",
@@ -526,10 +545,10 @@
  "medals": [
   [
    "NOR",
-   7,
    8,
+   9,
    6,
-   21
+   23
   ],
   [
    "SWE",
@@ -572,6 +591,13 @@
    0,
    2,
    2
+  ],
+  [
+   "FRA",
+   0,
+   0,
+   1,
+   1
   ]
  ]
 }
