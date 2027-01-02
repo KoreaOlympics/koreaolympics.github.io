@@ -17,7 +17,7 @@
   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027",
   "raw": "GS SL"
  },
- "checked_at": "2027-01-02T12:42:53.232084+00:00",
+ "checked_at": "2027-01-02T12:53:28.901078+00:00",
  "sessions": [
   {
    "start_utc": "2027-01-02T09:00:00Z",
@@ -33,348 +33,1154 @@
  "results": {
   "131716": {
    "title": "Men's Giant Slalom",
-   "columns": [],
+   "columns": [
+    "Run 1",
+    "Run 2",
+    "Tot. Time",
+    "Diff. Time",
+    "FIS Points",
+    "Cup Points"
+   ],
    "rows": [
     {
-     "order": "1",
-     "bib": "47",
-     "code": "221675",
-     "name": "CARRICK-SMITH Freddy",
-     "year": "2007",
-     "noc": "GBR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "2",
-     "bib": "40",
-     "code": "6532790",
-     "name": "NELSON Isaiah",
-     "year": "2001",
-     "noc": "USA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "3",
-     "bib": "51",
-     "code": "6190875",
-     "name": "FAVRE Guerlain",
-     "year": "2000",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "4",
-     "bib": "41",
-     "code": "492542",
-     "name": "AUBERT SERRACANTA Aleix",
-     "year": "2005",
-     "noc": "ESP",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "5",
-     "bib": "19",
-     "code": "511638",
-     "name": "TUMLER Thomas",
-     "year": "1989",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "6",
-     "bib": "23",
-     "code": "202597",
-     "name": "SCHMID Alexander",
-     "year": "1994",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "7",
-     "bib": "26",
-     "code": "502433",
-     "name": "HANSSON William",
-     "year": "2001",
-     "noc": "SWE",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "8",
-     "bib": "17",
-     "code": "54630",
-     "name": "STURM Joshua",
-     "year": "2001",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "9",
-     "bib": "11",
-     "code": "6190628",
-     "name": "ANGUENOT Leo",
-     "year": "1998",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "10",
-     "bib": "21",
-     "code": "380335",
-     "name": "ZUBCIC Filip",
-     "year": "1993",
-     "noc": "CRO",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "11",
-     "bib": "29",
-     "code": "990048",
-     "name": "BORSOTTI Giovanni",
-     "year": "1990",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "12",
-     "bib": "32",
-     "code": "422899",
-     "name": "SANDVIK Oscar Andreas",
-     "year": "2004",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "13",
-     "bib": "3",
-     "code": "54027",
-     "name": "BRENNSTEINER Stefan",
-     "year": "1991",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "14",
-     "bib": "6",
-     "code": "512269",
-     "name": "ODERMATT Marco",
-     "year": "1997",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "15",
-     "bib": "33",
-     "code": "6293775",
-     "name": "DELLA VITE Filippo",
-     "year": "2001",
-     "noc": "ITA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "16",
-     "bib": "42",
-     "code": "512588",
-     "name": "HAECHLER Lenz",
-     "year": "2003",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "17",
-     "bib": "8",
-     "code": "54445",
-     "name": "HAASER Raphael",
-     "year": "1997",
-     "noc": "AUT",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "18",
+     "rank": 1,
      "bib": "30",
      "code": "6190876",
      "name": "ORECCHIONI Diego",
      "year": "2000",
      "noc": "FRA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Run 1": "57.78",
+      "Run 2": "59.91",
+      "Tot. Time": "1:57.69",
+      "Diff. Time": "",
+      "FIS Points": "0.00",
+      "Cup Points": "100"
+     },
      "status": ""
     },
     {
-     "order": "19",
+     "rank": 2,
+     "bib": "11",
+     "code": "6190628",
+     "name": "ANGUENOT Leo",
+     "year": "1998",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "58.00",
+      "Run 2": "59.77",
+      "Tot. Time": "1:57.77",
+      "Diff. Time": "+0.08",
+      "FIS Points": "0.69",
+      "Cup Points": "80"
+     },
+     "status": ""
+    },
+    {
+     "rank": 3,
      "bib": "1",
      "code": "422729",
      "name": "PINHEIRO BRAATHEN Lucas",
      "year": "2000",
      "noc": "BRA",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Run 1": "57.76",
+      "Run 2": "1:00.05",
+      "Tot. Time": "1:57.81",
+      "Diff. Time": "+0.12",
+      "FIS Points": "1.03",
+      "Cup Points": "60"
+     },
      "status": ""
     },
     {
-     "order": "20",
-     "bib": "25",
-     "code": "202909",
-     "name": "STOCKINGER Jonas",
-     "year": "1999",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "21",
+     "rank": 4,
      "bib": "10",
      "code": "202883",
      "name": "GRAMMEL Anton",
      "year": "1998",
      "noc": "GER",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Run 1": "57.65",
+      "Run 2": "1:00.17",
+      "Tot. Time": "1:57.82",
+      "Diff. Time": "+0.13",
+      "FIS Points": "1.12",
+      "Cup Points": "50"
+     },
      "status": ""
     },
     {
-     "order": "22",
-     "bib": "18",
-     "code": "194935",
-     "name": "FAVROT Thibaut",
-     "year": "1994",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "23",
-     "bib": "20",
-     "code": "511983",
-     "name": "AERNI Luca",
-     "year": "1993",
-     "noc": "SUI",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "24",
-     "bib": "12",
-     "code": "202829",
-     "name": "GRATZ Fabian",
-     "year": "1997",
-     "noc": "GER",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "25",
-     "bib": "14",
-     "code": "60261",
-     "name": "MAES Sam",
-     "year": "1998",
-     "noc": "BEL",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "26",
+     "rank": 5,
      "bib": "2",
      "code": "54320",
      "name": "SCHWARZ Marco",
      "year": "1995",
      "noc": "AUT",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Run 1": "57.55",
+      "Run 2": "1:00.29",
+      "Tot. Time": "1:57.84",
+      "Diff. Time": "+0.15",
+      "FIS Points": "1.29",
+      "Cup Points": "45"
+     },
      "status": ""
     },
     {
-     "order": "27",
-     "bib": "7",
-     "code": "422732",
-     "name": "MCGRATH Atle Lie",
-     "year": "2000",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "28",
-     "bib": "24",
-     "code": "6191539",
-     "name": "VITALE Flavio",
-     "year": "2005",
-     "noc": "FRA",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "29",
-     "bib": "9",
-     "code": "422304",
-     "name": "KRISTOFFERSEN Henrik",
-     "year": "1994",
-     "noc": "NOR",
-     "cells": {},
-     "rank": null,
-     "status": ""
-    },
-    {
-     "order": "30",
+     "rank": 6,
      "bib": "4",
      "code": "512182",
      "name": "MEILLARD Loic",
      "year": "1996",
      "noc": "SUI",
-     "cells": {},
-     "rank": null,
+     "cells": {
+      "Run 1": "57.35",
+      "Run 2": "1:00.60",
+      "Tot. Time": "1:57.95",
+      "Diff. Time": "+0.26",
+      "FIS Points": "2.23",
+      "Cup Points": "40"
+     },
      "status": ""
+    },
+    {
+     "rank": 7,
+     "bib": "6",
+     "code": "512269",
+     "name": "ODERMATT Marco",
+     "year": "1997",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "57.81",
+      "Run 2": "1:00.16",
+      "Tot. Time": "1:57.97",
+      "Diff. Time": "+0.28",
+      "FIS Points": "2.40",
+      "Cup Points": "36"
+     },
+     "status": ""
+    },
+    {
+     "rank": 8,
+     "bib": "17",
+     "code": "54630",
+     "name": "STURM Joshua",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "Run 1": "58.03",
+      "Run 2": "59.99",
+      "Tot. Time": "1:58.02",
+      "Diff. Time": "+0.33",
+      "FIS Points": "2.83",
+      "Cup Points": "32"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "42",
+     "code": "512588",
+     "name": "HAECHLER Lenz",
+     "year": "2003",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "57.80",
+      "Run 2": "1:00.25",
+      "Tot. Time": "1:58.05",
+      "Diff. Time": "+0.36",
+      "FIS Points": "3.09",
+      "Cup Points": "29"
+     },
+     "status": ""
+    },
+    {
+     "rank": 9,
+     "bib": "7",
+     "code": "422732",
+     "name": "MCGRATH Atle Lie",
+     "year": "2000",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "57.55",
+      "Run 2": "1:00.50",
+      "Tot. Time": "1:58.05",
+      "Diff. Time": "+0.36",
+      "FIS Points": "3.09",
+      "Cup Points": "29"
+     },
+     "status": ""
+    },
+    {
+     "rank": 11,
+     "bib": "20",
+     "code": "511983",
+     "name": "AERNI Luca",
+     "year": "1993",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "57.62",
+      "Run 2": "1:00.69",
+      "Tot. Time": "1:58.31",
+      "Diff. Time": "+0.62",
+      "FIS Points": "5.32",
+      "Cup Points": "24"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "33",
+     "code": "6293775",
+     "name": "DELLA VITE Filippo",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "57.80",
+      "Run 2": "1:00.54",
+      "Tot. Time": "1:58.34",
+      "Diff. Time": "+0.65",
+      "FIS Points": "5.58",
+      "Cup Points": "22"
+     },
+     "status": ""
+    },
+    {
+     "rank": 12,
+     "bib": "25",
+     "code": "202909",
+     "name": "STOCKINGER Jonas",
+     "year": "1999",
+     "noc": "GER",
+     "cells": {
+      "Run 1": "57.69",
+      "Run 2": "1:00.65",
+      "Tot. Time": "1:58.34",
+      "Diff. Time": "+0.65",
+      "FIS Points": "5.58",
+      "Cup Points": "22"
+     },
+     "status": ""
+    },
+    {
+     "rank": 14,
+     "bib": "32",
+     "code": "422899",
+     "name": "SANDVIK Oscar Andreas",
+     "year": "2004",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "57.86",
+      "Run 2": "1:00.49",
+      "Tot. Time": "1:58.35",
+      "Diff. Time": "+0.66",
+      "FIS Points": "5.66",
+      "Cup Points": "18"
+     },
+     "status": ""
+    },
+    {
+     "rank": 15,
+     "bib": "21",
+     "code": "380335",
+     "name": "ZUBCIC Filip",
+     "year": "1993",
+     "noc": "CRO",
+     "cells": {
+      "Run 1": "57.97",
+      "Run 2": "1:00.40",
+      "Tot. Time": "1:58.37",
+      "Diff. Time": "+0.68",
+      "FIS Points": "5.84",
+      "Cup Points": "16"
+     },
+     "status": ""
+    },
+    {
+     "rank": 16,
+     "bib": "14",
+     "code": "60261",
+     "name": "MAES Sam",
+     "year": "1998",
+     "noc": "BEL",
+     "cells": {
+      "Run 1": "57.57",
+      "Run 2": "1:00.85",
+      "Tot. Time": "1:58.42",
+      "Diff. Time": "+0.73",
+      "FIS Points": "6.26",
+      "Cup Points": "15"
+     },
+     "status": ""
+    },
+    {
+     "rank": 17,
+     "bib": "24",
+     "code": "6191539",
+     "name": "VITALE Flavio",
+     "year": "2005",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "57.48",
+      "Run 2": "1:00.95",
+      "Tot. Time": "1:58.43",
+      "Diff. Time": "+0.74",
+      "FIS Points": "6.35",
+      "Cup Points": "14"
+     },
+     "status": ""
+    },
+    {
+     "rank": 18,
+     "bib": "3",
+     "code": "54027",
+     "name": "BRENNSTEINER Stefan",
+     "year": "1991",
+     "noc": "AUT",
+     "cells": {
+      "Run 1": "57.85",
+      "Run 2": "1:00.62",
+      "Tot. Time": "1:58.47",
+      "Diff. Time": "+0.78",
+      "FIS Points": "6.69",
+      "Cup Points": "13"
+     },
+     "status": ""
+    },
+    {
+     "rank": 19,
+     "bib": "40",
+     "code": "6532790",
+     "name": "NELSON Isaiah",
+     "year": "2001",
+     "noc": "USA",
+     "cells": {
+      "Run 1": "58.36",
+      "Run 2": "1:00.14",
+      "Tot. Time": "1:58.50",
+      "Diff. Time": "+0.81",
+      "FIS Points": "6.95",
+      "Cup Points": "12"
+     },
+     "status": ""
+    },
+    {
+     "rank": 20,
+     "bib": "12",
+     "code": "202829",
+     "name": "GRATZ Fabian",
+     "year": "1997",
+     "noc": "GER",
+     "cells": {
+      "Run 1": "57.57",
+      "Run 2": "1:00.95",
+      "Tot. Time": "1:58.52",
+      "Diff. Time": "+0.83",
+      "FIS Points": "7.12",
+      "Cup Points": "11"
+     },
+     "status": ""
+    },
+    {
+     "rank": 21,
+     "bib": "29",
+     "code": "990048",
+     "name": "BORSOTTI Giovanni",
+     "year": "1990",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "57.93",
+      "Run 2": "1:00.61",
+      "Tot. Time": "1:58.54",
+      "Diff. Time": "+0.85",
+      "FIS Points": "7.29",
+      "Cup Points": "10"
+     },
+     "status": ""
+    },
+    {
+     "rank": 22,
+     "bib": "41",
+     "code": "492542",
+     "name": "AUBERT SERRACANTA Aleix",
+     "year": "2005",
+     "noc": "ESP",
+     "cells": {
+      "Run 1": "58.29",
+      "Run 2": "1:00.26",
+      "Tot. Time": "1:58.55",
+      "Diff. Time": "+0.86",
+      "FIS Points": "7.38",
+      "Cup Points": "9"
+     },
+     "status": ""
+    },
+    {
+     "rank": 23,
+     "bib": "47",
+     "code": "221675",
+     "name": "CARRICK-SMITH Freddy",
+     "year": "2007",
+     "noc": "GBR",
+     "cells": {
+      "Run 1": "58.41",
+      "Run 2": "1:00.15",
+      "Tot. Time": "1:58.56",
+      "Diff. Time": "+0.87",
+      "FIS Points": "7.47",
+      "Cup Points": "8"
+     },
+     "status": ""
+    },
+    {
+     "rank": 24,
+     "bib": "19",
+     "code": "511638",
+     "name": "TUMLER Thomas",
+     "year": "1989",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "58.25",
+      "Run 2": "1:00.41",
+      "Tot. Time": "1:58.66",
+      "Diff. Time": "+0.97",
+      "FIS Points": "8.32",
+      "Cup Points": "7"
+     },
+     "status": ""
+    },
+    {
+     "rank": 25,
+     "bib": "9",
+     "code": "422304",
+     "name": "KRISTOFFERSEN Henrik",
+     "year": "1994",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "57.46",
+      "Run 2": "1:01.36",
+      "Tot. Time": "1:58.82",
+      "Diff. Time": "+1.13",
+      "FIS Points": "9.70",
+      "Cup Points": "6"
+     },
+     "status": ""
+    },
+    {
+     "rank": null,
+     "bib": "51",
+     "code": "6190875",
+     "name": "FAVRE Guerlain",
+     "year": "2000",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "58.33",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 2nd run"
+    },
+    {
+     "rank": null,
+     "bib": "26",
+     "code": "502433",
+     "name": "HANSSON William",
+     "year": "2001",
+     "noc": "SWE",
+     "cells": {
+      "Run 1": "58.05",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 2nd run"
+    },
+    {
+     "rank": null,
+     "bib": "23",
+     "code": "202597",
+     "name": "SCHMID Alexander",
+     "year": "1994",
+     "noc": "GER",
+     "cells": {
+      "Run 1": "58.16",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 2nd run"
+    },
+    {
+     "rank": null,
+     "bib": "18",
+     "code": "194935",
+     "name": "FAVROT Thibaut",
+     "year": "1994",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "57.64",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 2nd run"
+    },
+    {
+     "rank": null,
+     "bib": "8",
+     "code": "54445",
+     "name": "HAASER Raphael",
+     "year": "1997",
+     "noc": "AUT",
+     "cells": {
+      "Run 1": "57.78",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 2nd run"
+    },
+    {
+     "rank": null,
+     "bib": "69",
+     "code": "502566",
+     "name": "KONGSHOLM Lucas",
+     "year": "2003",
+     "noc": "SWE",
+     "cells": {
+      "Run 1": "1:01.28",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "68",
+     "code": "512678",
+     "name": "FUX Giuliano",
+     "year": "2005",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "59.18",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "66",
+     "code": "6191203",
+     "name": "AULNETTE Auguste",
+     "year": "2002",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "59.39",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "64",
+     "code": "422951",
+     "name": "LUNDER Peder",
+     "year": "2005",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "59.51",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "63",
+     "code": "221674",
+     "name": "CARRICK-SMITH Zak",
+     "year": "2007",
+     "noc": "GBR",
+     "cells": {
+      "Run 1": "1:00.64",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "62",
+     "code": "6294274",
+     "name": "SEPPI Davide Leonardo",
+     "year": "2002",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "58.91",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "61",
+     "code": "561489",
+     "name": "OSERBAN Miha",
+     "year": "2006",
+     "noc": "SLO",
+     "cells": {
+      "Run 1": "59.27",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "60",
+     "code": "430783",
+     "name": "HABDAS Piotr",
+     "year": "1998",
+     "noc": "POL",
+     "cells": {
+      "Run 1": "59.66",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "59",
+     "code": "390044",
+     "name": "LAINE Tormis",
+     "year": "2000",
+     "noc": "EST",
+     "cells": {
+      "Run 1": "1:01.28",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "58",
+     "code": "103729",
+     "name": "READ Erik",
+     "year": "1991",
+     "noc": "CAN",
+     "cells": {
+      "Run 1": "59.18",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "57",
+     "code": "492197",
+     "name": "GARAY FERNANDEZ Aingeru",
+     "year": "1998",
+     "noc": "ESP",
+     "cells": {
+      "Run 1": "59.68",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "56",
+     "code": "6294515",
+     "name": "ZUCCHINI Francesco Riccardo",
+     "year": "2003",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "59.30",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "55",
+     "code": "54631",
+     "name": "ZWISCHENBRUGGER Noel",
+     "year": "2001",
+     "noc": "AUT",
+     "cells": {
+      "Run 1": "58.70",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "54",
+     "code": "6293857",
+     "name": "TALACCI Simon",
+     "year": "2001",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "58.59",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "53",
+     "code": "422893",
+     "name": "BRAEKKEN Theodor",
+     "year": "2004",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "58.99",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "52",
+     "code": "422730",
+     "name": "GUNLEIKSRUD Halvor Hilde",
+     "year": "2000",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "58.55",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "50",
+     "code": "780023",
+     "name": "DRUKAROV Andrej",
+     "year": "1999",
+     "noc": "LTU",
+     "cells": {
+      "Run 1": "1:00.09",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "49",
+     "code": "700879",
+     "name": "ZAMPA Andreas",
+     "year": "1993",
+     "noc": "SVK",
+     "cells": {
+      "Run 1": "1:00.15",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "48",
+     "code": "6293252",
+     "name": "KASTLUNGER Tobias",
+     "year": "1999",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "59.17",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "46",
+     "code": "990116",
+     "name": "DE ALIPRANDINI Luca",
+     "year": "1990",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "58.73",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "45",
+     "code": "422954",
+     "name": "BAKKEVIG Rasmus",
+     "year": "2005",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "58.50",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "44",
+     "code": "492192",
+     "name": "ORTEGA FORNESA Albert",
+     "year": "1998",
+     "noc": "ESP",
+     "cells": {
+      "Run 1": "58.83",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "43",
+     "code": "6533474",
+     "name": "PALAMARAS Nickco",
+     "year": "2004",
+     "noc": "GER",
+     "cells": {
+      "Run 1": "1:00.14",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "38",
+     "code": "422873",
+     "name": "GRAHL-MADSEN Hans",
+     "year": "2003",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "58.53",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "37",
+     "code": "512424",
+     "name": "JANUTIN Fadri",
+     "year": "2000",
+     "noc": "SUI",
+     "cells": {
+      "Run 1": "58.44",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "36",
+     "code": "54368",
+     "name": "BORGNAES Christian",
+     "year": "1996",
+     "noc": "DEN",
+     "cells": {
+      "Run 1": "58.54",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "35",
+     "code": "502617",
+     "name": "AX SWARTZ Fabian",
+     "year": "2004",
+     "noc": "SWE",
+     "cells": {
+      "Run 1": "58.82",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "34",
+     "code": "6533248",
+     "name": "SARCHETT Ryder",
+     "year": "2003",
+     "noc": "USA",
+     "cells": {
+      "Run 1": "58.96",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "28",
+     "code": "6190793",
+     "name": "PARAND Loevan",
+     "year": "1999",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "58.63",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "27",
+     "code": "20398",
+     "name": "VERDU Joan",
+     "year": "1995",
+     "noc": "AND",
+     "cells": {
+      "Run 1": "58.70",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "22",
+     "code": "6191334",
+     "name": "ELEZI CANNAFERINA Alban",
+     "year": "2003",
+     "noc": "FRA",
+     "cells": {
+      "Run 1": "59.01",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "16",
+     "code": "561244",
+     "name": "KRANJEC Zan",
+     "year": "1992",
+     "noc": "SLO",
+     "cells": {
+      "Run 1": "59.54",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "15",
+     "code": "6293171",
+     "name": "VINATZER Alex",
+     "year": "1999",
+     "noc": "ITA",
+     "cells": {
+      "Run 1": "1:00.74",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not qualify"
+    },
+    {
+     "rank": null,
+     "bib": "67",
+     "code": "700830",
+     "name": "ZAMPA Adam",
+     "year": "1990",
+     "noc": "SVK",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
+    },
+    {
+     "rank": null,
+     "bib": "65",
+     "code": "6301499",
+     "name": "KATAYAMA Ryoma",
+     "year": "2003",
+     "noc": "JPN",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
+    },
+    {
+     "rank": null,
+     "bib": "39",
+     "code": "6532354",
+     "name": "GILE Bridger",
+     "year": "1999",
+     "noc": "USA",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
+    },
+    {
+     "rank": null,
+     "bib": "31",
+     "code": "53831",
+     "name": "HIRSCHER Marcel",
+     "year": "1989",
+     "noc": "NED",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
+    },
+    {
+     "rank": null,
+     "bib": "13",
+     "code": "422766",
+     "name": "STEEN OLSEN Alexander",
+     "year": "2001",
+     "noc": "NOR",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
+    },
+    {
+     "rank": null,
+     "bib": "5",
+     "code": "6532084",
+     "name": "RADAMUS River",
+     "year": "1998",
+     "noc": "USA",
+     "cells": {
+      "Run 1": "",
+      "Run 2": "",
+      "Tot. Time": "",
+      "Diff. Time": "",
+      "FIS Points": ""
+     },
+     "status": "Did not finish 1st run"
     }
    ],
-   "start_list": true,
+   "start_list": false,
    "start_utc": "2027-01-02T09:00:00Z",
    "gender": "M",
    "live": false,
    "runs": [
-    "Completed",
-    "In progress"
+    "Official results",
+    "Official results"
    ],
-   "status": ""
+   "status": "Finished"
   },
   "131717": {
    "columns": [],
